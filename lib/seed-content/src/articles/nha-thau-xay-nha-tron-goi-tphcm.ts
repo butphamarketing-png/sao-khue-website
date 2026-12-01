@@ -106,7 +106,7 @@ ${imageFigure(IMG_3, FOCUS, 3)}
   <li><strong>Vật tư đúng cam kết:</strong> dùng đúng thương hiệu, đúng chủng loại đã thống nhất.</li>
   <li><strong>Bảo hành kết cấu 10 năm:</strong> giúp chủ nhà yên tâm sau bàn giao.</li>
 </ul>
-<p>Nếu bạn đang cân nhắc giữa nhiều đơn vị, hãy xem thêm <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty xây dựng nhà phố uy tín TP.HCM</a> để có thêm góc nhìn so sánh.</p>
+<p>Nếu bạn đang cân nhắc giữa nhiều đơn vị, hãy xem <a href="/tin-tuc/cong-ty-xay-dung-tphcm">công ty xây dựng TP.HCM</a> (hồ sơ năng lực) và <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty xây dựng nhà phố uy tín</a> để so sánh.</p>
 
 ${faqSection([
   {

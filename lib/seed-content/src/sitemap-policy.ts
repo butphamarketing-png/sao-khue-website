@@ -30,6 +30,7 @@ const HAND_PILLAR_SLUGS = new Set([
   "thiet-ke-nha-dep-dak-lak",
   "xay-nha-dep-dak-lak",
   "bao-gia-xay-nha-tron-goi-phu-yen",
+  "cong-ty-xay-dung-tphcm",
 ]);
 
 /**
@@ -128,6 +129,7 @@ const RETIRED_BUILD_SLUG_RE =
 export function hubForRetiredSlug(slug: string): string | null {
   const leaf = slug.replace(/^\/+|\/+$/g, "").toLowerCase();
   if (!leaf) return null;
+  if (HAND_PILLAR_SLUGS.has(leaf)) return null;
   if (RETIRED_REPAIR_SLUG_RE.test(leaf)) return HUB_SUA_NHA;
   if (RETIRED_BUILD_SLUG_RE.test(leaf)) return HUB_XAY_NHA;
   if (isShortKeywordFactorySlug(leaf)) return "/tin-tuc";

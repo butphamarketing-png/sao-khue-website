@@ -36,6 +36,7 @@ type Brief = {
 
 const TPHCM_HUB = [
   "/dich-vu/xay-nha-tron-goi-tphcm",
+  "/tin-tuc/cong-ty-xay-dung-tphcm",
   "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
   "/tin-tuc/sua-chua-cai-tao-nha-tphcm",
 ];

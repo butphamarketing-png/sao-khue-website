@@ -35,6 +35,7 @@ export const veChungToi = {
 <h2>Năng lực cốt lõi</h2>
 <ul>
   <li><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói</a> chìa khóa trao tay tại TP.HCM.</li>
+  <li><a href="/tin-tuc/cong-ty-xay-dung-tphcm">Công ty xây dựng TP.HCM</a> — hồ sơ năng lực thiết kế &amp; thi công.</li>
   <li><a href="/bao-gia">Báo giá xây dựng</a>.</li>
   <li><a href="/dich-vu/thiet-ke-nha">Thiết kế nhà phố</a> 2D/3D, tối ưu công năng.</li>
   <li><a href="/cai-tao-nha">Cải tạo nhà cũ</a> · <a href="/dich-vu/sua-nha-tron-goi-tphcm">sửa nhà trọn gói</a>.</li>
@@ -90,6 +91,6 @@ ${faqSection([
 ])}
 
 <h2>Liên hệ</h2>
-<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">Công ty xây dựng nhà phố uy tín</a></p>
+<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">Công ty xây dựng TP.HCM</a> · <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">Công ty xây dựng nhà phố uy tín</a></p>
 `.trim(),
 };

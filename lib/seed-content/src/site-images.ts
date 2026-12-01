@@ -223,6 +223,7 @@ const CUSTOM_FEATURED_IMAGES: Record<string, string> = {
   "ve-chung-toi": "/images/sao-khue/sk-61.jpg",
   "sua-nha-tron-goi-tphcm": "/images/sao-khue/sk-62.jpg",
   "cong-ty-xay-dung-nha-pho-uy-tin-tphcm": "/images/sao-khue/sk-61.jpg",
+  "cong-ty-xay-dung-tphcm": "/images/sao-khue/sk-60.jpg",
   "nha-thau-xay-nha-tron-goi-tphcm": "/images/sao-khue/sk-61.jpg",
   "bao-gia-sua-nha-tron-goi-tphcm": "/images/sao-khue/sk-62.jpg",
 };

@@ -100,6 +100,7 @@ export const KNOWN_POST_SLUGS = new Set([
   "luat-xay-dung-moi-nhat",
   "phong-thuy-nha-o",
   "cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
+  "cong-ty-xay-dung-tphcm",
   "bao-gia-xay-nha-tron-goi-moi-nhat-tphcm",
   "mau-nha-pho-2-tang-binh-duong",
   "thiet-ke-thi-cong-nha-pho-dong-nai",

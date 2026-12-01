@@ -221,7 +221,7 @@ ${tphcmProjectsBlock()}
   <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
   <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, Phường 13, Bình Thạnh, TP.HCM</li>
   <li><strong>Fanpage:</strong> <a href="https://www.facebook.com/dichvusuachuanha.caitaonhatrongoi" rel="noopener noreferrer" target="_blank">Kiến Trúc Sao Khuê</a></li>
-  <li><strong>Hồ sơ công ty:</strong> <a href="/bai-viet/ve-chung-toi">giới thiệu Sao Khuê</a> · <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty xây nhà phố</a></li>
+  <li><strong>Hồ sơ công ty:</strong> <a href="/bai-viet/ve-chung-toi">giới thiệu Sao Khuê</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">công ty xây dựng TP.HCM</a> · <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty xây nhà phố</a></li>
   <li><strong>Báo giá:</strong> <a href="/bao-gia">/bao-gia</a> · <a href="/lien-he">đặt lịch</a></li>
 </ul>
 `.trim(),

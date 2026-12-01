@@ -27,6 +27,7 @@ import {
   luatXayDungMoiNhat,
   phongThuyNhaO,
   congTyXayDungNhaPhoUyTinTphcm,
+  congTyXayDungTphcm,
   nhaThauXayNhaTronGoiTphcm,
   baoGiaXayNhaTronGoiMoiNhatTphcm,
   baoGiaSuaNhaTronGoiTphcm,
@@ -228,6 +229,9 @@ const DAK_LAK_HAND_PILLAR_SLUGS = new Set([
   "thiet-ke-nha-dep-dak-lak",
 ]);
 
+/** Bài batch Bình Dương–TP.HCM đã thay bằng bản viết tay. */
+const BINH_DUONG_HAND_PILLAR_SLUGS = new Set(["cong-ty-xay-dung-tphcm"]);
+
 export type SeedPost = {
   slug: string;
   title: string;
@@ -307,6 +311,12 @@ const seedPostsRaw: SeedPost[] = [
     "tin-tuc",
     featuredImageForSlug("cong-ty-xay-dung-nha-pho-uy-tin-tphcm"),
     congTyXayDungNhaPhoUyTinTphcm,
+  ),
+  seoPost(
+    "cong-ty-xay-dung-tphcm",
+    "tin-tuc",
+    featuredImageForSlug("cong-ty-xay-dung-tphcm"),
+    congTyXayDungTphcm,
   ),
   seoPost(
     "nha-thau-xay-nha-tron-goi-tphcm",
@@ -452,7 +462,7 @@ const seedPostsRaw: SeedPost[] = [
   ...longAnDongNaiTinTucSlugs.map((slug) =>
     seoPost(slug, "tin-tuc", featuredImageForSlug(slug), longAnDongNaiTinTucArticlesBySlug[slug]!),
   ),
-  ...binhDuongTphcmTinTucSlugs.map((slug) =>
+  ...binhDuongTphcmTinTucSlugs.filter((slug) => !BINH_DUONG_HAND_PILLAR_SLUGS.has(slug)).map((slug) =>
     seoPost(slug, "tin-tuc", featuredImageForSlug(slug), binhDuongTphcmTinTucArticlesBySlug[slug]!),
   ),
   ...mienTrungSuaNhaSlugs.map((slug) =>

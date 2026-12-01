@@ -114,7 +114,7 @@ export const suaNhaTronGoiTphcm = {
   <li><strong>Hotline / Zalo:</strong> 0909 075 668</li>
   <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
   <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, P.13, Bình Thạnh, TP.HCM</li>
-  <li><a href="/bao-gia">Máy tính báo giá</a> · <a href="/lien-he">Form liên hệ</a> · <a href="/dich-vu/cai-tao-nha-cu">Cải tạo nhà cũ</a></li>
+  <li><a href="/bao-gia">Máy tính báo giá</a> · <a href="/lien-he">Form liên hệ</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">Công ty xây dựng TP.HCM</a> · <a href="/dich-vu/cai-tao-nha-cu">Cải tạo nhà cũ</a></li>
 </ul>
 `.trim(),
 };
