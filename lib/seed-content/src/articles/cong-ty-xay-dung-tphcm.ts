@@ -1,7 +1,4 @@
 import {
-  buildCtrExcerpt,
-  buildCtrMetaDescription,
-  buildCtrMetaTitle,
   faqSection,
   homeLinkParagraph,
   imageFigure,
@@ -18,18 +15,12 @@ const IMG_3 = slugImage(SLUG, 2);
 
 /** Trang support brand — intent “công ty xây dựng TP.HCM”; money keyword giữ tại hub xây nhà trọn gói. */
 export const congTyXayDungTphcm = {
-  title: "Công Ty Xây Dựng Uy Tín Tại TP.HCM 2026 | Sao Khuê",
-  excerpt: buildCtrExcerpt(KEYWORD, {
-    slug: SLUG,
-    batchTopic: "contractor",
-    location: "TP.HCM",
-  }),
-  metaTitle: buildCtrMetaTitle(KEYWORD, { slug: SLUG, batchTopic: "contractor" }),
-  metaDescription: buildCtrMetaDescription(KEYWORD, {
-    slug: SLUG,
-    batchTopic: "contractor",
-    location: "TP.HCM",
-  }),
+  title: "Công ty xây dựng TP.HCM uy tín — Kiến Trúc Sao Khuê",
+  excerpt:
+    "Công ty xây dựng TP.HCM: pháp nhân TNHH, thiết kế–thi công nhà ở, 500+ công trình, bảo hành kết cấu 10 năm. Khảo sát miễn phí — 0909 075 668.",
+  metaTitle: "Công Ty Xây Dựng TP.HCM | Sao Khuê",
+  metaDescription:
+    "Công ty xây dựng TP.HCM — Kiến Trúc Sao Khuê: pháp nhân rõ, 500+ công trình, BH kết cấu 10 năm. Khảo sát miễn phí 0909 075 668.",
   metaKeywords:
     "công ty xây dựng tphcm, công ty xây dựng tp.hcm, công ty xây dựng uy tín tphcm, nhà thầu xây dựng tphcm, xây dựng tphcm, kiến trúc sao khuê",
   imageAlt: "công ty xây dựng tphcm — Kiến Trúc Sao Khuê thiết kế thi công nhà ở",
@@ -131,7 +122,7 @@ ${faqSection(
       a: "Sau khảo sát và nắm quy mô, thường vài ngày làm việc cho dự toán sơ bộ; báo giá chuẩn hơn khi đã có mặt bằng / thiết kế.",
     },
   ],
-  "FAQ — Câu hỏi về công ty xây dựng TP.HCM",
+  "FAQ — Câu hỏi thường gặp về công ty xây dựng TP.HCM",
 )}
 
 ${seoCtaBlock("công ty xây dựng TP.HCM")}

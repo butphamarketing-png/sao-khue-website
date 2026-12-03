@@ -20,6 +20,7 @@ export const defaultNavMenu: MenuItem[] = [
       { title: "THÔNG ĐIỆP CEO", href: `/bai-viet/${ABOUT_POST_SLUG}`, category: "gioi-thieu" },
       { title: "TẦM NHÌN - SỨ MỆNH", href: `/bai-viet/${ABOUT_POST_SLUG}`, category: "gioi-thieu" },
       { title: "HỒ SƠ NĂNG LỰC", href: "/bai-viet/so-do-to-chuc", category: "gioi-thieu" },
+      { title: "CÔNG TY XÂY DỰNG TP.HCM", href: "/tin-tuc/cong-ty-xay-dung-tphcm", category: "tin-tuc" },
     ],
   },
   {
@@ -105,7 +106,8 @@ export const defaultNavMenu: MenuItem[] = [
       { title: "Cẩm nang cải tạo nhà", href: "/cai-tao-nha" },
       { title: "Cẩm nang thiết kế", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },
       { title: "Cẩm nang xây nhà A–Z", href: "/tin-tuc/cam-nang-xay-nha-2026", category: "tin-tuc" },
-      { title: "Công ty xây dựng uy tín", href: "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm", category: "tin-tuc" },
+      { title: "Công ty xây dựng TP.HCM", href: "/tin-tuc/cong-ty-xay-dung-tphcm", category: "tin-tuc" },
+      { title: "Xây nhà phố uy tín", href: "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm", category: "tin-tuc" },
     ],
   },
   {

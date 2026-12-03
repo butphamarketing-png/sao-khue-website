@@ -208,6 +208,8 @@ const REDIRECTS = {
   "/dich-vu/sua-chua-nha": "/dich-vu/sua-nha-tron-goi-tphcm",
   "/dich-vu/sua-chua-nha-tphcm": "/dich-vu/sua-nha-tron-goi-tphcm",
   "/dich-vu/sua-nha": "/dich-vu/sua-nha-tron-goi-tphcm",
+  "/dich-vu/cong-ty-xay-dung-nha-pho-uy-tin-tphcm": "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
+  "/dich-vu/cong-ty-xay-dung-tphcm": "/tin-tuc/cong-ty-xay-dung-tphcm",
   "/dich-vu/thiet-ke-nha-pho-hien-dai-tphcm": "/tin-tuc/thiet-ke-nha-pho-hien-dai-tphcm",
   "/dich-vu/xay-nha-moi": "/dich-vu/xay-nha-tron-goi-tphcm",
   "/dich-vu/xay-nha-tron-goi": "/dich-vu/xay-nha-tron-goi-tphcm",

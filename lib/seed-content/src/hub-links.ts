@@ -20,13 +20,13 @@ export const TIN_TUC_MAIN_HUBS: HubLink[] = [
   { href: HUB_CAI_TAO, label: "Cải tạo nhà cũ TP.HCM" },
   { href: HUB_SUA_NHA, label: "Sửa nhà trọn gói TP.HCM" },
   { href: "/dich-vu/thiet-ke-nha", label: "Thiết kế nhà phố" },
-  { href: "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm", label: "Công ty xây dựng uy tín" },
+  { href: "/tin-tuc/cong-ty-xay-dung-tphcm", label: "Công ty xây dựng TP.HCM" },
 ];
 
 const BUILD_CLUSTER: HubLink[] = [
   { href: HUB_XAY_NHA, label: "Dịch vụ xây nhà trọn gói" },
   { href: "/bao-gia", label: "Bảng báo giá & máy tính" },
-  { href: "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm", label: "Công ty xây dựng uy tín" },
+  { href: "/tin-tuc/cong-ty-xay-dung-tphcm", label: "Công ty xây dựng TP.HCM" },
   { href: "/tin-tuc/quy-trinh-xay-nha-tron-goi-a-z", label: "Quy trình chìa khóa trao tay" },
   { href: "/mau-nha/2-tang", label: "Mẫu nhà 2 tầng" },
   { href: "/mau-nha/3-tang", label: "Mẫu nhà 3 tầng" },
@@ -37,7 +37,7 @@ const RENOVATION_CLUSTER: HubLink[] = [
   { href: HUB_CAI_TAO, label: "Cải tạo nhà cũ TP.HCM" },
   { href: HUB_SUA_NHA, label: "Sửa nhà trọn gói TP.HCM" },
   { href: "/dich-vu/nang-tang-nha-pho", label: "Nâng tầng nhà phố" },
-  { href: "/cong-trinh/sua-nha-quan-3", label: "Công trình cải tạo Quận 3" },
+  { href: "/cong-trinh/xay-nha-pho-binh-thanh", label: "Công trình nhà phố Bình Thạnh" },
   { href: "/bao-gia", label: "Bảng báo giá" },
 ];
 
@@ -45,7 +45,7 @@ const REPAIR_CLUSTER: HubLink[] = [
   { href: HUB_SUA_NHA, label: "Sửa nhà trọn gói TP.HCM" },
   { href: HUB_CAI_TAO, label: "Cải tạo nhà cũ" },
   { href: "/dich-vu/nang-tang-nha-pho", label: "Nâng tầng nhà phố" },
-  { href: "/cong-trinh/sua-nha-quan-3", label: "Công trình sửa nhà Quận 3" },
+  { href: "/cong-trinh/xay-nha-pho-binh-thanh", label: "Công trình nhà phố Bình Thạnh" },
   { href: "/bao-gia", label: "Bảng báo giá" },
 ];
 

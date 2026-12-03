@@ -188,6 +188,8 @@ const STATIC_PATH_REDIRECTS: [string, string][] = [
   ["/tin-tuc/xay-nha-tron-goi-tphcm", "/tin-tuc/xay-nha-tron-goi-tphcm-2026"],
   ["/dich-vu/sua-chua-nha-tphcm", HUB_SUA_NHA],
   ["/dich-vu/sua-chua-nha", HUB_SUA_NHA],
+  ["/dich-vu/cong-ty-xay-dung-tphcm", "/tin-tuc/cong-ty-xay-dung-tphcm"],
+  ["/dich-vu/cong-ty-xay-dung-nha-pho-uy-tin-tphcm", "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm"],
   ["/dich-vu/khuyen-mai-xay-dung", "/dich-vu/khuyen-mai"],
   // GSC ghosts — soft-200 homepage; 301 về bài/hub thật
   ["/tin-tuc/xay-nha-tron-goi-quan-binh-thanh", HUB_XAY_NHA],

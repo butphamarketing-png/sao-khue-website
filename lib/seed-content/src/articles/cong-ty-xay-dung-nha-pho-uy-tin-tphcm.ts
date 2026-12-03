@@ -56,7 +56,7 @@ export const congTyXayDungNhaPhoUyTinTphcm = {
 <h3>Hoàn thiện nhà phố sau thô</h3>
 <p>Trát, sơn, ốp lát, trần, cửa, lan can, thiết bị vệ sinh — khi bạn đã có khung nhà vững. Xem <a href="/dich-vu/hoan-thien-nha">hoàn thiện nhà</a>.</p>
 <h3>Cải tạo, sửa chữa, nâng tầng nhà phố cũ</h3>
-<p>Nhà đã xây 20–40 năm cần gia cố, chống thấm, mở rộng phòng hoặc <strong>nâng thêm tầng</strong>. Xem <a href="/dich-vu/sua-nha-tron-goi-tphcm">sửa nhà trọn gói</a>, <a href="/dich-vu/nang-tang-nha-pho">nâng tầng nhà phố</a>, <a href="/dich-vu/sua-chua-nha">sửa chữa nhà</a>.</p>
+<p>Nhà đã xây 20–40 năm cần gia cố, chống thấm, mở rộng phòng hoặc <strong>nâng thêm tầng</strong>. Xem <a href="/dich-vu/sua-nha-tron-goi-tphcm">sửa nhà trọn gói</a>, <a href="/dich-vu/nang-tang-nha-pho">nâng tầng nhà phố</a>.</p>
 
 <h2>Quy trình xây dựng nhà phố chuẩn — 7 bước tại Sao Khuê</h2>
 <p>Quy trình được chuẩn hóa giúp chủ nhà theo dõi tiến độ và kiểm soát chi phí — tương tự quy trình quản lý dự án mà nhiều công ty xây dựng uy tín áp dụng:</p>

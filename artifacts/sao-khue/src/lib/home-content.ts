@@ -388,6 +388,7 @@ export const defaultHomePostsBands: HomePostsBandConfig[] = [
       "xay-nha-tron-goi-binh-duong",
       "xay-nha-tron-goi-dong-nai",
       "quy-trinh-xay-nha-tron-goi-a-z",
+      "cong-ty-xay-dung-tphcm",
       "cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
       "cam-nang-xay-nha-2026",
     ],
@@ -413,6 +414,7 @@ export const defaultHomePostsBands: HomePostsBandConfig[] = [
     slugKeywords: ["cam-nang", "quy-trinh", "kinh-nghiem", "phong-thuy"],
     slugs: [
       "cam-nang-xay-nha-2026",
+      "cong-ty-xay-dung-tphcm",
       "cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
       "quy-trinh-xay-nha-tron-goi-a-z",
       "xin-giay-phep-xay-dung-tphcm",

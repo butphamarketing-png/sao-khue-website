@@ -881,7 +881,9 @@ export function toFallbackPost(seed: SeedPost, id: number): FallbackPost {
           ? "2026-11-25T10:00:00.000Z"
           : seed.slug === "xay-nha-tron-goi-tphcm-2026"
             ? "2026-11-11T00:00:00.000Z"
-            : FALLBACK_TIMESTAMP,
+            : seed.slug === "cong-ty-xay-dung-tphcm"
+              ? "2026-12-03T10:00:00.000Z"
+              : FALLBACK_TIMESTAMP,
   };
 }
 

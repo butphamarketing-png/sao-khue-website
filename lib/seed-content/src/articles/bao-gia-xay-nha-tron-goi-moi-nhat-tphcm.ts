@@ -59,7 +59,7 @@ export const baoGiaXayNhaTronGoiMoiNhatTphcm = {
     <tr><td><strong>Hoàn thiện</strong></td><td>Tùy chọn vật liệu đẹp khi đã có nhà thô vững</td><td>Phụ thuộc chất lượng phần thô trước đó</td><td>Nhà xây thô sẵn, cần nâng cấp</td></tr>
   </tbody>
 </table>
-<p>Chi tiết: <a href="/dich-vu/xay-dung-phan-tho">xây dựng phần thô</a> · <a href="/dich-vu/hoan-thien-nha">hoàn thiện nhà</a> · <a href="/dich-vu/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">xây dựng nhà phố</a>.</p>
+<p>Chi tiết: <a href="/dich-vu/xay-dung-phan-tho">xây dựng phần thô</a> · <a href="/dich-vu/hoan-thien-nha">hoàn thiện nhà</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">công ty xây dựng TP.HCM</a>.</p>
 
 <h2>Báo giá xây nhà trọn gói gồm những hạng mục nào?</h2>
 <p>Để đọc <strong>báo giá xây nhà TP.HCM</strong> đúng cách, bạn nên kiểm tra báo giá có liệt kê đủ các nhóm sau (Sao Khuê luôn đính kèm dự toán chi tiết):</p>
@@ -206,8 +206,8 @@ export const baoGiaXayNhaTronGoiMoiNhatTphcm = {
 <ul>
   <li><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói</a> — quy trình và cam kết.</li>
   <li><a href="/dich-vu/thiet-ke-nha">Thiết kế nhà</a> — tối ưu chi phí từ bản vẽ.</li>
-  <li><a href="/dich-vu/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">Xây dựng nhà phố</a> — đặc thù nhà phố.</li>
-  <li><a href="/bai-viet/luat-xay-dung-moi-nhat">Luật xây dựng</a> — tránh phạt khi xây.</li>
+  <li><a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">Xây dựng nhà phố</a> — đặc thù nhà phố.</li>
+  <li><a href="/tin-tuc/luat-xay-dung-moi-nhat">Luật xây dựng</a> — tránh phạt khi xây.</li>
   <li><a href="/bao-gia">Trang báo giá &amp; tính chi phí</a> — ước lượng online.</li>
 </ul>
 

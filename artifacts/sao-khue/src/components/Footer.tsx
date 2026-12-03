@@ -230,8 +230,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm" className="flex items-center transition-colors hover:text-accent">
-                  <ArrowRight className="mr-2 h-4 w-4" /> CÔNG TY UY TÍN
+                <Link href="/tin-tuc/cong-ty-xay-dung-tphcm" className="flex items-center transition-colors hover:text-accent">
+                  <ArrowRight className="mr-2 h-4 w-4" /> CÔNG TY XÂY DỰNG TP.HCM
                 </Link>
               </li>
 

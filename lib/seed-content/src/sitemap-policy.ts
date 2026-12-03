@@ -185,6 +185,8 @@ const CANONICAL_PATH_OVERRIDES: Record<string, string> = {
   "/dich-vu/xay-nha-tron-goi": HUB_XAY_NHA,
   "/dich-vu/xay-nha-tron-goi-tphcm-2026": HUB_XAY_NHA,
   "/tin-tuc/xay-nha-tron-goi-tphcm": "/tin-tuc/xay-nha-tron-goi-tphcm-2026",
+  "/dich-vu/cong-ty-xay-dung-tphcm": "/tin-tuc/cong-ty-xay-dung-tphcm",
+  "/dich-vu/cong-ty-xay-dung-nha-pho-uy-tin-tphcm": "/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
 };
 
 /** Path nội bộ còn sống; factory/cannibal → hub. */

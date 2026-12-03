@@ -39,7 +39,7 @@ const STATIC_PATHS: { path: string; priority: string; changefreq: string }[] = [
 function moneyPostPriority(slug: string, path: string): string {
   const s = `${slug} ${path}`.toLowerCase();
   if (
-    /bao-gia-xay-nha-tron-goi-phu-yen|xay-nha-tron-goi-tphcm|sua-nha-tron-goi-tphcm|cam-nang-xay-nha-2026|cong-ty-xay-dung-nha-pho-uy-tin/.test(
+    /bao-gia-xay-nha-tron-goi-phu-yen|xay-nha-tron-goi-tphcm|sua-nha-tron-goi-tphcm|cam-nang-xay-nha-2026|cong-ty-xay-dung-tphcm|cong-ty-xay-dung-nha-pho-uy-tin/.test(
       s,
     )
   ) {

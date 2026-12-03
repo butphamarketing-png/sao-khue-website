@@ -116,6 +116,7 @@ export default function PostPage() {
   const seoPath = seoPost ? getPostPublicPath(seoPost, menu) : undefined;
   const isRepairService = seoPost?.slug === "sua-nha-tron-goi-tphcm";
   const isTurnkeyService = seoPost?.slug === "xay-nha-tron-goi-tphcm";
+  const isContractorPage = seoPost?.slug === "cong-ty-xay-dung-tphcm";
   const isServicePage = isRepairService || isTurnkeyService;
   const postNoindex =
     Boolean((seoPost as { noindex?: boolean } | undefined)?.noindex) ||
@@ -174,6 +175,14 @@ export default function PostPage() {
               ? [
                   buildHowToSchema(
                     "Quy trình xây nhà trọn gói TPHCM",
+                    extractHowToStepsFromArticleHtml(seoPost.content),
+                  ),
+                ].filter((schema) => (schema.step as unknown[]).length >= 3)
+              : []),
+            ...(isContractorPage && seoPost?.content
+              ? [
+                  buildHowToSchema(
+                    "Quy trình làm việc với công ty xây dựng TP.HCM",
                     extractHowToStepsFromArticleHtml(seoPost.content),
                   ),
                 ].filter((schema) => (schema.step as unknown[]).length >= 3)

@@ -88,7 +88,7 @@ export const xayNhaTronGoiTphcm2026Tin = {
 <h2>Đọc tiếp</h2>
 <ul>
   <li>Đơn giá, phạm vi gói, thanh toán và bảo hành của Sao Khuê: <a href="/dich-vu/xay-nha-tron-goi-tphcm">xây nhà trọn gói TPHCM</a>.</li>
-  <li>Tiêu chí chọn nhà thầu: <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty xây nhà phố uy tín tại TP.HCM</a>.</li>
+  <li>Hồ sơ <a href="/tin-tuc/cong-ty-xay-dung-tphcm">công ty xây dựng TP.HCM</a> · chuyên sâu <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">xây nhà phố uy tín</a>.</li>
   <li>Nhà đang ở chỉ cần sửa: <a href="/dich-vu/sua-nha-tron-goi-tphcm">sửa nhà trọn gói</a>. Đổi bố trí, làm lại mặt tiền: <a href="/dich-vu/cai-tao-nha-cu">cải tạo nhà cũ</a>.</li>
 </ul>
 `.trim(),
