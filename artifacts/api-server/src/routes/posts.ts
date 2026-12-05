@@ -1,12 +1,13 @@
 import { Router, type IRouter, type Request, type Response } from "express";
 import { db, postsTable } from "@workspace/db";
-import { eq, desc, inArray } from "drizzle-orm";
+import { eq, desc, inArray, and, sql } from "drizzle-orm";
 import { z } from "zod";
 import {
   categoriesForFilter,
   getFallbackPost,
   listFallbackPosts,
   mergePostMedia,
+  shouldNoindexPostSlug,
 } from "@workspace/seed-content";
 import { isAdmin } from "../lib/auth";
 
@@ -77,18 +78,31 @@ router.get("/posts", async (req, res) => {
   const limitRaw = typeof req.query.limit === "string" ? parseInt(req.query.limit, 10) : undefined;
   const limit = limitRaw && !isNaN(limitRaw) ? Math.min(Math.max(limitRaw, 1), 2000) : undefined;
   const full = wantsFullPosts(req);
+  const includeThin = req.query.thin === "1" || req.query.thin === "true";
+  const dumpFactory = full || includeThin;
+  const cap = limit ?? (dumpFactory ? undefined : 800);
 
   try {
-    // List cards không cần HTML bài — bỏ content mặc định (giảm ~300KB+/request).
-    // Admin SEO/editor: ?full=1
+    // List cards không cần HTML bài — bỏ content mặc định.
+    // DB đang có ~6.8k bài factory (-skNN / -ngan): dump hết JSON ~6MB / 10s → admin đứng hình.
+    // Mặc định: loại factory trên SQL, rồi lọc noindex, cap 800 nếu client không gửi limit.
     const q = full
       ? db.select().from(postsTable).orderBy(desc(postsTable.createdAt)).$dynamic()
       : db.select(listPostColumns).from(postsTable).orderBy(desc(postsTable.createdAt)).$dynamic();
-    if (category) q.where(inArray(postsTable.category, categoriesForFilter(category)));
-    if (limit) q.limit(limit);
+    const filters = [];
+    if (category) filters.push(inArray(postsTable.category, categoriesForFilter(category)));
+    if (!dumpFactory) {
+      filters.push(
+        sql`${postsTable.slug} NOT LIKE '%-ngan' AND ${postsTable.slug} !~* '-sk[0-9]+$'`,
+      );
+    }
+    if (filters.length) q.where(and(...filters));
+    if (cap) q.limit(cap);
     const rows = await q;
+    const visible = dumpFactory ? rows : rows.filter((row) => !shouldNoindexPostSlug(row.slug));
+    const sliced = limit ? visible.slice(0, limit) : visible;
     res.json(
-      rows.map((row) =>
+      sliced.map((row) =>
         mergePostMedia(
           serialize({ ...row, content: full ? (row as { content?: string }).content ?? "" : "" }) as any,
           getFallbackPost(row.slug),
@@ -98,7 +112,10 @@ router.get("/posts", async (req, res) => {
     );
   } catch (err) {
     console.error("[posts] list failed, using fallback", err);
-    res.json(slimFallbackPosts({ category, limit, full }));
+    const fallback = slimFallbackPosts({ category, limit, full });
+    res.json(
+      full || includeThin ? fallback : fallback.filter((p) => !shouldNoindexPostSlug(p.slug)),
+    );
   }
 });
 

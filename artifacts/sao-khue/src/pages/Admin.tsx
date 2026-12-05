@@ -514,9 +514,10 @@ export default function Admin() {
     logout,
   } = useAuth();
   const qc = useQueryClient();
-  const { data: posts, refetch: refetchPosts } = useListPosts(undefined, {
-    query: { enabled: isAuthenticated },
-  });
+  const { data: posts, refetch: refetchPosts } = useListPosts(
+    { limit: 500 },
+    { query: { enabled: isAuthenticated } },
+  );
   const { data: siteData, refetch: refetchSettings } = useGetSiteSettings({
     query: { enabled: isAuthenticated },
   });

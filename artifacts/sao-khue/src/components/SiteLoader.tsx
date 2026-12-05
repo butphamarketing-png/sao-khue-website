@@ -15,13 +15,23 @@ function waitForPageReady(): Promise<void> {
   });
 }
 
+function isAdminPath(): boolean {
+  if (typeof window === "undefined") return false;
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  return path === "/admin" || path.startsWith("/admin/");
+}
+
 export function SiteLoader() {
   const s = useSiteSettings();
   const slogan = useTopBarSlogan();
-  const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(() => !isAdminPath());
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
+    if (isAdminPath()) {
+      markSiteLoaderDone();
+      return;
+    }
     const startedAt = Date.now();
     let disposed = false;
 
