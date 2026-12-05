@@ -13,6 +13,7 @@ import {
   type Post,
   type SiteSettingsInput,
   getGetSiteSettingsQueryKey,
+  getPostBySlug,
   useCreatePost,
   useDeletePost,
   useGetSiteSettings,
@@ -513,8 +514,12 @@ export default function Admin() {
     logout,
   } = useAuth();
   const qc = useQueryClient();
-  const { data: posts, refetch: refetchPosts } = useListPosts({ full: true });
-  const { data: siteData, refetch: refetchSettings } = useGetSiteSettings();
+  const { data: posts, refetch: refetchPosts } = useListPosts(undefined, {
+    query: { enabled: isAuthenticated },
+  });
+  const { data: siteData, refetch: refetchSettings } = useGetSiteSettings({
+    query: { enabled: isAuthenticated },
+  });
   const create = useCreatePost();
   const update = useUpdatePost();
   const remove = useDeletePost();
@@ -544,6 +549,7 @@ export default function Admin() {
   const [adminEmail, setAdminEmail] = useState("butphamarketing@gmail.com");
   const [adminPassword, setAdminPassword] = useState("");
   const [adminSubmitting, setAdminSubmitting] = useState(false);
+  const [editorLoading, setEditorLoading] = useState(false);
 
   const [settingsForm, setSettingsForm] =
     useState<ExtendedSiteSettingsInput>(defaultExtendedSettings);
@@ -733,7 +739,10 @@ export default function Admin() {
       : items.filter((post) => post.category === postCategoryFilter);
 
   const seoSummary = useMemo(
-    () => summarizeSeoAudits(items.map((p) => auditPostSeo(p, items))),
+    () =>
+      summarizeSeoAudits(
+        items.filter((p) => (p.content ?? "").trim()).map((p) => auditPostSeo(p, items)),
+      ),
     [items],
   );
   const inboxUnread = useMemo(
@@ -928,16 +937,42 @@ export default function Admin() {
     setDraftNotice(null);
   }
 
-  function duplicateFromPost(post: Post) {
+  async function openExistingPost(post: Post) {
+    if ((post.content ?? "").trim()) {
+      setEditing(post);
+      return;
+    }
+    setEditorLoading(true);
+    try {
+      const full = await getPostBySlug(post.slug);
+      setEditing(full);
+    } catch {
+      setEditing(post);
+    } finally {
+      setEditorLoading(false);
+    }
+  }
+
+  async function duplicateFromPost(post: Post) {
     const slugs = items.map((p) => p.slug);
     const newSlug = duplicatePostSlug(post.slug, slugs);
+    setEditorLoading(true);
+    let content = post.content ?? "";
+    if (!content.trim()) {
+      try {
+        content = (await getPostBySlug(post.slug)).content ?? "";
+      } catch {
+        /* keep slim copy */
+      }
+    }
+    setEditorLoading(false);
     setEditing(null);
     setPostForm({
       slug: newSlug,
       title: `${post.title} (bản sao)`,
       category: post.category,
       excerpt: post.excerpt,
-      content: post.content,
+      content,
       imageUrl: post.imageUrl,
       imageAlt: post.imageAlt ?? "",
       imageCaption: post.imageCaption ?? post.imageAlt ?? "",
@@ -1577,7 +1612,7 @@ export default function Admin() {
                       <button
                         key={post.id}
                         type="button"
-                        onClick={() => setEditing(post)}
+                        onClick={() => void openExistingPost(post)}
                         className={`w-full rounded-2xl border p-4 text-left transition ${
                           editing?.id === post.id
                             ? "border-[#17579d] bg-[#eef6ff] shadow-sm"
@@ -3281,7 +3316,7 @@ export default function Admin() {
               posts={items}
               gscConfigured={Boolean(parseGscVerificationToken(settingsForm.gscVerification))}
               gaConfigured={Boolean(parseGaMeasurementId(settingsForm.gaTrackingId))}
-              onEditPost={(post) => setEditing(post)}
+              onEditPost={(post) => void openExistingPost(post)}
             />
           </div>
         );
@@ -3312,20 +3347,29 @@ export default function Admin() {
   }
 
   return (
-    <AdminV2Shell
-      userLabel={user?.firstName || user?.email || "Admin"}
-      view={view}
-      setView={setView}
-      expandedGroup={expandedGroup}
-      toggleGroup={toggleGroup}
-      logout={logout}
-      inboxUnreadCount={inboxUnread}
-      postsCategoryFilter={postCategoryFilter}
-      postCounts={postCounts}
-      onOpenPosts={openPostsView}
-    >
-      {renderContent()}
-    </AdminV2Shell>
+    <>
+      {editorLoading && (
+        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-slate-900/20 backdrop-blur-[1px]">
+          <div className="rounded-xl bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-lg">
+            Đang tải bài viết…
+          </div>
+        </div>
+      )}
+      <AdminV2Shell
+        userLabel={user?.firstName || user?.email || "Admin"}
+        view={view}
+        setView={setView}
+        expandedGroup={expandedGroup}
+        toggleGroup={toggleGroup}
+        logout={logout}
+        inboxUnreadCount={inboxUnread}
+        postsCategoryFilter={postCategoryFilter}
+        postCounts={postCounts}
+        onOpenPosts={openPostsView}
+      >
+        {renderContent()}
+      </AdminV2Shell>
+    </>
   );
 }
 

@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Switch, Route, Router as WouterRouter, Redirect, useParams } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -18,13 +19,28 @@ import MauNhaDetail from "@/pages/MauNhaDetail";
 import Contact from "@/pages/Contact";
 import CategoryPage from "@/pages/CategoryPage";
 import PostPage from "@/pages/PostPage";
-import Admin from "@/pages/Admin";
 import { SiteHead } from "@/components/SiteHead";
 import { SiteLoader } from "@/components/SiteLoader";
 import { SiteVisitTracker } from "@/components/SiteVisitTracker";
 import { QuoteRequestProvider } from "@/lib/quote-request-context";
 import { LegacySlugRedirect } from "@/components/LegacySlugRedirect";
 import { BaiVietCanonicalRedirect } from "@/components/BaiVietCanonicalRedirect";
+
+const Admin = lazy(() => import("@/pages/Admin"));
+
+function AdminRoute() {
+  return (
+    <Suspense
+      fallback={
+        <div className="flex min-h-screen items-center justify-center bg-slate-50 text-sm text-slate-500">
+          Đang tải khu vực quản trị…
+        </div>
+      }
+    >
+      <Admin />
+    </Suspense>
+  );
+}
 
 const queryClient = new QueryClient();
 
@@ -51,7 +67,7 @@ function Router() {
       <Route path="/mau-nha/:category/:slug" component={MauNhaDetail} />
       <Route path="/mau-nha/:category" component={MauNhaList} />
       <Route path="/mau-nha" component={MauNhaHub} />
-      <Route path="/admin" component={Admin} />
+      <Route path="/admin" component={AdminRoute} />
       <Route path="/adminbp">
         <Redirect to="/admin" />
       </Route>
