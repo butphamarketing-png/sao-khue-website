@@ -43,8 +43,11 @@ function parseServiceAccount(): ServiceAccount | null {
   }
 }
 
+/** GA4 Sao Khuê (account butphamarketing, stream G-WGDHV88C2B). Env ghi đè được. */
+const DEFAULT_GA4_PROPERTY_ID = "539916263";
+
 function propertyId(): string | null {
-  const raw = process.env.GA4_PROPERTY_ID?.trim();
+  const raw = process.env.GA4_PROPERTY_ID?.trim() || DEFAULT_GA4_PROPERTY_ID;
   if (!raw) return null;
   return raw.replace(/^properties\//, "");
 }
