@@ -97,7 +97,10 @@ router.get("/posts", async (req, res) => {
       );
     }
     if (filters.length) q.where(and(...filters));
-    if (cap) q.limit(cap);
+    // Không LIMIT đúng số client trước khi lọc noindex — bài mới nhất không -sk vẫn là factory/quận,
+    // ?limit=5 và ?limit=100 từng trả [] / 1 bài trên production.
+    if (dumpFactory && cap) q.limit(cap);
+    else q.limit(2000);
     const rows = await q;
     const visible = dumpFactory ? rows : rows.filter((row) => !shouldNoindexPostSlug(row.slug));
     const sliced = limit ? visible.slice(0, limit) : visible;
