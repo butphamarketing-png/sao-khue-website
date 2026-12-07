@@ -92,12 +92,22 @@ ${knownEntries},
 };
 
 function redirect301(path, requestUrl) {
-  const target = new URL(path, requestUrl);
-  target.hostname = "www.kientrucsaokhue.com";
-  if (target.pathname.length > 1 && target.pathname.endsWith("/")) {
-    target.pathname = target.pathname.slice(0, -1);
+  // Location tuyệt đối https://www… — Vercel Response.redirect() hay rút thành path tương đối,
+  // GSC ghi "Lỗi chuyển hướng" (8 URL factory 5–7/12/2026).
+  const dest = new URL(path, "https://www.kientrucsaokhue.com");
+  dest.protocol = "https:";
+  dest.hostname = "www.kientrucsaokhue.com";
+  dest.port = "";
+  if (dest.pathname.length > 1 && dest.pathname.endsWith("/")) {
+    dest.pathname = dest.pathname.slice(0, -1);
   }
-  return Response.redirect(target.toString(), 301);
+  return new Response(null, {
+    status: 301,
+    headers: {
+      Location: dest.toString(),
+      "Cache-Control": "public, max-age=86400",
+    },
+  });
 }
 
 function notFound404() {
