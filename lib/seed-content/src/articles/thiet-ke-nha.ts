@@ -24,7 +24,7 @@ export const thietKeNha = {
 <h2>Phong cách thiết kế phổ biến</h2>
 <ul>
   <li>Nhà phố hiện đại, tối giản.</li>
-  <li>Tân cổ điển, Indochine.</li>
+  <li>Tân cổ điển, Indochine — biệt thự xem <a href="/dich-vu/thiet-ke-biet-thu">thiết kế biệt thự</a>.</li>
   <li>Biệt thự sân vườn, mái Thái.</li>
   <li>Nhà phố kinh doanh tầng trệt.</li>
 </ul>

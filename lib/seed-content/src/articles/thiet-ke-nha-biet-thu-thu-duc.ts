@@ -39,7 +39,7 @@ export const thietKeNhaBietThuThuDuc = {
 <p>Tùy vật liệu; tham khảo <a href="/bao-gia">bảng giá</a> hoặc gọi khảo sát.</p>
 
 <h2>Liên hệ</h2>
-<p><strong>0909 075 668</strong> · <a href="/bao-gia">Bảng báo giá</a> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/tin-tuc/xay-biet-thu-tphcm">xây biệt thự TP.HCM</a></p>
+<p><strong>0909 075 668</strong> · <a href="/bao-gia">Bảng báo giá</a> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/dich-vu/xay-dung-biet-thu">xây dựng biệt thự</a></p>
 
 <h2>Đất Thủ Đức: KDC vs phố cũ</h2>
 <p>KDC quy chuẩn facade; phố cũ Hiệp Bình / gần rạch cần địa chất. Biệt thự 200m² sân vườn khác nhà phố 5×18m — không dùng một đơn giá m². Hàng rào, hồ, cây tính riêng khỏi thô.</p>
@@ -49,7 +49,7 @@ export const thietKeNhaBietThuThuDuc = {
 <ul>
   <li><strong>Hướng &amp; gió:</strong> Mở cửa chính theo trục gió; che nắng Tây bằng lam hoặc hiên.</li>
   <li><strong>Kết cấu:</strong> Móng theo địa chất KDC hoặc ven rạch; không copy bản vẽ nhà phố hẹp.</li>
-  <li><strong>Thi công:</strong> Xem thêm <a href="/tin-tuc/xay-biet-thu-tphcm">xây biệt thự TP.HCM</a> — một HĐ thiết kế–thi công giảm lệch 3D.</li>
+  <li><strong>Thi công:</strong> Xem thêm <a href="/dich-vu/xay-dung-biet-thu">xây dựng biệt thự</a> — một HĐ thiết kế–thi công giảm lệch 3D.</li>
 </ul>
 
 <h2>Bàn giao và bước tiếp theo</h2>

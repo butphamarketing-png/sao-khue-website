@@ -47,7 +47,7 @@ export const defaultNavMenu: MenuItem[] = [
       { title: "DỊCH VỤ THIẾT KẾ", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },
       { title: "THIẾT KẾ NHÀ ĐẸP TP.HCM", href: "/thiet-ke", category: "dich-vu" },
       { title: "THIẾT KẾ NHÀ ĐẸP ĐẮK LẮK", href: "/tin-tuc/thiet-ke-nha-dep-dak-lak", category: "tin-tuc" },
-      { title: "THIẾT KẾ BIỆT THỰ", href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", category: "cong-trinh" },
+      { title: "THIẾT KẾ BIỆT THỰ", href: "/dich-vu/thiet-ke-biet-thu", category: "dich-vu" },
       { title: "THIẾT KẾ NỘI THẤT", href: "/cong-trinh/thiet-ke-nha-phong-cach-hien-dai", category: "cong-trinh" },
       { title: "BÁO GIÁ XÂY NHÀ", href: "/bao-gia" },
       { title: "QUY TRÌNH THIẾT KẾ", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },
@@ -102,7 +102,7 @@ export const defaultNavMenu: MenuItem[] = [
     category: "tin-tuc",
     children: [
       { title: "Cẩm nang nhà phố", href: "/tin-tuc/cam-nang-xay-nha-2026", category: "tin-tuc" },
-      { title: "Cẩm nang biệt thự", href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", category: "cong-trinh" },
+      { title: "Cẩm nang biệt thự", href: "/dich-vu/thiet-ke-biet-thu", category: "dich-vu" },
       { title: "Cẩm nang cải tạo nhà", href: "/cai-tao-nha" },
       { title: "Cẩm nang thiết kế", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },
       { title: "Cẩm nang xây nhà A–Z", href: "/tin-tuc/cam-nang-xay-nha-2026", category: "tin-tuc" },
