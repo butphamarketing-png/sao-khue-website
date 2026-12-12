@@ -30,7 +30,7 @@ ${imageFigure(IMG_1, FOCUS, 1)}
 <ul>
   <li><strong>Biệt thự phố / liền kề:</strong> Lô đất 150–300 m², mặt tiền rộng, có sân trước nhỏ.</li>
   <li><strong>Biệt thự sân vườn:</strong> Diện tích đất lớn, nhiều cây xanh, sân trong — xem <a href="/cong-trinh/thiet-ke-nha-biet-thu-thu-duc">công trình biệt thự Thủ Đức</a>.</li>
-  <li><strong>Biệt thự tân cổ điển:</strong> Cột, phào, mặt đứng đối xứng — hồ sơ nằm ở <a href="/dich-vu/thiet-ke-biet-thu">thiết kế biệt thự</a>.</li>
+  <li><strong>Biệt thự tân cổ điển:</strong> Cột, phào, mặt đứng đối xứng — hồ sơ nằm ở <a href="/dich-vu/thiet-ke-biet-thu">thiết kế biệt thự</a>. Đọc thêm <a href="/tin-tuc/xay-biet-thu">xây biệt thự</a> và <a href="/tin-tuc/xay-dung-biet-thu-tphcm">xây tại TP.HCM</a>.</li>
   <li><strong>Biệt thự hồ bơi:</strong> Có hồ bơi, khu BBQ, lounge ngoài trời — phong cách nghỉ dưỡng.</li>
   <li><strong>Biệt thự mini:</strong> 2–3 tầng trên lô vừa, thiết kế mở tối ưu không gian.</li>
 </ul>

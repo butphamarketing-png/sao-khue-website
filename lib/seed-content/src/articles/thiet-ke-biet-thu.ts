@@ -119,6 +119,15 @@ ${buildInlineImageFigure(
   <li>Chống thấm mái, ban công và hồ ngay trong hạng mục, không để sau bàn giao.</li>
 </ul>
 
+<h2>Bài viết cùng chủ đề</h2>
+<ul>
+  <li><a href="/tin-tuc/biet-thu-tan-co-dien">Biệt thự tân cổ điển</a> — cột, phào, mái.</li>
+  <li><a href="/tin-tuc/xay-biet-thu">Xây biệt thự</a> — hợp đồng và đơn giá.</li>
+  <li><a href="/tin-tuc/thi-cong-biet-thu">Thi công biệt thự</a> — móng, khung, nghiệm thu.</li>
+  <li><a href="/tin-tuc/xay-dung-biet-thu-tphcm">Xây dựng biệt thự TP.HCM</a> — đất và giấy phép.</li>
+  <li><a href="/tin-tuc/xay-dung-nha-tan-co-dien-tphcm">Xây dựng nhà tân cổ điển TP.HCM</a> — biệt thự và nhà phố.</li>
+</ul>
+
 ${homeLinkParagraph("Xem thêm")}
 
 ${faqSection([
