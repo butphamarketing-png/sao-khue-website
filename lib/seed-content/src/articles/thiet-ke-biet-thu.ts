@@ -12,7 +12,7 @@ export const thietKeBietThu = {
   title: "Thiết Kế Biệt Thự — Tân Cổ Điển, 2 Tầng Và Sân Vườn",
   excerpt:
     "Thiết kế biệt thự: mặt bằng, phối cảnh 3D, biệt thự tân cổ điển và hồ sơ trước khi xây. Sao Khuê khảo sát tại TP.HCM — 0909 075 668.",
-  metaTitle: "Thiết Kế Biệt Thự Tân Cổ Điển | Sao Khuê",
+  metaTitle: "Thiết Kế Biệt Thự — Tân Cổ Điển TP.HCM | Sao Khuê",
   metaDescription:
     "Thiết kế biệt thự TP.HCM: tân cổ điển, 2–3 tầng, sân vườn. Mặt bằng, phối cảnh 3D và dự toán. Khảo sát miễn phí, báo giá minh bạch — 0909 075 668.",
   metaKeywords:

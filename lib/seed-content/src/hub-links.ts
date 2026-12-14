@@ -51,10 +51,34 @@ const REPAIR_CLUSTER: HubLink[] = [
 
 const DESIGN_CLUSTER: HubLink[] = [
   { href: "/dich-vu/thiet-ke-nha", label: "Dịch vụ thiết kế nhà" },
+  { href: "/dich-vu/thiet-ke-biet-thu", label: "Thiết kế biệt thự" },
   { href: "/thiet-ke", label: "Trang thiết kế kiến trúc" },
   { href: "/cong-trinh/thiet-ke-nha-phong-cach-hien-dai", label: "Nhà phố hiện đại" },
   { href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", label: "Biệt thự Thủ Đức" },
-  { href: HUB_XAY_NHA, label: "Xây nhà trọn gói" },
+  { href: "/dich-vu/xay-dung-biet-thu", label: "Xây dựng biệt thự" },
+];
+
+/** Cụm biệt thự — không đẩy về hub nhà phố trọn gói. */
+const VILLA_HUB_SLUGS = new Set([
+  "thiet-ke-biet-thu",
+  "xay-dung-biet-thu",
+  "biet-thu-tan-co-dien",
+  "xay-biet-thu",
+  "thi-cong-biet-thu",
+  "xay-dung-biet-thu-tphcm",
+  "xay-dung-nha-tan-co-dien-tphcm",
+]);
+
+const VILLA_CLUSTER: HubLink[] = [
+  { href: "/dich-vu/thiet-ke-biet-thu", label: "Thiết kế biệt thự" },
+  { href: "/dich-vu/xay-dung-biet-thu", label: "Xây dựng biệt thự" },
+  { href: "/tin-tuc/biet-thu-tan-co-dien", label: "Biệt thự tân cổ điển" },
+  { href: "/tin-tuc/xay-biet-thu", label: "Xây biệt thự" },
+  { href: "/tin-tuc/thi-cong-biet-thu", label: "Thi công biệt thự" },
+  { href: "/tin-tuc/xay-dung-biet-thu-tphcm", label: "Xây dựng biệt thự TP.HCM" },
+  { href: "/tin-tuc/xay-dung-nha-tan-co-dien-tphcm", label: "Nhà tân cổ điển TP.HCM" },
+  { href: "/bao-gia", label: "Bảng báo giá" },
+  { href: "/lien-he", label: "Đặt lịch khảo sát" },
 ];
 
 const DISTRICT_HUBS: { match: RegExp; link: HubLink }[] = [
@@ -144,6 +168,10 @@ export function resolvePostHubLinks(slug: string, category = "tin-tuc"): HubLink
       { href: "/bao-gia", label: "Bảng báo giá" },
       { href: "/lien-he", label: "Đặt lịch khảo sát" },
     ]).slice(0, 10);
+  }
+
+  if (VILLA_HUB_SLUGS.has(slug)) {
+    return dedupeLinks(VILLA_CLUSTER.filter((link) => !link.href.endsWith(`/${slug}`))).slice(0, 8);
   }
 
   const topic = classifyPostTopic(slug);

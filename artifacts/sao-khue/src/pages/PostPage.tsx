@@ -116,8 +116,10 @@ export default function PostPage() {
   const seoPath = seoPost ? getPostPublicPath(seoPost, menu) : undefined;
   const isRepairService = seoPost?.slug === "sua-nha-tron-goi-tphcm";
   const isTurnkeyService = seoPost?.slug === "xay-nha-tron-goi-tphcm";
+  const isVillaDesign = seoPost?.slug === "thiet-ke-biet-thu";
+  const isVillaBuild = seoPost?.slug === "xay-dung-biet-thu";
   const isContractorPage = seoPost?.slug === "cong-ty-xay-dung-tphcm";
-  const isServicePage = isRepairService || isTurnkeyService;
+  const isServicePage = isRepairService || isTurnkeyService || isVillaDesign || isVillaBuild;
   const postNoindex =
     Boolean((seoPost as { noindex?: boolean } | undefined)?.noindex) ||
     (seoPost ? shouldNoindexPostSlug(seoPost.slug) : false);
@@ -138,24 +140,43 @@ export default function PostPage() {
           jsonLd: [
             isServicePage
               ? buildServiceSchema({
-                  name: isTurnkeyService ? "Xây nhà trọn gói TPHCM" : seoPost.title,
+                  name: isTurnkeyService
+                    ? "Xây nhà trọn gói TPHCM"
+                    : isVillaDesign
+                      ? "Thiết kế biệt thự"
+                      : isVillaBuild
+                        ? "Xây dựng biệt thự"
+                        : seoPost.title,
                   description: postDescription,
                   url: absoluteUrl(seoPath),
                   providerName: brandName,
-                  serviceType: isTurnkeyService ? "Xây nhà trọn gói TPHCM" : "Sửa nhà trọn gói",
+                  serviceType: isTurnkeyService
+                    ? "Xây nhà trọn gói TPHCM"
+                    : isVillaDesign
+                      ? "Thiết kế biệt thự"
+                      : isVillaBuild
+                        ? "Xây dựng biệt thự"
+                        : "Sửa nhà trọn gói",
                   areaServed: "Thành phố Hồ Chí Minh",
                   image: seoPost.imageUrl,
-                  telephone: isTurnkeyService || isRepairService ? "+84909075668" : undefined,
+                  telephone:
+                    isTurnkeyService || isRepairService || isVillaDesign || isVillaBuild
+                      ? "+84909075668"
+                      : undefined,
                   streetAddress:
                     isTurnkeyService || isRepairService ? "245/8 Bình Lợi, Phường 13" : undefined,
                   pricePerSqm: isTurnkeyService
                     ? { low: 4850000, high: 6700000 }
                     : isRepairService
                       ? { low: 1500000, high: 15000000 }
-                      : undefined,
+                      : isVillaBuild
+                        ? { low: 5500000, high: 8000000 }
+                        : undefined,
                   offerDescription: isRepairService
                     ? "Đơn giá tham khảo theo m² sàn (sơn lát nhẹ đến cải tạo toàn căn). Bóc theo hạng mục sau khảo sát."
-                    : undefined,
+                    : isVillaBuild
+                      ? "Đơn giá tham khảo mỗi m² sàn biệt thự. Chưa gồm sân, hàng rào, hồ và phào chỉ."
+                      : undefined,
                   dateModified: isServicePage ? seoPost.updatedAt : undefined,
                 })
               : buildArticleSchema({

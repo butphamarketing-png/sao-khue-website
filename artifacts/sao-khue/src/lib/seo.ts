@@ -298,6 +298,8 @@ export type AggregateRatingInput = {
 
 const DEFAULT_SERVICE_OFFERS = [
   { name: "Xây nhà trọn gói TPHCM", url: "/dich-vu/xay-nha-tron-goi-tphcm" },
+  { name: "Thiết kế biệt thự", url: "/dich-vu/thiet-ke-biet-thu" },
+  { name: "Xây dựng biệt thự", url: "/dich-vu/xay-dung-biet-thu" },
   { name: "Thiết kế nhà phố", url: "/dich-vu/thiet-ke-nha" },
   { name: "Sửa nhà trọn gói TP.HCM", url: "/dich-vu/sua-nha-tron-goi-tphcm" },
   { name: "Báo giá xây dựng", url: "/bao-gia" },
@@ -353,6 +355,8 @@ export function buildLocalBusinessSchema(
       "Báo giá xây nhà",
       "Cải tạo nhà cũ",
       "Thiết kế nhà phố",
+      "Thiết kế biệt thự",
+      "Xây dựng biệt thự",
     ],
     makesOffer: DEFAULT_SERVICE_OFFERS.map((s) => ({
       "@type": "Offer",
@@ -728,9 +732,12 @@ export function findMenuSectionPathForPost(
   menu: MenuItem[] = defaultNavMenu,
 ): string | null {
   const leaf = getPostUrlLeaf(post, menu);
-  if (!leaf) return CATEGORY_CRUMBS[post.category]?.path ?? null;
+  const categoryPath = CATEGORY_CRUMBS[post.category]?.path ?? null;
+  if (!leaf) return categoryPath;
+  const postPath = getPostPublicPath(post, menu);
   const child = getMenuChildren(post.category, menu).find(
     (c) => getMenuLeafSlug(c.href) === leaf,
   );
-  return child?.href ?? CATEGORY_CRUMBS[post.category]?.path ?? null;
+  if (!child || child.href === postPath) return categoryPath;
+  return child.href;
 }

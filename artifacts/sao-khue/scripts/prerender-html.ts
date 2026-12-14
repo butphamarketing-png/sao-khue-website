@@ -181,6 +181,7 @@ function buildStaticPages(): PrerenderPage[] {
         <ul>
           <li><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói TP.HCM</a> — thô + hoàn thiện, đơn giá tham khảo 4,85–6,7 triệu/m².</li>
           <li><a href="/dich-vu/sua-nha-tron-goi-tphcm">Sửa nhà trọn gói TP.HCM</a> — làm mới, đổi công năng, gia cố; báo giá theo hạng mục.</li>
+          <li><a href="/dich-vu/thiet-ke-biet-thu">Thiết kế biệt thự</a> · <a href="/dich-vu/xay-dung-biet-thu">Xây dựng biệt thự</a> — tân cổ điển, sân vườn, đơn giá tham khảo 5,5–8 triệu/m².</li>
           <li><a href="/dich-vu/xay-dung-phan-tho">Xây phần thô</a> · <a href="/dich-vu/thiet-ke-nha">Thiết kế nhà</a> · <a href="/dich-vu/cai-tao-nha-cu">Cải tạo nhà cũ</a>.</li>
         </ul>
         <h2>Công trình đã bàn giao</h2>
@@ -557,13 +558,28 @@ function buildPostPages(posts: PrerenderPost[]): PrerenderPage[] {
     const modified = (post.updatedAt ?? editorialUpdatedAt ?? publishedAt).slice(0, 10);
     const isTurnkey = post.slug === "xay-nha-tron-goi-tphcm";
     const isRepair = post.slug === "sua-nha-tron-goi-tphcm";
+    const isVillaDesign = post.slug === "thiet-ke-biet-thu";
+    const isVillaBuild = post.slug === "xay-dung-biet-thu";
+    const isVillaService = isVillaDesign || isVillaBuild;
     const pageSchema =
-      isRepair || isTurnkey
+      isRepair || isTurnkey || isVillaService
         ? {
             "@context": "https://schema.org",
             "@type": "Service",
-            name: isTurnkey ? "Xây nhà trọn gói TPHCM" : post.title,
-            serviceType: isTurnkey ? "Xây nhà trọn gói TPHCM" : "Sửa nhà trọn gói",
+            name: isTurnkey
+              ? "Xây nhà trọn gói TPHCM"
+              : isVillaDesign
+                ? "Thiết kế biệt thự"
+                : isVillaBuild
+                  ? "Xây dựng biệt thự"
+                  : post.title,
+            serviceType: isTurnkey
+              ? "Xây nhà trọn gói TPHCM"
+              : isVillaDesign
+                ? "Thiết kế biệt thự"
+                : isVillaBuild
+                  ? "Xây dựng biệt thự"
+                  : "Sửa nhà trọn gói",
             description,
             url: absoluteUrl(SITE_URL, path),
             dateModified: modified,
@@ -575,13 +591,21 @@ function buildPostPages(posts: PrerenderPost[]): PrerenderPage[] {
               name: BRAND,
               telephone: "+84909075668",
               openingHours: "Mo-Sa 08:00-17:30",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "245/8 Bình Lợi, Phường 13",
-                addressLocality: "Bình Thạnh",
-                addressRegion: "Hồ Chí Minh",
-                addressCountry: "VN",
-              },
+              address: isVillaService
+                ? {
+                    "@type": "PostalAddress",
+                    streetAddress: "36 Đường 27, KDC Vạn Phúc",
+                    addressLocality: "Thủ Đức",
+                    addressRegion: "Hồ Chí Minh",
+                    addressCountry: "VN",
+                  }
+                : {
+                    "@type": "PostalAddress",
+                    streetAddress: "245/8 Bình Lợi, Phường 13",
+                    addressLocality: "Bình Thạnh",
+                    addressRegion: "Hồ Chí Minh",
+                    addressCountry: "VN",
+                  },
             },
             areaServed: { "@type": "City", name: "Thành phố Hồ Chí Minh" },
             offers: isTurnkey
@@ -595,7 +619,7 @@ function buildPostPages(posts: PrerenderPost[]): PrerenderPage[] {
                     "Đơn giá tham khảo mỗi m² sàn ở. Chưa gồm móng cọc, mái, phụ phí hẻm và lệ phí.",
                   url: absoluteUrl(SITE_URL, path),
                 }
-              : isRepair
+                : isRepair
                 ? {
                     "@type": "AggregateOffer",
                     priceCurrency: "VND",
@@ -606,7 +630,18 @@ function buildPostPages(posts: PrerenderPost[]): PrerenderPage[] {
                       "Đơn giá tham khảo theo m² sàn (sơn lát nhẹ đến cải tạo toàn căn). Bóc theo hạng mục sau khảo sát.",
                     url: absoluteUrl(SITE_URL, path),
                   }
-                : undefined,
+                : isVillaBuild
+                  ? {
+                      "@type": "AggregateOffer",
+                      priceCurrency: "VND",
+                      lowPrice: 5500000,
+                      highPrice: 8000000,
+                      unitText: "m² sàn ở",
+                      description:
+                        "Đơn giá tham khảo mỗi m² sàn biệt thự. Chưa gồm sân, hàng rào, hồ và phào chỉ.",
+                      url: absoluteUrl(SITE_URL, path),
+                    }
+                  : undefined,
           }
         : {
             "@context": "https://schema.org",

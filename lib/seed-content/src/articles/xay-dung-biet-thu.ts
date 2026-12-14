@@ -9,19 +9,19 @@ const IMG_2 = slugImage(SLUG, 1);
 const IMG_3 = slugImage(SLUG, 2);
 
 export const xayDungBietThu = {
-  title: "Xây Dựng Biệt Thự Trọn Gói 2026 — Đẳng Cấp & Bền Vững | Sao Khuê",
+  title: "Xây Dựng Biệt Thự Trọn Gói",
   excerpt:
-    "Xây dựng biệt thự trọn gói: thiết kế 2D/3D đẳng cấp, thi công chuyên nghiệp, bảo hành kết cấu 10 năm. Hotline 0909 075 668.",
-  metaTitle: "Xây Dựng Biệt Thự Trọn Gói 2026 — Thiết Kế Đẳng Cấp | Sao Khuê",
+    "Xây dựng biệt thự trọn gói tại TP.HCM: móng, khung, hoàn thiện. Sân, hàng rào và hồ tính riêng. Hotline 0909 075 668.",
+  metaTitle: "Xây Dựng Biệt Thự Trọn Gói — TP.HCM | Sao Khuê",
   metaDescription:
-    "Dịch vụ xây dựng biệt thự trọn gói tại TP.HCM và các tỉnh. Thiết kế sân vườn, hồ bơi, thi công chìa khóa trao tay. Tư vấn 0909 075 668.",
+    "Xây dựng biệt thự trọn gói tại TP.HCM: móng, khung, hoàn thiện. Sân và hồ tính riêng. Khảo sát miễn phí, báo giá minh bạch — 0909 075 668.",
   metaKeywords:
     "xây dựng biệt thự, xây biệt thự trọn gói, chi phí xây biệt thự 2026, thiết kế biệt thự, biệt thự sân vườn, xây biệt thự tphcm, kiến trúc sao khuê",
   imageAlt: "xây dựng biệt thự trọn gói — thiết kế và thi công Sao Khuê",
-  imageCaption: "Xây dựng biệt thự — kiến tạo không gian sống đẳng cấp Kiến Trúc Sao Khuê",
+  imageCaption: "Phối cảnh minh họa biệt thự. Đây không phải công trình Sao Khuê đã bàn giao.",
   content: `
-<h2>Xây dựng biệt thự — Kiến tạo không gian sống đẳng cấp</h2>
-<p><strong>Xây dựng biệt thự</strong> là hành trình đầu tư dài hạn: không chỉ dựng một ngôi nhà lớn, mà tạo không gian sống riêng tư, sang trọng — sân vườn, hồ bơi, phòng khách rộng, nhiều phòng ngủ và khu vực sinh hoạt chung đẳng cấp. Khác với <a href="/dich-vu/xay-dung-nha-2-tang">nhà phố 2 tầng</a> hay <a href="/dich-vu/xay-dung-nha-3-tang">nhà phố 3 tầng</a>, biệt thự đòi hỏi thiết kế kiến trúc chuyên sâu, kết cấu tải lớn, hoàn thiện vật liệu cao cấp và quản lý tiến độ chặt chẽ.</p>
+<h2>Xây dựng biệt thự trọn gói gồm những hạng mục nào</h2>
+<p><strong>Xây dựng biệt thự</strong> tính theo sàn nhà: móng, khung, mái và hoàn thiện. Sân, hàng rào, hồ và phào chỉ tính riêng. Khác <a href="/dich-vu/xay-nha-tron-goi-tphcm">xây nhà phố trọn gói</a>, biệt thự có nhịp cột lớn hơn và mặt đứng tốn mét phào. Đơn giá tham khảo trọn gói khoảng 5,5–8 triệu/m² sàn, đầu dải là hoàn thiện cơ bản, cuối dải là tân cổ điển.</p>
 <p><strong>Công ty TNHH Kiến Trúc Sao Khuê</strong> cung cấp dịch vụ <strong>xây dựng biệt thự trọn gói</strong> tại TP.HCM, Bình Dương, Đồng Nai, Đắk Lắk — từ khảo sát đất, thiết kế 2D/3D, thi công móng–kết cấu–mái đến hoàn thiện và bàn giao chìa khóa trao tay. Bảo hành kết cấu <strong>10 năm</strong>.</p>
 
 ${imageFigure(IMG_1, FOCUS, 1)}

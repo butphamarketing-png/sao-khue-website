@@ -8,7 +8,7 @@ export const xayDungNhaTanCoDienTphcm = {
   title: "Xây Dựng Nhà Tân Cổ Điển TP.HCM — Biệt Thự Và Nhà Phố",
   excerpt:
     "Xây dựng nhà tân cổ điển tại TP.HCM: biệt thự có sảnh, nhà phố chỉ dùng phào mỏng. Sao Khuê — 0909 075 668.",
-  metaTitle: "Xây Dựng Nhà Tân Cổ Điển TP.HCM | Sao Khuê",
+  metaTitle: "Xây Dựng Nhà Tân Cổ Điển — TP.HCM | Sao Khuê",
   metaDescription:
     "Xây dựng nhà tân cổ điển TP.HCM: biệt thự giữ cột và sảnh, nhà phố 3–4 m chỉ phào mỏng. Khảo sát miễn phí, báo giá minh bạch — 0909 075 668.",
   metaKeywords:
