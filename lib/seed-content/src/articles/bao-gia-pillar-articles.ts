@@ -270,25 +270,25 @@ export const baoGiaXayDungBietThu = buildBaoGiaArticle({
   serviceSlug: "xay-dung-biet-thu",
   serviceLabel: "Xây dựng biệt thự",
   focusKeyword: "xây dựng biệt thự",
-  title: "Báo Giá Xây Dựng Biệt Thự 2026 — Đơn Giá Cao Cấp | Sao Khuê",
+  title: "Báo Giá Xây Dựng Biệt Thự",
   excerpt:
-    "Báo giá xây biệt thự 2026: 6–9 triệu/m² tùy hoàn thiện. Biệt thự 3 tầng ~2–5 tỷ+. Khảo sát miễn phí — 0909 075 668.",
-  metaTitle: "Báo Giá Xây Dựng Biệt Thự 2026 | Sao Khuê",
+    "Báo giá xây biệt thự: thô 3,8–4,5 triệu/m², trọn gói 5,5–8 triệu/m². Sân, hàng rào và hồ tính riêng. Hotline 0909 075 668.",
+  metaTitle: "Báo Giá Xây Dựng Biệt Thự — TP.HCM | Sao Khuê",
   metaDescription:
-    "Báo giá xây dựng biệt thự TP.HCM 2026. Đơn giá cao cấp minh bạch, bảo hành 10 năm. Gọi 0909 075 668.",
+    "Báo giá xây dựng biệt thự TP.HCM: thô 3,8–4,5 triệu/m², trọn gói 5,5–8 triệu. Sân và hồ tính riêng. Khảo sát miễn phí, báo giá minh bạch — 0909 075 668.",
   metaKeywords:
     "báo giá xây biệt thự, chi phí xây biệt thự 2026, xây biệt thự giá bao nhiêu, đơn giá biệt thự, sao khuê",
   imageAlt: "báo giá xây dựng biệt thự — Sao Khuê",
-  imageCaption: "Báo giá xây biệt thự — thiết kế và thi công cao cấp Sao Khuê",
+  imageCaption: "Phối cảnh minh họa để ước lượng khối nhà. Đơn giá chốt sau khi có mặt bằng.",
   intro:
-    "<strong>Báo giá xây dựng biệt thự</strong> cao hơn nhà phố do diện tích lớn, thiết kế phức tạp và yêu cầu hoàn thiện cao cấp. Biệt thự 2–3 tầng thường từ <strong>2 tỷ trở lên</strong> trọn gói.",
+    "<strong>Báo giá xây dựng biệt thự</strong> tính theo m² sàn nhà. Sân, hàng rào, hồ và phào không nhân vào đơn giá sàn. Số dưới là tham khảo, cùng khung với trang <a href=\"/dich-vu/xay-dung-biet-thu\">xây dựng biệt thự</a>.",
   definition:
-    "<strong>Báo giá xây dựng biệt thự</strong> là dự toán chi phí thi công nhà ở quy mô lớn — thường có sân vườn, mái đa dạng, nội thất cao cấp và hạng mục cảnh quan riêng.",
+    "<strong>Báo giá xây dựng biệt thự</strong> tách bốn khối: nhà, hàng rào, sân và hồ. Tân cổ điển thường về phía cao của dải trọn gói vì cột và phào.",
   pricingRows: [
-    { label: "Trọn gói tiêu chuẩn", price: "6 – 7 triệu/m²", note: "Biệt thự cơ bản" },
-    { label: "Trọn gói cao cấp", price: "7 – 9 triệu/m²", note: "Vật liệu &amp; thiết bị tốt" },
-    { label: "Chỉ phần thô", price: "4 – 5 triệu/m²", note: "Kết cấu + mái" },
-    { label: "Hồ bơi / cảnh quan", price: "Báo giá riêng", note: "Theo thiết kế" },
+    { label: "Trọn gói nhà", price: "5,5 – 8 triệu/m²", note: "Thô và hoàn thiện trong nhà" },
+    { label: "Chỉ phần thô", price: "3,8 – 4,5 triệu/m²", note: "Móng, khung, mái, điện nước âm" },
+    { label: "Phào, cột", price: "Dòng riêng", note: "Mét dài hoặc số chi tiết" },
+    { label: "Sân, rào, hồ", price: "Phụ lục", note: "Không nhân m² sàn" },
   ],
   examples: [
     "<strong>Ví dụ:</strong> Biệt thự 3 tầng sàn ~350 m², gói cao cấp 7 triệu/m² → khoảng <strong>2,45 tỷ</strong>.",
@@ -308,7 +308,7 @@ export const baoGiaXayDungBietThu = buildBaoGiaArticle({
     "<strong>Vị trí:</strong> Khu ven đô, logistics vật liệu.",
   ],
   faq: [
-    { q: "Xây biệt thự bao nhiêu tiền?", a: "Tham khảo từ <strong>2 – 5 tỷ+</strong> tùy diện tích sàn và hoàn thiện." },
+    { q: "Xây biệt thự bao nhiêu tiền?", a: "Tham khảo <strong>5,5–8 triệu đồng/m² sàn</strong> trọn gói nhà. Ví dụ 350 m² sàn ở 7 triệu/m² thì phần nhà khoảng 2,45 tỷ, chưa gồm sân, hồ và phào." },
     { q: "Xây biệt thự mất bao lâu?", a: "Thường <strong>6–12 tháng</strong> tùy quy mô." },
     { q: "Có gồm hồ bơi không?", a: "Hồ bơi, sân vườn báo giá riêng hoặc gói bổ sung." },
     { q: "Cần giấy phép không?", a: "Có. Sao Khuê hỗ trợ tư vấn hồ sơ sơ bộ." },

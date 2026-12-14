@@ -3,7 +3,7 @@ import type { MenuItem } from "@/lib/menu";
 
 const CONSTRUCTION_BUTTONS = [
   { label: "XÂY NHÀ TRỌN GÓI TPHCM", href: "/dich-vu/xay-nha-tron-goi-tphcm", tone: "blue" },
-  { label: "BIỆT THỰ", href: "/mau-nha/biet-thu", tone: "green" },
+  { label: "BIỆT THỰ", href: "/dich-vu/xay-dung-biet-thu", tone: "green" },
   { label: "NHÀ CẤP 4", href: "/mau-nha/cap-4", tone: "teal" },
   { label: "NHÀ 2 TẦNG", href: "/mau-nha/2-tang", tone: "orange" },
   { label: "NHÀ 3 TẦNG", href: "/mau-nha/3-tang", tone: "yellow" },

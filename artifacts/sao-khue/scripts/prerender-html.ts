@@ -149,6 +149,8 @@ function navHome(): string {
   return `<nav aria-label="Điều hướng">
     <a href="/">Trang chủ</a> ·
     <a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói TPHCM</a> ·
+    <a href="/dich-vu/thiet-ke-biet-thu">Thiết kế biệt thự</a> ·
+    <a href="/dich-vu/xay-dung-biet-thu">Xây dựng biệt thự</a> ·
     <a href="/dich-vu">Dịch vụ</a> ·
     <a href="/bao-gia">Báo giá</a> ·
     <a href="/cong-trinh">Công trình</a> ·

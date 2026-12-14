@@ -9,7 +9,7 @@ const DESIGN_BUTTONS = [
   { label: "THIẾT KẾ BÌNH DƯƠNG", href: "/tin-tuc/thiet-ke-nha-dep-binh-duong", tone: "pink" },
   { label: "THIẾT KẾ LONG AN", href: "/tin-tuc/thiet-ke-nha-dep-long-an", tone: "teal" },
   { label: "THIẾT KẾ ĐỒNG NAI", href: "/tin-tuc/thiet-ke-nha-dep-dong-nai", tone: "orange" },
-  { label: "THIẾT KẾ BIỆT THỰ", href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", tone: "green" },
+  { label: "THIẾT KẾ BIỆT THỰ", href: "/dich-vu/thiet-ke-biet-thu", tone: "green" },
   { label: "BÁO GIÁ THIẾT KẾ", href: "/tin-tuc/thiet-ke-nha-dep-gia-re", tone: "teal" },
   { label: "QUY TRÌNH THIẾT KẾ", href: "/tin-tuc/thue-thiet-ke-nha-truoc-khi-xay", tone: "orange" },
   { label: "XU HƯỚNG NHÀ PHỐ", href: "/tin-tuc/xu-huong-thiet-ke-nha-pho-hien-dai", tone: "pink" },

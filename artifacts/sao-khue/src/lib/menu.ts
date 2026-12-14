@@ -59,7 +59,7 @@ export const defaultNavMenu: MenuItem[] = [
     category: "dich-vu",
     children: [
       { title: "NHÀ PHỐ", href: "/dich-vu/xay-nha-tron-goi-tphcm", category: "dich-vu" },
-      { title: "BIỆT THỰ", href: "/mau-nha/biet-thu" },
+      { title: "BIỆT THỰ", href: "/dich-vu/xay-dung-biet-thu", category: "dich-vu" },
       { title: "NHÀ CẤP 4", href: "/mau-nha/cap-4" },
       { title: "XÂY NHÀ TRỌN GÓI TPHCM", href: "/dich-vu/xay-nha-tron-goi-tphcm", category: "dich-vu" },
       { title: "KINH NGHIỆM XÂY MỚI", href: "/xay-moi", category: "dich-vu" },
