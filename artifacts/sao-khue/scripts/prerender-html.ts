@@ -255,7 +255,7 @@ function buildStaticPages(): PrerenderPage[] {
         ${navHome()}
         <h1>Thiết kế nhà phố TP.HCM</h1>
         <p>${escapeHtml(defaultPageBanners.thietKe.subtitle)}</p>
-        <p><a href="/dich-vu/thiet-ke-nha">Thiết kế nhà phố</a> · <a href="/lien-he">Đặt lịch tư vấn miễn phí</a></p>
+        <p><a href="/dich-vu/thiet-ke-nha">Thiết kế nhà phố</a> · <a href="/dich-vu/thiet-ke-biet-thu">Thiết kế biệt thự</a> · <a href="/lien-he">Đặt lịch tư vấn miễn phí</a></p>
       `),
     },
     {
@@ -272,7 +272,7 @@ function buildStaticPages(): PrerenderPage[] {
         ${navHome()}
         <h1>Kinh nghiệm xây nhà mới</h1>
         <p>${escapeHtml(defaultPageBanners.xayMoi.subtitle)}</p>
-        <p><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói TP.HCM</a> · <a href="/bao-gia">Bảng báo giá</a> · <a href="/lien-he">Đặt lịch tư vấn miễn phí</a></p>
+        <p><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói TP.HCM</a> · <a href="/dich-vu/xay-dung-biet-thu">Xây dựng biệt thự</a> · <a href="/bao-gia">Bảng báo giá</a> · <a href="/lien-he">Đặt lịch tư vấn miễn phí</a></p>
       `),
     },
     {

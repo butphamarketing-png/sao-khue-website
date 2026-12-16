@@ -28,8 +28,14 @@ type BaoGiaConfig = {
 };
 
 function buildBaoGiaArticle(cfg: BaoGiaConfig) {
-  const img1 = slugImage(cfg.slug, 0);
-  const img2 = slugImage(cfg.slug, 1);
+  const img1 =
+    cfg.slug === "bao-gia-xay-dung-biet-thu"
+      ? "/images/articles/thiet-ke-biet-thu-1.jpg"
+      : slugImage(cfg.slug, 0);
+  const img2 =
+    cfg.slug === "bao-gia-xay-dung-biet-thu"
+      ? "/images/sao-khue/sk-11.jpg"
+      : slugImage(cfg.slug, 1);
   const serviceUrl = `/dich-vu/${cfg.serviceSlug}`;
 
   const pricingTable = cfg.pricingRows

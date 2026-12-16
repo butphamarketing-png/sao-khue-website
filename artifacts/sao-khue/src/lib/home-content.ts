@@ -371,10 +371,10 @@ export const defaultHomePostsBands: HomePostsBandConfig[] = [
     viewAllHref: "/thiet-ke",
     slugKeywords: ["thiet-ke"],
     slugs: [
-      "thiet-ke-nha-dep-dak-lak",
+      "thiet-ke-biet-thu",
       "thiet-ke-nha-biet-thu-thu-duc",
       "thiet-ke-nha-phong-cach-hien-dai",
-      "cam-nang-xay-nha-2026",
+      "thiet-ke-nha-dep-dak-lak",
     ],
     limit: 4,
   },
@@ -385,6 +385,7 @@ export const defaultHomePostsBands: HomePostsBandConfig[] = [
     slugKeywords: ["xay-nha", "tron-goi", "xay-dung"],
     slugs: [
       "xay-nha-tron-goi-tphcm",
+      "xay-dung-biet-thu",
       "xay-nha-tron-goi-binh-duong",
       "xay-nha-tron-goi-dong-nai",
       "quy-trinh-xay-nha-tron-goi-a-z",

@@ -5,14 +5,14 @@ export const thietKeNhaBietThuThuDuc = {
   title: "Thiết Kế Biệt Thự Sân Vườn Thủ Đức — 200m² Á Đông Hiện Đại",
   excerpt:
     "Mẫu thiết kế biệt thự sân vườn TP. Thủ Đức: mái Thái, sân trong, phòng sinh hoạt mở. Sao Khuê thiết kế & thi công.",
-  metaTitle: "Thiết Kế Biệt Thự Thủ Đức | Sân Vườn 200m² | Sao Khuê",
+  metaTitle: "Biệt Thự Thủ Đức — Mái Thái, Sân Vườn | Sao Khuê",
   metaDescription:
-    "Thiết kế biệt thự sân vườn Thủ Đức: phong cách Á Đông hiện đại, tối ưu gió sáng. Sao Khuê — hotline 0909 075 668.",
+    "Biệt thự sân vườn Thủ Đức mái Thái, khoảng 200 m², Á Đông hiện đại. Không phải tân cổ điển. Khảo sát miễn phí, báo giá minh bạch — 0909 075 668.",
   metaKeywords:
     "thiết kế biệt thự thủ đức, biệt thự sân vườn, thiết kế nhà vườn tphcm, sao khuê",
   content: `
 <h2>Thiết kế biệt thự sân vườn tại TP. Thủ Đức</h2>
-<p>Dự án <strong>biệt thự sân vườn ~200 m²</strong> tại <strong>TP. Thủ Đức</strong> thể hiện phong cách <strong>Á Đông kết hợp hiện đại</strong> — mái Thái, sân trong, không gian mở và riêng tư hài hòa. Sao Khuê đảm nhiệm <a href="/dich-vu/thiet-ke-nha">thiết kế</a> và có thể triển khai <a href="/dich-vu/xay-nha-tron-goi-tphcm">thi công trọn gói</a>.</p>
+<p>Dự án <strong>biệt thự sân vườn ~200 m²</strong> tại <strong>TP. Thủ Đức</strong> là <strong>Á Đông mái Thái</strong>, không phải tân cổ điển. Sân trong và phòng khách mở ra vườn. Hồ sơ mặt đứng tân cổ điển nằm ở <a href="/dich-vu/thiet-ke-biet-thu">thiết kế biệt thự</a>. Phần nhận thầu xây là <a href="/dich-vu/xay-dung-biet-thu">xây dựng biệt thự</a>.</p>
 
 <h2>Ý tưởng thiết kế</h2>
 <ul>
@@ -36,7 +36,7 @@ export const thietKeNhaBietThuThuDuc = {
 <h3>Thiết kế biệt thự mất bao lâu?</h3>
 <p>Thường <strong>3–5 tuần</strong> sau khi chốt brief và có số đo đất đầy đủ.</p>
 <h3>Chi phí thi công biệt thự?</h3>
-<p>Tùy vật liệu; tham khảo <a href="/bao-gia">bảng giá</a> hoặc gọi khảo sát.</p>
+<p>Tham khảo <strong>5,5–8 triệu đồng/m² sàn</strong> cho phần nhà. Sân, hàng rào và hồ tính riêng. Xem <a href="/tin-tuc/bao-gia-xay-dung-biet-thu">báo giá xây dựng biệt thự</a>.</p>
 
 <h2>Liên hệ</h2>
 <p><strong>0909 075 668</strong> · <a href="/bao-gia">Bảng báo giá</a> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/dich-vu/xay-dung-biet-thu">xây dựng biệt thự</a></p>
