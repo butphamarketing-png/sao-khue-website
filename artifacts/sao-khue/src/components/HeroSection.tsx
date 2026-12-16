@@ -6,53 +6,28 @@ const HERO_VIDEO = "/videos/hero.mp4";
 
 export function HeroSection() {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
-  const userChoseRef = useRef(false);
-  const [muted, setMuted] = useState(false);
+  const [muted, setMuted] = useState(true);
 
   useEffect(() => {
     const video = videoRef.current;
     if (!video) return;
 
+    video.muted = true;
+    video.volume = 0;
     const syncMuted = () => setMuted(video.muted);
     video.addEventListener("volumechange", syncMuted);
-
-    const removeUnlock = () => {
-      document.removeEventListener("pointerdown", unlock, { capture: true });
-      document.removeEventListener("keydown", unlock, { capture: true });
-    };
-
-    const unlock = (event: Event) => {
-      if (buttonRef.current?.contains(event.target as Node)) return;
-      removeUnlock();
-      if (userChoseRef.current) return;
-      video.muted = false;
-      video.volume = 1;
-      video.play().catch(() => {});
-    };
-
-    video.muted = false;
-    video.volume = 1;
-    video.play().catch(() => {
-      // Trình duyệt chặn phát có tiếng khi chưa tương tác: phát không tiếng, bật tiếng ở lần chạm đầu.
-      video.muted = true;
-      video.play().catch(() => {});
-      document.addEventListener("pointerdown", unlock, { capture: true });
-      document.addEventListener("keydown", unlock, { capture: true });
-    });
+    video.play().catch(() => {});
 
     return () => {
       video.removeEventListener("volumechange", syncMuted);
-      removeUnlock();
     };
   }, []);
 
   const toggleMuted = () => {
     const video = videoRef.current;
     if (!video) return;
-    userChoseRef.current = true;
     video.muted = !video.muted;
-    if (!video.muted) video.volume = 1;
+    video.volume = video.muted ? 0 : 1;
     if (video.paused) video.play().catch(() => {});
   };
 
@@ -63,13 +38,13 @@ export function HeroSection() {
         className="hero-home__img absolute inset-0 h-full w-full object-cover object-center"
         src={HERO_VIDEO}
         autoPlay
+        muted
         loop
         playsInline
         preload="auto"
         aria-label={HOME_SEO_H1}
       />
       <button
-        ref={buttonRef}
         type="button"
         onClick={toggleMuted}
         aria-label={muted ? "Bật tiếng video" : "Tắt tiếng video"}
