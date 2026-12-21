@@ -38,6 +38,11 @@ function hasCustomArticleThumbnail(seed: SeedPost): boolean {
   return (seed.imageUrl ?? "").includes("/images/articles/");
 }
 
+/** Ảnh hiện trường mới trên tin tức phụ — ưu tiên seed, không đụng trang chính. */
+function hasThucTeThumbnail(seed: SeedPost): boolean {
+  return (seed.imageUrl ?? "").includes("/images/thuc-te/");
+}
+
 /** Gộp ảnh/nội dung từ seed khi DB còn URL hoặc HTML cũ. */
 export function mergePostMedia<T extends PostRow>(
   row: T,
@@ -47,13 +52,13 @@ export function mergePostMedia<T extends PostRow>(
   if (!seed) return row;
 
   const includeContent = opts?.includeContent !== false;
-  const imageUrl = hasCustomArticleThumbnail(seed)
+  const imageUrl = hasCustomArticleThumbnail(seed) || hasThucTeThumbnail(seed)
     ? seed.imageUrl
     : isLegacyPostImageUrl(row.imageUrl)
       ? seed.imageUrl
       : String(row.imageUrl ?? "").trim() || seed.imageUrl;
   const content = includeContent
-    ? isLegacyPostContent(row.content)
+    ? hasThucTeThumbnail(seed) || isLegacyPostContent(row.content)
       ? seed.content
       : (row.content ?? seed.content)
     : "";

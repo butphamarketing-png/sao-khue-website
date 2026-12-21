@@ -222,7 +222,7 @@ import {
 import { matchesCategory, normalizeCategory } from "./categories";
 import { buildImageAlt } from "./image-seo";
 import { TIN_TUC_SEED_ENTRIES } from "./tin-tuc-seed";
-import { featuredImageForSlug } from "./site-images";
+import { featuredImageForSlug, spreadThucTeThumbnails } from "./site-images";
 import { rewriteApexHostInHtml, rewriteRetiredHrefsInHtml, shouldNoindexPostSlug } from "./sitemap-policy";
 import { applySoftSeoDepthR3 } from "./soft-seo-depth-r3";
 import { applySoftSeoDepthR5 } from "./soft-seo-depth-r5";
@@ -688,11 +688,13 @@ const seedPostsRaw: SeedPost[] = [
   ),
 ];
 
-export const seedPosts: SeedPost[] = applySitemapNoindexFlags(
-  applyThinArticleRebuild(
-    applySoftSeoDepthR5(
-      applySoftSeoDepthR3(
-        padShortMetaDescriptions(applyMoneyPageOverrides(dedupeSeedPosts(seedPostsRaw))),
+export const seedPosts: SeedPost[] = spreadThucTeThumbnails(
+  applySitemapNoindexFlags(
+    applyThinArticleRebuild(
+      applySoftSeoDepthR5(
+        applySoftSeoDepthR3(
+          padShortMetaDescriptions(applyMoneyPageOverrides(dedupeSeedPosts(seedPostsRaw))),
+        ),
       ),
     ),
   ),

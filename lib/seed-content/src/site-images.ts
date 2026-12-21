@@ -1,6 +1,12 @@
+import { MONEY_PAGE_OVERRIDE_SLUGS } from "./articles/money-page-overrides";
+
 /** Ảnh công trình Sao Khuê — thư mục public/images/sao-khue/ (sk-01 … sk-69). */
 export const SAO_KHUE_IMAGE_COUNT = 69;
 export const SAO_KHUE_IMAGE_DIR = "/images/sao-khue";
+
+/** Ảnh hiện trường mới — thumbnail/tin tức phụ, không dùng cho trang chính. */
+export const THUC_TE_IMAGE_COUNT = 68;
+export const THUC_TE_IMAGE_DIR = "/images/thuc-te";
 
 /** Mẫu nhà 2 tầng — thư mục public/images/nha-2-tang/ (nha-2-tang-01 … 15). */
 export const NHA_2_TANG_IMAGE_COUNT = 15;
@@ -167,6 +173,78 @@ export function siteImage(index: number): string {
   return `${SAO_KHUE_IMAGE_DIR}/sk-${String(n).padStart(2, "0")}.jpg`;
 }
 
+export function thucTeImage(index: number): string {
+  const n = ((Math.floor(index) - 1 + THUC_TE_IMAGE_COUNT * 1000) % THUC_TE_IMAGE_COUNT) + 1;
+  return `${THUC_TE_IMAGE_DIR}/tt-${String(n).padStart(2, "0")}.jpg`;
+}
+
+/** Trang chính / dịch vụ / công trình / giới thiệu — giữ ảnh hiện tại. */
+const MAIN_PAGE_SLUGS = new Set<string>([
+  ...MONEY_PAGE_OVERRIDE_SLUGS,
+  "xay-dung-biet-thu",
+  "thiet-ke-biet-thu",
+  "xay-dung-nha-2-tang",
+  "xay-dung-nha-3-tang",
+  "xay-nha-moi",
+  "xay-nha-tron-goi-tphcm",
+  "xay-nha-tron-goi-binh-duong",
+  "xay-nha-tron-goi-dong-nai",
+  "sua-nha-tron-goi-tphcm",
+  "cai-tao-nha-cu",
+  "sua-chua-nha-tphcm",
+  "xay-dung-phan-tho",
+  "thiet-ke-nha",
+  "nang-tang-nha-pho",
+  "hoan-thien-nha",
+  "khuyen-mai-xay-dung",
+  "so-do-to-chuc",
+  "ve-chung-toi",
+  "hoat-dong-sao-khue",
+  "tuyen-dung",
+  "xay-nha-pho-binh-thanh",
+  "xay-nha-pho-thuan-an",
+  "sua-nha-quan-3",
+  "thiet-ke-nha-biet-thu-thu-duc",
+  "thiet-ke-nha-phong-cach-hien-dai",
+  "xay-nha-binh-thanh",
+  "xay-nha-thu-duc",
+  "xay-nha-go-vap",
+  "cong-ty-xay-dung-tphcm",
+  "cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
+  "cam-nang-xay-nha-2026",
+]);
+
+export function isMainPageSlug(slug: string): boolean {
+  return MAIN_PAGE_SLUGS.has(slug);
+}
+
+/** Rải 68 ảnh hiện trường đều trên thumbnail tin tức phụ đang hiện. */
+export function spreadThucTeThumbnails<
+  T extends { slug: string; category: string; imageUrl: string; noindex?: boolean },
+>(posts: T[]): T[] {
+  const targets = posts
+    .filter(
+      (p) =>
+        (p.category === "tin-tuc" || p.category === "kinh-nghiem") &&
+        !isNhomKinhSlug(p.slug) &&
+        !isMainPageSlug(p.slug) &&
+        !p.noindex,
+    )
+    .sort((a, b) => a.slug.localeCompare(b.slug));
+  const assigned = new Map<string, string>();
+  targets.forEach((p, i) => {
+    assigned.set(p.slug, thucTeImage((i % THUC_TE_IMAGE_COUNT) + 1));
+  });
+  return posts.map((p) => {
+    const imageUrl = assigned.get(p.slug);
+    return imageUrl ? { ...p, imageUrl } : p;
+  });
+}
+
+function pickThucTeImage(slug: string, slot = 0): string {
+  return thucTeImage((hashSlug(slug, slot) % THUC_TE_IMAGE_COUNT) + 1);
+}
+
 /** Pool thumbnail — gộp nhiều folder render/banner để giảm trùng ảnh giữa các bài. */
 const THUMB_POOL_XAY_NHA = buildThumbPool(
   mapIndices(XAY_NHA_IMAGE_COUNT, xayNhaImage),
@@ -237,6 +315,7 @@ const CUSTOM_FEATURED_IMAGES: Record<string, string> = {
 /** Ảnh đại diện — pool lớn, hash slug ổn định, ít trùng hơn. */
 export function featuredImageForSlug(slug: string): string {
   if (isNhomKinhSlug(slug)) return nhomKinhArticleImage(slug);
+  if (!isMainPageSlug(slug)) return pickThucTeImage(slug, 0);
   const custom = CUSTOM_FEATURED_IMAGES[slug];
   if (custom) return custom;
   if (isCaiTaoSlug(slug)) return pickFromUrlPool(THUMB_POOL_CAI_TAO, slug);
@@ -249,6 +328,7 @@ export function featuredImageForSlug(slug: string): string {
 /** Ảnh trong nội dung bài (slot 1, 2, …). */
 export function slugImage(slug: string, slot = 0): string {
   if (isNhomKinhSlug(slug)) return nhomKinhArticleImage(slug);
+  if (!isMainPageSlug(slug)) return pickThucTeImage(slug, slot + 1);
   if (isCaiTaoSlug(slug)) {
     return caiTaoImage((hashSlug(slug, slot) % CAI_TAO_IMAGE_COUNT) + 1);
   }
