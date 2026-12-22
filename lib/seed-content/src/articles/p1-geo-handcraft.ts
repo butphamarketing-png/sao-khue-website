@@ -72,7 +72,7 @@ ${faqSection([
   { q: "Thời gian thi công Q.7?", a: "Hẻm 5–8 tháng; KDC 6–10 tháng vì duyệt facade. Mùa mưa có thể dời ca đổ." },
   { q: "Nên thô hay trọn gói tại Q.7?", a: "Trọn gói khi muốn một đầu mối chống thấm + facade. Tách thô nếu nội thất cao cấp chọn sau." },
 ])}
-<p>Hotline <strong>0909 075 668</strong> · 245/8 Bình Lợi, Bình Thạnh · <a href="/lien-he">/lien-he</a> · kientrucsaokhue.com</p>`,
+<p>Hotline <strong>0909 075 668</strong> · 21 Đường 9B, KDC Gia Hoà, P. Phước Long · <a href="/lien-he">/lien-he</a> · kientrucsaokhue.com</p>`,
   },
 
   "xay-nha-tron-goi-tan-binh": {
@@ -130,7 +130,7 @@ ${faqSection([
   { q: "Xây nhà trọn gói giá rẻ Tân Bình bao nhiêu?", a: "Cùng đơn giá từ 4,85 triệu/m² sàn ở. Phụ phí hẻm và cách âm cửa kính tính riêng. Số chính sau đo đất." },
   { q: "Hẻm Phạm Văn Hai đổ bê tông đêm được không?", a: "Thường không. Ca hành chính / sớm; phụ lục giờ máy trong HĐ." },
   { q: "Ồn máy bay xử lý thế nào?", a: "Cửa kính cách âm, khe kín. Báo tách dòng — không gộp m² trọn gói." },
-  { q: "Khảo sát Tân Bình mất phí không?", a: "Miễn phí nội thành theo lịch. 0909 075 668 — văn phòng Bình Lợi." },
+  { q: "Khảo sát Tân Bình mất phí không?", a: "Miễn phí nội thành theo lịch. 0909 075 668 — văn phòng Phước Long." },
   { q: "Tân Bình khác Tân Phú chỗ nào?", a: "Tân Bình siết chiều cao và ồn bay hơn. Tân Phú hay gặp cao độ nền / ngập cục bộ. Hai bài riêng — không copy báo giá." },
 ])}
 <p><strong>0909 075 668</strong> · <a href="/lien-he">Đặt lịch khảo sát</a> · kientrucsaokhue.com</p>`,
@@ -191,7 +191,7 @@ ${faqSection([
   { q: "Xây nhà trọn gói giá rẻ Tân Phú bao nhiêu?", a: "Từ 4,85 triệu/m² sàn ở. Lô 4×16, 1 trệt 2 lầu khoảng 931 triệu phần sàn ở, chưa hẻm và chưa cọc. Không phải giá ký." },
   { q: "Hẻm Tân Phú dưới 3m xây được không?", a: "Được: bơm từ mặt tiền, ca sớm, phụ phí ghi rõ. Khảo sát đo hẻm trước khi hứa cẩu." },
   { q: "Nên thô hay trọn gói?", a: "Hẻm xe hơi 3–4 tầng: trọn gói đỡ phát sinh. Hẻm siêu hẹp / nội thất chọn sau: tách thô." },
-  { q: "Khảo sát Tân Phú có phí không?", a: "Miễn phí nội thành theo lịch. 0909 075 668 — 245/8 Bình Lợi, Bình Thạnh." },
+  { q: "Khảo sát Tân Phú có phí không?", a: "Miễn phí nội thành theo lịch. 0909 075 668 — 21 Đường 9B, KDC Gia Hoà, P. Phước Long." },
 ])}
 <p>Gọi <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · Landing: <a href="/xay-nha">/xay-nha</a></p>`,
   },
@@ -255,7 +255,7 @@ ${faqSection([
   { q: "Hẻm nhỏ ở Bình Tân có xây trọn gói được không?", a: "Được, nhưng phải đo hẻm để chốt phương án bơm bê tông, khiêng vật tư và giờ đổ sớm." },
   { q: "Nên chọn thô hay trọn gói tại Bình Tân?", a: "KDC mới và nhà 3–4 tầng nên đi trọn gói để đỡ phát sinh hoàn thiện. Nếu muốn tự chọn nội thất cao cấp sau, có thể tách phần thô." },
 ])}
-<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · 245/8 Bình Lợi, Bình Thạnh · kientrucsaokhue.com</p>`,
+<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · 21 Đường 9B, KDC Gia Hoà, P. Phước Long · kientrucsaokhue.com</p>`,
   },
 
   "xay-nha-tron-goi-phu-nhuan": {
@@ -313,7 +313,7 @@ ${faqSection([
   { q: "Khảo sát Phú Nhuận có mất phí không?", a: "Miễn phí nội thành theo lịch. Gửi ảnh hiện trạng và mô tả số tầng khi gọi 0909 075 668." },
   { q: "Nhà 4 tầng ở Phú Nhuận có cần giếng trời không?", a: "Rất nên có, đặc biệt với lô nhỏ sâu. Chốt từ bản vẽ sớm sẽ an toàn và tiết kiệm hơn khoét dầm sau." },
 ])}
-<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · 245/8 Bình Lợi, Bình Thạnh</p>`,
+<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · 21 Đường 9B, KDC Gia Hoà, P. Phước Long</p>`,
   },
 
   "xay-nha-tron-goi-nha-be": {
@@ -371,7 +371,7 @@ ${faqSection([
   { q: "Khảo sát Nhà Bè có mất phí không?", a: "Khảo sát miễn phí theo lịch hẹn; nên gửi ảnh đường vào, cao độ và vị trí tương đối trước khi gọi 0909 075 668." },
   { q: "Thời gian thi công Nhà Bè bao lâu?", a: "Nhà phố thường 6–9 tháng; biệt thự 9–14 tháng, chưa kể thời gian khoan địa chất và hoàn thiện sân/hồ." },
 ])}
-<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · 245/8 Bình Lợi, Bình Thạnh · kientrucsaokhue.com</p>`,
+<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · 21 Đường 9B, KDC Gia Hoà, P. Phước Long · kientrucsaokhue.com</p>`,
   },
 
   "xay-nha-quan-3": {
@@ -405,7 +405,7 @@ ${faqSection([
   { q: "Nhà cũ Quận 3 nên sửa hay xây lại?", a: "Giữ khung nếu cột–móng còn đủ và phép không cho thêm tầng. Xây lại khi muốn đổi số tầng hoặc khung nứt chéo." },
   { q: "Đổ bê tông trong hẻm Quận 3 giờ nào?", a: "Thường ca sớm hoặc theo giờ phường cho phép. Phụ phí bơm tách dòng, không nuốt vào m²." },
 ])}
-<p>Hotline <strong>0909 075 668</strong> · 245/8 Bình Lợi, Bình Thạnh.</p>`,
+<p>Hotline <strong>0909 075 668</strong> · 21 Đường 9B, KDC Gia Hoà, P. Phước Long.</p>`,
   },
 
   "xay-nha-quan-5": {

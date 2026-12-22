@@ -116,8 +116,8 @@ export const xayNhaTronGoiDongNai = {
 <h2>Liên hệ báo giá xây nhà trọn gói Đồng Nai</h2>
 <ul>
   <li><strong>Hotline:</strong> 0909 075 668</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Trụ sở:</strong> 245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Trụ sở:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Báo giá:</strong> <a href="/bao-gia">/bao-gia</a> · <a href="/lien-he">/lien-he</a></li>
 </ul>
 <p><strong>Kiến Trúc Sao Khuê</strong> — Xây nhà trọn gói Đồng Nai giá tốt, chất lượng chuẩn, bàn giao đúng cam kết.</p>

@@ -130,8 +130,8 @@ ${faqSection([
 <h2>Liên hệ thiết kế nhà phố TP.HCM</h2>
 <ul>
   <li><strong>Hotline:</strong> 0909 075 668</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Địa chỉ:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Báo giá xây dựng:</strong> <a href="/bao-gia">/bao-gia</a></li>
 </ul>
 <p><strong>Kiến Trúc Sao Khuê</strong> — <strong>Thiết kế nhà phố TP.HCM</strong> chuẩn kỹ thuật, thẩm mỹ hiện đại, sẵn sàng đồng hành từ bản vẽ đến công trình hoàn thiện.</p>

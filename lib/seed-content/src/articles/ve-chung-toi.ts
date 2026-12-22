@@ -17,7 +17,7 @@ export const veChungToi = {
 <h2>Thông tin pháp lý &amp; tin cậy</h2>
 <ul>
   <li><strong>Tên pháp nhân:</strong> Công ty TNHH Kiến Trúc Sao Khuê</li>
-  <li><strong>Trụ sở:</strong> 245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM</li>
+  <li><strong>Trụ sở:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Hotline:</strong> 0909 075 668 (thứ 2–thứ 7, 8:00–17:30)</li>
   <li><strong>Website:</strong> <a href="https://www.kientrucsaokhue.com/">www.kientrucsaokhue.com</a></li>
   <li><strong>Thành lập:</strong> 2014 · Bảo hành kết cấu <strong>10 năm</strong></li>
@@ -51,7 +51,7 @@ export const veChungToi = {
 </ul>
 
 <h2>Khu vực hoạt động</h2>
-<p>Trụ sở: <strong>245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM</strong>. Nhận thi công toàn TP.HCM (Bình Thạnh, Thủ Đức, Gò Vấp, Tân Bình, Tân Phú, Q.7…) và tỉnh lân cận: Bình Dương, Đồng Nai, Long An. Có chi nhánh hỗ trợ khu vực Đắk Lắk — khảo sát hẹn trước.</p>
+<p>Trụ sở: <strong>21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</strong>. Nhận thi công toàn TP.HCM (Bình Thạnh, Thủ Đức, Gò Vấp, Tân Bình, Tân Phú, Q.7…) và tỉnh lân cận: Bình Dương, Đồng Nai, Long An. Có chi nhánh hỗ trợ khu vực Đắk Lắk — khảo sát hẹn trước.</p>
 
 <h2>Cách làm việc với Sao Khuê</h2>
 <ol>
@@ -86,7 +86,7 @@ export const veChungToi = {
 
 ${faqSection([
   { q: "Sao Khuê có bán thầu không?", a: "Không. Trực tiếp thi công và giám sát. Hợp đồng ghi rõ vật tư, mốc nghiệm thu, BH kết cấu 10 năm." },
-  { q: "Có cần đến văn phòng Bình Thạnh không?", a: "Không bắt buộc. Có thể khảo sát tại công trình. Văn phòng 245/8 Bình Lợi dùng khi ký HĐ / xem mẫu." },
+  { q: "Có cần đến văn phòng Phước Long không?", a: "Không bắt buộc. Có thể khảo sát tại công trình. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long dùng khi ký HĐ / xem mẫu." },
   { q: "Nhận thi công tỉnh không?", a: "Có: Bình Dương, Đồng Nai, Long An, Đắk Lắk (hẹn lịch). Gói nhỏ xa nội thành có thể phụ phí di chuyển." },
 ])}
 

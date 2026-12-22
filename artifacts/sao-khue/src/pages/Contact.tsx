@@ -22,8 +22,8 @@ const CONTACT_FAQS = [
     a: "Khảo sát hiện trạng nội thành thường 30–60 phút, miễn phí khi đi kèm báo giá thi công. Hẻm xe máy vẫn đến được. Gửi ảnh nhà + vị trí trước để kỹ sư chuẩn bị.",
   },
   {
-    q: "Có bắt buộc đến văn phòng Bình Thạnh không?",
-    a: "Không. Có thể gọi 0909 075 668, gửi form trên trang này, hoặc hẹn khảo sát tại công trình. Văn phòng 245/8 Bình Lợi dùng khi ký hợp đồng / xem mẫu.",
+    q: "Có bắt buộc đến văn phòng Phước Long không?",
+    a: "Không. Có thể gọi 0909 075 668, gửi form trên trang này, hoặc hẹn khảo sát tại công trình. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long dùng khi ký hợp đồng / xem mẫu.",
   },
   {
     q: "Chi nhánh Đắk Lắk nhận khảo sát thế nào?",
@@ -163,7 +163,7 @@ export default function Contact() {
 
       <FAQSection
         title="Câu hỏi khi liên hệ"
-        subtitle="Khảo sát, văn phòng Bình Thạnh, chi nhánh Đắk Lắk và cách chốt báo giá."
+        subtitle="Khảo sát, chi nhánh TP.HCM tại Phước Long, chi nhánh Đắk Lắk và cách chốt báo giá."
         items={CONTACT_FAQS}
         enableSchema
         className="section-muted pb-20"

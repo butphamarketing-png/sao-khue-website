@@ -74,10 +74,63 @@ async function getOrCreate() {
   return created;
 }
 
+const HCM_OFFICE = "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM";
+const DAK_LAK_OFFICE = "Xuân Thạnh 2, Tây Hòa, Đắk Lắk";
+const TAX_CODE = "0317734955";
+const CONTACT_EMAIL = "ctyxaydungsaokhue@gmail.com";
+const MAPS_URL =
+  "https://maps.google.com/?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM";
+const MAP_EMBED =
+  '<iframe src="https://maps.google.com/maps?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM&z=16&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+
+function normalizeOfficeAddress(value: string | null | undefined, branch: "hcm" | "daklak"): string {
+  const raw = (value ?? "").replace(/\s+/g, " ").trim();
+  if (branch === "hcm") {
+    if (!raw || /245\/[58]\s*Bình Lợi|245\/[58]\s*Binh Loi|Vạn Phúc|Van Phuc/i.test(raw)) return HCM_OFFICE;
+    return raw;
+  }
+  if (
+    !raw ||
+    (!/Đắk Lắk|Dak Lak/i.test(raw) &&
+      /TP\.?\s*HCM|Hồ Chí Minh|Ho Chi Minh|Phước Long|Phuoc Long|Gia Hoà|Gia Hoa|Đường 9B|Duong 9B|Bình Lợi|Binh Loi|Vạn Phúc|Van Phuc/i.test(
+        raw,
+      ))
+  ) {
+    return DAK_LAK_OFFICE;
+  }
+  return raw;
+}
+
+function normalizeContactEmail(value: string | null | undefined): string {
+  const raw = (value ?? "").trim().toLowerCase();
+  if (!raw || raw === "kientrucsaokhue@gmail.com" || raw === "ctxaydungsaokhue@gmail.com") return CONTACT_EMAIL;
+  return (value ?? "").trim();
+}
+
+function normalizeMapsUrl(value: string | null | undefined): string {
+  const raw = (value ?? "").trim();
+  if (!raw || raw.includes("XcU4ACAs2tM159TGA")) return MAPS_URL;
+  return raw;
+}
+
+function normalizeMapEmbed(value: string | null | undefined): string {
+  const raw = (value ?? "").trim();
+  if (!raw || /Vạn Phúc|Van Phuc|XcU4ACAs2tM159TGA/i.test(raw)) return MAP_EMBED;
+  return raw;
+}
+
 router.get("/site-settings", async (_req, res) => {
   try {
     const row = await getOrCreate();
-    res.json(row);
+    res.json({
+      ...row,
+      taxCode: row.taxCode?.trim() || TAX_CODE,
+      email: normalizeContactEmail(row.email),
+      address1: normalizeOfficeAddress(row.address1, "hcm"),
+      address2: normalizeOfficeAddress(row.address2, "daklak"),
+      googleMapsUrl: normalizeMapsUrl(row.googleMapsUrl),
+      googleMapEmbed: normalizeMapEmbed(row.googleMapEmbed),
+    });
   } catch (err) {
     console.error("[site-settings] get failed", err);
     res.status(503).json({ error: "Database unavailable. Check DATABASE_URL / Supabase connection." });

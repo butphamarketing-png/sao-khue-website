@@ -22,7 +22,7 @@ export const thietKeNhaDepTphcm = {
   content: `
 <h2>Thiết kế nhà đẹp TP.HCM — Kiến tạo không gian sống hiện đại</h2>
 <p><strong>Thiết kế nhà đẹp TP.HCM</strong> là bước nền tảng trước khi đầu tư xây dựng tại <strong>Quận 1, Bình Thạnh, Thủ Đức, Gò Vấp, Bình Chánh, Nhà Bè</strong> và các quận huyện. Chủ đất cần bản vẽ <strong>thiết kế nhà phố</strong>, <strong>biệt thự</strong> hoặc nhà ống phù hợp lô hẹp, quy hoạch và ngân sách — không chỉ copy mẫu từ internet.</p>
-<p><strong>Công ty TNHH Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Q. Bình Thạnh) cung cấp dịch vụ <strong>thiết kế kiến trúc 2D/3D</strong> trọn gói: khảo sát, mặt bằng, phối cảnh, hồ sơ kỹ thuật và tư vấn pháp lý sơ bộ.</p>
+<p><strong>Công ty TNHH Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) cung cấp dịch vụ <strong>thiết kế kiến trúc 2D/3D</strong> trọn gói: khảo sát, mặt bằng, phối cảnh, hồ sơ kỹ thuật và tư vấn pháp lý sơ bộ.</p>
 ${homeLinkParagraph()}
 
 <h2>Vì sao nên thiết kế nhà đẹp trước khi xây tại TP.HCM?</h2>
@@ -107,7 +107,7 @@ ${imageFigure(IMG_3, FOCUS, 3)}
 
 <h2>Vì sao chọn Sao Khuê thiết kế nhà đẹp TP.HCM?</h2>
 <ul>
-  <li><strong>Trụ sở TP.HCM:</strong> 245/8 Bình Lợi, Q. Bình Thạnh — khảo sát nhanh nội thành.</li>
+  <li><strong>Trụ sở TP.HCM:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long — khảo sát nhanh nội thành.</li>
   <li><strong>Thiết kế 2D/3D chuyên nghiệp:</strong> Hơn <strong>500 công trình</strong> — xem <a href="/cong-trinh">công trình tiêu biểu</a>.</li>
   <li><strong>Thi công trọn gói:</strong> Từ bản vẽ đến bàn giao — <a href="/dich-vu/xay-nha-tron-goi-tphcm">xây nhà trọn gói TP.HCM</a>.</li>
   <li><strong>Báo giá minh bạch:</strong> Dự toán từng hạng mục.</li>

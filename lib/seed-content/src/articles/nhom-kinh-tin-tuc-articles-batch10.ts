@@ -135,7 +135,7 @@ function introParagraph(b: Brief): string {
   const loc = b.districtLabel ? ` tại <strong>${b.districtLabel}</strong>` : " tại <strong>TP.HCM</strong>";
   const kw = b.focusKeyword;
   return `<p><strong>${kw}</strong> là chủ đề được nhiều chủ nhà, kiến trúc sư và nhà thầu quan tâm${loc}. Nhôm kính ngày càng phổ biến trong thiết kế nhà phố, biệt thự, văn phòng và showroom nhờ khả năng lấy sáng tự nhiên, thẩm mỹ hiện đại và độ bền vượt trội so với khung gỗ hay sắt thông thường.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Q. Bình Thạnh) tư vấn và thi công <strong>${kw}</strong> — khảo sát miễn phí, báo giá minh bạch theo hạng mục, bảo hành thi công và vật tư theo hợp đồng. Hotline <strong>0909 075 668</strong>.</p>`;
+<p><strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) tư vấn và thi công <strong>${kw}</strong> — khảo sát miễn phí, báo giá minh bạch theo hạng mục, bảo hành thi công và vật tư theo hợp đồng. Hotline <strong>0909 075 668</strong>.</p>`;
 }
 
 function whenNeededSection(b: Brief): string {

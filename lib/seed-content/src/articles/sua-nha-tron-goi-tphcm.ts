@@ -90,7 +90,7 @@ export const suaNhaTronGoiTphcm = {
 
 <h2 id="khu-vuc-phuc-vu-sua-nha-tron-goi">Khu vực phục vụ sửa nhà trọn gói</h2>
 <p>Toàn TP.HCM: Quận 1–12, Bình Thạnh, Gò Vấp, Tân Bình, Tân Phú, Thủ Đức, Bình Tân, Nhà Bè, Hóc Môn, Củ Chi, và vùng lân cận khi sắp được lịch khảo sát. Hotline trong ngày nội thành: <strong>0909 075 668</strong>.</p>
-<p>Văn phòng: 36 Đường 27, KDC Vạn Phúc, Thủ Đức. Tiếp khách: 245/8 Bình Lợi, P.13, Bình Thạnh. <a href="https://maps.app.goo.gl/XcU4ACAs2tM159TGA" rel="noopener noreferrer" target="_blank">Xem vị trí và đánh giá trên Google Maps</a>.</p>
+<p>Chi nhánh TP.HCM: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM. Chi nhánh Đắk Lắk: Xuân Thạnh 2, Tây Hòa, Đắk Lắk. <a href="https://maps.google.com/?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM" rel="noopener noreferrer" target="_blank">Xem vị trí trên Google Maps</a>.</p>
 
 <h2 id="vi-sao-nen-chon-kien-truc-sao-khue">Vì sao nên chọn Kiến Trúc Sao Khuê</h2>
 <p>Chủ nhà cần một đơn giá đọc được, một người chịu bảo hành, và công trình sửa thật để đối chiếu — không phải mẫu nhà xây mới.</p>
@@ -112,8 +112,8 @@ export const suaNhaTronGoiTphcm = {
 <h2>Liên hệ khảo sát và báo giá</h2>
 <ul>
   <li><strong>Hotline / Zalo:</strong> 0909 075 668</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, P.13, Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Địa chỉ:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><a href="/bao-gia">Máy tính báo giá</a> · <a href="/lien-he">Form liên hệ</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">Công ty xây dựng TP.HCM</a> · <a href="/dich-vu/cai-tao-nha-cu">Cải tạo nhà cũ</a></li>
 </ul>
 `.trim(),

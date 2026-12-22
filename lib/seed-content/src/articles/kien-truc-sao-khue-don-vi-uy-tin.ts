@@ -24,7 +24,7 @@ export const kienTrucSaoKhueDonViUyTin = {
   content: `
 <h2>Kiến Trúc Sao Khuê — Câu chuyện xây dựng uy tín từ thực tiễn</h2>
 <p><strong>Công ty TNHH Kiến Trúc Sao Khuê</strong> được thành lập với sứ mệnh đơn giản nhưng không dễ: giúp mọi gia đình ở TP.HCM và các tỉnh lân cận có thể xây được ngôi nhà đúng như mơ ước — <strong>đúng chất lượng, đúng tiến độ, đúng ngân sách</strong>. Trong một thị trường xây dựng còn nhiều bất minh, chúng tôi chọn con đường minh bạch về báo giá, chịu trách nhiệm bảo hành và đặt chữ tín lên trên lợi nhuận ngắn hạn.</p>
-<p>Trụ sở tại <strong>245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM</strong> — vị trí trung tâm giúp Sao Khuê tiếp cận nhanh các công trình tại TP.HCM và dễ dàng triển khai dự án tại Bình Dương, Đồng Nai, Long An. Đội ngũ kiến trúc sư, kỹ sư và thợ lành nghề của Sao Khuê đã thực hiện hàng trăm công trình — từ nhà phố nội thành đến biệt thự vùng ven, từ sửa chữa cải tạo nhỏ đến xây mới toàn diện.</p>
+<p>Trụ sở tại <strong>21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</strong> — vị trí trung tâm giúp Sao Khuê tiếp cận nhanh các công trình tại TP.HCM và dễ dàng triển khai dự án tại Bình Dương, Đồng Nai, Long An. Đội ngũ kiến trúc sư, kỹ sư và thợ lành nghề của Sao Khuê đã thực hiện hàng trăm công trình — từ nhà phố nội thành đến biệt thự vùng ven, từ sửa chữa cải tạo nhỏ đến xây mới toàn diện.</p>
 
 ${imageFigure(SK_IMG_1, focusKeyword, 1)}
 
@@ -107,7 +107,7 @@ ${imageFigure(SK_IMG_3, focusKeyword, 3)}
 ${homeLinkParagraph("Tìm hiểu toàn bộ dịch vụ và dự án của Sao Khuê tại")}
 
 ${faqSection([
-  { q: "Sao Khuê khác nhà thầu báo giá miệng chỗ nào?", a: "HĐ list vật tư, mốc nghiệm thu, BH kết cấu 10 năm, văn phòng 245/8 Bình Lợi. Không đòi 50% trước khi đào móng." },
+  { q: "Sao Khuê khác nhà thầu báo giá miệng chỗ nào?", a: "HĐ list vật tư, mốc nghiệm thu, BH kết cấu 10 năm, văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long. Không đòi 50% trước khi đào móng." },
   { q: "Có nhận Bình Dương, Đồng Nai không?", a: "Có. Cùng tiêu chuẩn với TP.HCM. Case: Thuận An, Biên Hòa — khảo sát hẹn trước." },
 ])}
 

@@ -19,7 +19,7 @@ export const xayDungNhaLongAn = {
   content: `
 <h2>Xây dựng nhà Long An — Lựa chọn đơn vị uy tín từ đầu</h2>
 <p><strong>Xây dựng nhà Long An</strong> đang trở thành xu hướng mạnh khi nhiều gia đình chuyển về các huyện Bến Lức, Cần Đước, Đức Hòa, Tân An định cư sau giai đoạn tích lũy. Nhu cầu <strong>thi công nhà phố Long An</strong> tăng cao, kéo theo đó là hàng loạt nhà thầu thiếu kinh nghiệm, báo giá thấp nhưng thi công sơ sài, gây thiệt hại lớn cho chủ nhà.</p>
-<p><strong>Công ty TNHH Kiến Trúc Sao Khuê</strong> — địa chỉ 245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM — đã triển khai nhiều công trình tại Long An và các tỉnh giáp ranh TP.HCM. Chúng tôi cung cấp dịch vụ <strong>xây nhà trọn gói Long An</strong> đầy đủ từ thiết kế, thi công đến bàn giao, với <strong>bảo hành kết cấu 10 năm</strong>.</p>
+<p><strong>Công ty TNHH Kiến Trúc Sao Khuê</strong> — địa chỉ 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM — đã triển khai nhiều công trình tại Long An và các tỉnh giáp ranh TP.HCM. Chúng tôi cung cấp dịch vụ <strong>xây nhà trọn gói Long An</strong> đầy đủ từ thiết kế, thi công đến bàn giao, với <strong>bảo hành kết cấu 10 năm</strong>.</p>
 
 ${imageFigure(SK_IMG_1, "xây dựng nhà Long An", 1)}
 

@@ -40,7 +40,7 @@ export const tuyenDung = {
 
 <h2>Cách ứng tuyển</h2>
 <ol>
-  <li>Gửi CV + portfolio (nếu có) qua email: <strong>kientrucsaokhue@gmail.com</strong></li>
+  <li>Gửi CV + portfolio (nếu có) qua email: <strong>ctyxaydungsaokhue@gmail.com</strong></li>
   <li>Tiêu đề: [Ứng tuyển] Họ tên — Vị trí</li>
   <li>Hoặc gọi <strong>0909 075 668</strong> để được hướng dẫn.</li>
 </ol>
@@ -49,7 +49,7 @@ export const tuyenDung = {
 ${faqSection([
   { q: "Đang tuyển những vị trí nào?", a: "Theo nhu cầu từng quý: kiến trúc sư, kỹ sư/giám sát, dự toán, kinh doanh, thợ lành nghề. Gửi CV ghi rõ vị trí mong muốn." },
   { q: "Ứng tuyển cần gửi gì?", a: "CV + portfolio (KTS) hoặc ảnh công trình đã tham gia (giám sát/thợ). Tiêu đề email: [Ứng tuyển] Họ tên — Vị trí." },
-  { q: "Làm việc chủ yếu văn phòng hay công trường?", a: "Kỹ sư/giám sát đi hiện trường nhiều; KTS và dự toán kết hợp văn phòng Bình Lợi và khảo sát lô đất." },
+  { q: "Làm việc chủ yếu văn phòng hay công trường?", a: "Kỹ sư/giám sát đi hiện trường nhiều; KTS và dự toán kết hợp văn phòng Phước Long và khảo sát lô đất." },
 ])}
 
 <h2>Làm việc tại công trường nhà phố TP.HCM</h2>

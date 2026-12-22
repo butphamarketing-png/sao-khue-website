@@ -22,7 +22,7 @@ export const suaChuaCaiTaoNhaTphcm = {
   content: `
 <h2>Sửa chữa cải tạo nhà TP.HCM — Dịch vụ trọn gói theo từng quận, huyện</h2>
 <p><strong>Sửa chữa cải tạo nhà TP.HCM</strong> là nhu cầu lớn khi kho tàng nhà ở cũ 20–40 năm tuổi chiếm phần lớn diện tích đô thị. Chủ nhà cần <strong>gia cố kết cấu</strong>, <strong>chống thấm</strong>, mở rộng phòng, thay điện nước hoặc <strong>nâng tầng</strong> — nhưng mỗi quận có đặc thù khác nhau về mật độ xây dựng, quy hoạch và loại nhà (nhà phố, biệt thự, chung cư thấp tầng).</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Q. Bình Thạnh) triển khai <strong>sửa nhà trọn gói TP.HCM</strong> trên toàn 22 quận và 5 huyện. Chúng tôi khảo sát hiện trạng miễn phí, báo giá theo hạng mục rõ ràng và cam kết bảo hành thi công.</p>
+<p><strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) triển khai <strong>sửa nhà trọn gói TP.HCM</strong> trên toàn 22 quận và 5 huyện. Chúng tôi khảo sát hiện trạng miễn phí, báo giá theo hạng mục rõ ràng và cam kết bảo hành thi công.</p>
 
 ${imageFigure(SK_IMG_1, FOCUS, 1)}
 

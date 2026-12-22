@@ -8,13 +8,13 @@ export const siteSettingsTable = pgTable("site_settings", {
   taxCode: text("tax_code").notNull().default(""),
   hotline1: text("hotline1").notNull().default("0909 075 668"),
   hotline2: text("hotline2").notNull().default(""),
-  email: text("email").notNull().default("kientrucsaokhue@gmail.com"),
+  email: text("email").notNull().default("ctyxaydungsaokhue@gmail.com"),
   address1: text("address1")
     .notNull()
-    .default("245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM"),
+    .default("21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM"),
   address2: text("address2")
     .notNull()
-    .default("36 đường 27, KĐT Vạn Phúc, phường Hiệp Bình, TP.HCM"),
+    .default("Xuân Thạnh 2, Tây Hòa, Đắk Lắk"),
   workingHours: text("working_hours").notNull().default("8:00 - 17:30"),
   logoUrl: text("logo_url").notNull().default("/images/logo.png"),
   loadingLogoUrl: text("loading_logo_url").notNull().default("/images/logo.png"),
@@ -88,7 +88,9 @@ export const siteSettingsTable = pgTable("site_settings", {
   gscVerification: text("gsc_verification").notNull().default(""),
   googleMapsUrl: text("google_maps_url")
     .notNull()
-    .default("https://maps.app.goo.gl/XcU4ACAs2tM159TGA"),
+    .default(
+      "https://maps.google.com/?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM",
+    ),
   googleMapEmbed: text("google_map_embed").notNull().default(""),
   navMenuJson: text("nav_menu_json").notNull().default("[]"),
   pageBannersJson: text("page_banners_json").notNull().default("{}"),

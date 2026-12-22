@@ -164,7 +164,7 @@ export default function PostPage() {
                       ? "+84909075668"
                       : undefined,
                   streetAddress:
-                    isTurnkeyService || isRepairService ? "245/8 Bình Lợi, Phường 13" : undefined,
+                    isTurnkeyService || isRepairService ? "21 Đường 9B, KDC Gia Hoà, P. Phước Long" : undefined,
                   pricePerSqm: isTurnkeyService
                     ? { low: 4850000, high: 6700000 }
                     : isRepairService

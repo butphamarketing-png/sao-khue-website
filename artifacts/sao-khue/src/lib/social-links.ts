@@ -108,7 +108,8 @@ export function messengerOptionsFromSettings(s: {
   );
 }
 
-export const DEFAULT_GOOGLE_MAPS_LINK = "https://maps.app.goo.gl/XcU4ACAs2tM159TGA";
+export const DEFAULT_GOOGLE_MAPS_LINK =
+  "https://maps.google.com/?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM";
 
 export function googleMapsUrlFromAddress(address?: string): string | null {
   const trimmed = address?.trim();

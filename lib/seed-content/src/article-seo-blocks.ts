@@ -304,13 +304,15 @@ export function homeLinkParagraph(intro = "Tham khảo thêm thông tin tại"):
 }
 
 export function seoCtaBlock(focusKeyword: string): string {
-  return `<h2>Liên hệ tư vấn ${focusKeyword}</h2>
-<p>Nếu bạn đang tìm kiếm giải pháp <strong>${focusKeyword}</strong> chuyên nghiệp, hãy liên hệ <strong>Kiến Trúc Sao Khuê</strong> để được tư vấn miễn phí và nhận báo giá chi tiết.</p>
+  const topic = focusKeyword.trim();
+  const heading = topic.length > 42 ? "Liên hệ tư vấn" : `Liên hệ tư vấn ${topic}`;
+  return `<h2>${heading}</h2>
+<p>Nếu bạn đang cần tư vấn ${topic.length > 42 ? "xây dựng" : `<strong>${topic}</strong>`}, hãy liên hệ <strong>Kiến Trúc Sao Khuê</strong> để được tư vấn miễn phí và nhận báo giá chi tiết.</p>
 <ul>
   <li><strong>Website:</strong> <a href="${SITE_HOME}">${SITE_HOME}</a></li>
   <li><strong>Fanpage:</strong> <a href="${SITE_FANPAGE}" rel="noopener noreferrer" target="_blank">${SITE_FANPAGE}</a></li>
-  <li><strong>Hotline:</strong> 0909 075 668 · <strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Địa chỉ:</strong> TP.HCM: 36 Đường 27, KDC Vạn Phúc, Thủ Đức · Đắk Lắk: Xuân Thạnh 2, Tây Hòa</li>
+  <li><strong>Hotline:</strong> 0909 075 668 · <strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Địa chỉ:</strong> TP.HCM: 21 Đường 9B, KDC Gia Hoà, P. Phước Long · Đắk Lắk: Xuân Thạnh 2, Tây Hòa</li>
 </ul>
 <p>Hoặc để lại thông tin tại <a href="/lien-he">form liên hệ</a> — đội ngũ phản hồi trong giờ hành chính.</p>`;
 }

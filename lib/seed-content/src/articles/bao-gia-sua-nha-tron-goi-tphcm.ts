@@ -69,7 +69,7 @@ ${imageFigure(IMG_2, FOCUS, 2)}
   <li>Bảng dự toán từng hạng mục + phương án giữ / thay / nâng cấp.</li>
   <li>Ký hợp đồng, thi công, nghiệm thu, bảo hành (hoàn thiện 12–36 tháng, kết cấu tới 10 năm nếu gia cố).</li>
 </ol>
-<p>Hotline <strong>0909 075 668</strong> · văn phòng 245/8 Bình Lợi, Bình Thạnh. Xem thêm <a href="/tin-tuc/bao-gia-cai-tao-nha-tphcm">báo giá cải tạo nhà TP.HCM</a> nếu bạn nghiêng về đập thông, đổi mặt tiền.</p>
+<p>Hotline <strong>0909 075 668</strong> · văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long. Xem thêm <a href="/tin-tuc/bao-gia-cai-tao-nha-tphcm">báo giá cải tạo nhà TP.HCM</a> nếu bạn nghiêng về đập thông, đổi mặt tiền.</p>
 
 ${imageFigure(IMG_3, FOCUS, 3)}
 

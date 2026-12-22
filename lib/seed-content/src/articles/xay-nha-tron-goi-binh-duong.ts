@@ -98,8 +98,8 @@ export const xayNhaTronGoiBinhDuong = {
 <h2>Liên hệ báo giá xây nhà trọn gói Bình Dương</h2>
 <ul>
   <li><strong>Hotline:</strong> 0909 075 668</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Trụ sở:</strong> 245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Trụ sở:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Báo giá online:</strong> <a href="/bao-gia">/bao-gia</a> · <a href="/lien-he">/lien-he</a></li>
 </ul>
 <p><strong>Sao Khuê</strong> — Đồng hành xây dựng tổ ấm tại Bình Dương: đúng tiến độ, đúng cam kết, chuyên nghiệp từ khảo sát đến bàn giao.</p>

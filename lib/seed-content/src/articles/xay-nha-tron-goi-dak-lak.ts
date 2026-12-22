@@ -19,7 +19,7 @@ export const xayNhaTronGoiDakLak = {
   content: `
 <h2>Xây nhà trọn gói Đắk Lắk — Giải pháp toàn diện, một đầu mối</h2>
 <p><strong>Xây nhà trọn gói Đắk Lắk</strong> là hình thức chủ đầu tư giao toàn bộ dự án — từ thiết kế, cung cấp vật liệu, thi công đến bàn giao hoàn thiện — cho một đơn vị duy nhất. Đây là xu hướng được nhiều gia đình tại Buôn Ma Thuột, Buôn Hồ, Ea Kar và các huyện trong tỉnh Đắk Lắk lựa chọn trong những năm gần đây.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong>, địa chỉ 245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM, là đơn vị chuyên nghiệp nhận <strong>thi công trọn gói</strong> tại Đắk Lắk và các tỉnh Tây Nguyên. Chúng tôi cam kết <strong>bảo hành kết cấu 10 năm</strong> và hoàn thiện đúng tiến độ đã thỏa thuận.</p>
+<p><strong>Kiến Trúc Sao Khuê</strong>, địa chỉ 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM, là đơn vị chuyên nghiệp nhận <strong>thi công trọn gói</strong> tại Đắk Lắk và các tỉnh Tây Nguyên. Chúng tôi cam kết <strong>bảo hành kết cấu 10 năm</strong> và hoàn thiện đúng tiến độ đã thỏa thuận.</p>
 
 ${imageFigure(SK_IMG_1, "xây nhà trọn gói Đắk Lắk", 1)}
 

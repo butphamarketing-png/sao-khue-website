@@ -121,7 +121,7 @@ export const congTyXayDungNhaPhoUyTinTphcm = {
   <li><strong>TP.HCM:</strong> Bình Thạnh, Thủ Đức, Quận 7, Gò Vấp, Tân Bình, Quận 3, Phú Nhuận, Bình Tân…</li>
   <li><strong>Vùng lân cận:</strong> <a href="/dich-vu/xay-nha-tron-goi-binh-duong">Bình Dương</a> (Thuận An, Dĩ An…), Đồng Nai — xem <a href="/cong-trinh/xay-nha-pho-thuan-an">công trình Thuận An</a>.</li>
 </ul>
-<p>Đội khảo sát đến tận công trình miễn phí trong nội thành và vùng ven (theo lịch hẹn). Văn phòng: <strong>245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM</strong>.</p>
+<p>Đội khảo sát đến tận công trình miễn phí trong nội thành và vùng ven (theo lịch hẹn). Văn phòng: <strong>21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</strong>.</p>
 
 <h2>So sánh: Tự xây từng phần vs thuê công ty xây dựng nhà phố trọn gói</h2>
 <table>
@@ -165,8 +165,8 @@ export const congTyXayDungNhaPhoUyTinTphcm = {
 <p>Bạn đang tìm <strong>công ty xây dựng nhà phố uy tín tại TP.HCM</strong> cho dự án xây mới, cải tạo hoặc nâng tầng? Hãy liên hệ Sao Khuê để được tư vấn, khảo sát mặt bằng và nhận <strong>báo giá minh bạch</strong>:</p>
 <ul>
   <li><strong>Hotline / Zalo:</strong> 0909 075 668</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Địa chỉ:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Báo giá online:</strong> <a href="/bao-gia">/bao-gia</a></li>
   <li><strong>Đặt lịch tư vấn:</strong> <a href="/lien-he">/lien-he</a></li>
   <li><strong>Xem công trình:</strong> <a href="/cong-trinh">/cong-trinh</a></li>

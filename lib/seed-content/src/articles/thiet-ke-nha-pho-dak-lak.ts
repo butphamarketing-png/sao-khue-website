@@ -19,7 +19,7 @@ export const thietKeNhaPhoDakLak = {
   content: `
 <h2>Thiết kế nhà phố Đắk Lắk — Kiến trúc đúng đặc trưng cao nguyên</h2>
 <p><strong>Thiết kế nhà phố Đắk Lắk</strong> đòi hỏi hiểu rõ đặc thù địa hình, khí hậu và lối sống người dân Tây Nguyên — điều mà bản vẽ mẫu chung hoặc chép lại từ TP.HCM không đáp ứng được. Đắk Lắk có khí hậu cao nguyên đặc trưng: mùa khô hanh, biên độ nhiệt ngày đêm cao, mùa mưa dài từ tháng 5 đến tháng 11 với lượng mưa lớn.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> cung cấp dịch vụ <strong>thiết kế nhà phố Đắk Lắk</strong> từ xa với quy trình hoàn toàn trực tuyến — từ trao đổi nhu cầu, khảo sát online, đến bàn giao hồ sơ 2D/3D. Hotline tư vấn: <strong>0909 075 668</strong>. Địa chỉ công ty: 245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM.</p>
+<p><strong>Kiến Trúc Sao Khuê</strong> cung cấp dịch vụ <strong>thiết kế nhà phố Đắk Lắk</strong> từ xa với quy trình hoàn toàn trực tuyến — từ trao đổi nhu cầu, khảo sát online, đến bàn giao hồ sơ 2D/3D. Hotline tư vấn: <strong>0909 075 668</strong>. Địa chỉ công ty: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM.</p>
 
 ${imageFigure(SK_IMG_1, "thiết kế nhà phố Đắk Lắk", 1)}
 

@@ -48,7 +48,7 @@ export const xayNhaPhoBinhThanh = {
 </ul>
 
 <h2>Vì sao lô 5×18m chọn 4 tầng?</h2>
-<p>Nội thành Bình Thạnh đất hẹp: 4 tầng lấy đủ phòng ngủ + giếng trời, đúng phép phường. Trệt khách–bếp, lầu ngủ, tum phơi. Văn phòng Sao Khuê tại Bình Lợi nên giám sát hiện trường nhanh hơn quận xa.</p>
+<p>Nội thành Bình Thạnh đất hẹp: 4 tầng lấy đủ phòng ngủ + giếng trời, đúng phép phường. Trệt khách–bếp, lầu ngủ, tum phơi. Văn phòng Sao Khuê tại Phước Long, khảo sát hiện trường theo lịch hẹn.</p>
 <p>Mốc ngân sách nhà phố 4 tầng lô tương tự: xem <a href="/tin-tuc/xay-nha-4-tang-tphcm">xây nhà 4 tầng TP.HCM</a>. Số trên mạng không thay khảo sát hẻm–móng.</p>
 
 ${faqSection([

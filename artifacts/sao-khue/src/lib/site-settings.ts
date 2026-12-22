@@ -30,7 +30,7 @@ import { defaultNavMenu, type MenuItem } from "@/lib/menu";
 import { DEFAULT_GOOGLE_MAPS_LINK } from "@/lib/social-links";
 
 export const DEFAULT_GOOGLE_MAP_EMBED =
-  '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.5886520565614!2d106.706948!3d10.842758199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752865f3cba1ab%3A0xf5bc0409b063c587!2zMzYgxJDGsOG7nW5nIDI3LCBLaHUgxJHDtCBUaOG7iyBW4bqhbiBQaMO6YywgSGnhu4dwIELDrG5oLCBI4buTIENow60gTWluaCA3MDAwMCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1780382963471!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+  '<iframe src="https://maps.google.com/maps?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM&z=16&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';
 
 export type HeroSlide = {
   image: string;
@@ -161,11 +161,11 @@ export const PRIMARY_PHONE_RAW = "0909075668";
 export const defaultSiteSettings: SiteSettings & Record<string, unknown> = {
   id: 0,
   companyName: "CÔNG TY TNHH THIẾT KẾ VÀ XÂY DỰNG SAO KHUÊ",
-  taxCode: "",
+  taxCode: "0317734955",
   hotline1: PRIMARY_PHONE,
   hotline2: "",
-  email: "kientrucsaokhue@gmail.com",
-  address1: "36 Đường 27, KDC Vạn Phúc, Thủ Đức, TP.HCM",
+  email: "ctyxaydungsaokhue@gmail.com",
+  address1: "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM",
   address2: "Xuân Thạnh 2, Tây Hòa, Đắk Lắk",
   workingHours: "T2–T7, 8:00–17:30",
   logoUrl: LOCAL_LOGO,
@@ -193,7 +193,7 @@ export const defaultSiteSettings: SiteSettings & Record<string, unknown> = {
   homeAboutIntro:
     "Chuyên thiết kế, thi công xây mới, sửa chữa và cải tạo nhà phố tại TP.HCM, Bình Dương, Đồng Nai. Khảo sát miễn phí, dự toán theo hạng mục — một đầu mối từ bản vẽ đến chìa khóa trao tay.",
   homeAboutBody:
-    "Sao Khuê trực tiếp thi công và giám sát hiện trường — không bán thầu phụ trá hình. Vật tư ghi trong hợp đồng; bảo hành kết cấu 10 năm, hoàn thiện 12–36 tháng. Phù hợp nhà phố hẻm, nhà mặt tiền và cải tạo nhà đang ở. Văn phòng: 36 Đường 27, KDC Vạn Phúc, Thủ Đức · Hotline 0909 075 668 · xem đánh giá trên Google Maps trước khi ký.",
+    "Sao Khuê trực tiếp thi công và giám sát hiện trường — không bán thầu phụ trá hình. Vật tư ghi trong hợp đồng; bảo hành kết cấu 10 năm, hoàn thiện 12–36 tháng. Phù hợp nhà phố hẻm, nhà mặt tiền và cải tạo nhà đang ở. Văn phòng: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM · Hotline 0909 075 668 · xem đánh giá trên Google Maps trước khi ký.",
   homeAboutPointsJson: JSON.stringify(defaultAboutPoints),
   homeAboutImageUrl: "/images/about.jpg?v=2",
   homeAboutExperienceLabel: "Năm Kinh Nghiệm\nXây Dựng",
@@ -260,9 +260,11 @@ export function restoreKnownVietnameseText(value: string | null | undefined) {
     "Ve chung toi": "Về chúng tôi",
     "Nam Kinh Nghiem\nXay Dung": "Năm Kinh Nghiệm\nXây Dựng",
     "245/8 Binh Loi, Phuong 13, Quan Binh Thanh, TP.HCM":
-      "245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM",
+      "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM",
     "245/8 Bình Lợi, Phường 13, Quan Bình Thạnh, TP.HCM":
-      "245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM",
+      "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM",
+    "245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM":
+      "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM",
     "146 duong 16, khu do thi Van Phuc": "146 đường 16, khu đô thị Vạn Phúc",
     "Uy tin - Chat luong - Tan tam. Chung toi chuyen thiet ke va thi cong xay dung nha pho, biet thu chuyen nghiep.": "Uy tín - Chất lượng - Tận tâm. Chúng tôi chuyên thiết kế và thi công xây dựng nhà phố, biệt thự chuyên nghiệp.",
     "Chuyen thiet ke, thi cong xay dung, sua chua va cai tao nha tron goi tai TP.HCM, Binh Duong, Dong Nai va cac tinh lan can.": "Chuyên thiết kế, thi công xây dựng, sửa chữa và cải tạo nhà trọn gói tại TP.HCM, Bình Dương, Đồng Nai và các tỉnh lân cận.",
@@ -388,6 +390,53 @@ export interface SiteSettingsFull extends SiteSettings {
   opengraphImageUrl?: string;
 }
 
+function normalizeOfficeAddress(value: string, branch: "hcm" | "daklak"): string {
+  const raw = value.replace(/\s+/g, " ").trim();
+  if (branch === "hcm") {
+    if (
+      !raw ||
+      /245\/[58]\s*Bình Lợi|245\/[58]\s*Binh Loi|Vạn Phúc|Van Phuc/i.test(raw)
+    ) {
+      return defaultSiteSettings.address1 as string;
+    }
+    return raw;
+  }
+  if (
+    !raw ||
+    (/Đắk Lắk|Dak Lak/i.test(raw) === false &&
+      /TP\.?\s*HCM|Hồ Chí Minh|Ho Chi Minh|Phước Long|Phuoc Long|Gia Hoà|Gia Hoa|Đường 9B|Duong 9B|Bình Lợi|Binh Loi|Vạn Phúc|Van Phuc/i.test(
+        raw,
+      ))
+  ) {
+    return defaultSiteSettings.address2 as string;
+  }
+  return raw;
+}
+
+function normalizeContactEmail(value: string): string {
+  const raw = value.trim().toLowerCase();
+  if (!raw || raw === "kientrucsaokhue@gmail.com" || raw === "ctxaydungsaokhue@gmail.com") {
+    return defaultSiteSettings.email as string;
+  }
+  return value.trim();
+}
+
+function normalizeMapsUrl(value: string): string {
+  const raw = value.trim();
+  if (!raw || raw.includes("XcU4ACAs2tM159TGA")) {
+    return DEFAULT_GOOGLE_MAPS_LINK;
+  }
+  return raw;
+}
+
+function normalizeMapEmbed(value: string): string {
+  const raw = value.trim();
+  if (!raw || /Vạn Phúc|Van Phuc|XcU4ACAs2tM159TGA/i.test(raw)) {
+    return DEFAULT_GOOGLE_MAP_EMBED;
+  }
+  return raw;
+}
+
 export function useSiteSettings(): SiteSettingsFull {
   const { data, error } = useGetSiteSettings({
     // Removed the invalid 'query' wrapper!
@@ -401,14 +450,6 @@ export function useSiteSettings(): SiteSettingsFull {
   const merged = { ...defaultSiteSettings, ...(data as Record<string, unknown> | undefined) } as SiteSettingsFull;
   const address1Raw = restoreKnownVietnameseText(merged.address1 as string);
   const address2Raw = restoreKnownVietnameseText(merged.address2 as string);
-  const legacyHq = [
-    "245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM",
-    "245/8 Binh Loi, Phuong 13, Quan Binh Thanh, TP.HCM",
-  ];
-  const legacyVp = [
-    "36 đường 27, KĐT Vạn Phúc, phường Hiệp Bình, TP.HCM",
-    "36 Đường 27, KĐT Vạn Phúc, phường Hiệp Bình, TP.HCM",
-  ];
   return {
     ...merged,
     gscVerification: (merged.gscVerification as string)?.trim() || GSC_VERIFICATION_TOKEN,
@@ -416,12 +457,12 @@ export function useSiteSettings(): SiteSettingsFull {
     loadingLogoUrl: resolveLogoUrl((merged.loadingLogoUrl as string) || (merged.logoUrl as string)),
     companyName: restoreKnownVietnameseText(merged.companyName as string),
     footerDescription: restoreKnownVietnameseText(merged.footerDescription as string),
-    address1: legacyHq.includes(address1Raw) || legacyVp.includes(address1Raw)
-      ? (defaultSiteSettings.address1 as string)
-      : address1Raw || (defaultSiteSettings.address1 as string),
-    address2: legacyHq.includes(address2Raw) || legacyVp.includes(address2Raw)
-      ? (defaultSiteSettings.address2 as string)
-      : address2Raw || (defaultSiteSettings.address2 as string),
+    taxCode: (merged.taxCode as string)?.trim() || (defaultSiteSettings.taxCode as string),
+    email: normalizeContactEmail(String(merged.email ?? "")),
+    address1: normalizeOfficeAddress(address1Raw, "hcm"),
+    address2: normalizeOfficeAddress(address2Raw, "daklak"),
+    googleMapsUrl: normalizeMapsUrl(String(merged.googleMapsUrl ?? "")),
+    googleMapEmbed: normalizeMapEmbed(String(merged.googleMapEmbed ?? "")),
     hotline1: (merged.hotline1 as string)?.trim() || (merged.hotline2 as string)?.trim() || PRIMARY_PHONE,
     hotline2: "",
     homeAboutEyebrow: restoreKnownVietnameseText(merged.homeAboutEyebrow as string),

@@ -84,10 +84,10 @@ const BRAND_SHORT = "Kiến Trúc Sao Khuê";
 const DEFAULT_OG = `${SITE_URL}/images/og-sao-khue.jpg`;
 const FOOTER_DESC =
   "Thiết kế và thi công nhà phố, biệt thự trọn gói tại TP.HCM và Đắk Lắk. Khảo sát miễn phí, báo giá minh bạch, bảo hành kết cấu 10 năm.";
-const SITE_ADDRESS = "36 Đường 27, KDC Vạn Phúc, Thủ Đức, TP.HCM";
+const SITE_ADDRESS = "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM";
 const SITE_BRANCH = "Xuân Thạnh 2, Tây Hòa, Đắk Lắk";
 const SITE_PHONE = "+84909075668";
-const SITE_EMAIL = "kientrucsaokhue@gmail.com";
+const SITE_EMAIL = "ctyxaydungsaokhue@gmail.com";
 
 function globalBusinessJsonLd(): Record<string, unknown>[] {
   return [
@@ -177,8 +177,8 @@ function buildStaticPages(): PrerenderPage[] {
         <h1>${escapeHtml(HOME_SEO_H1)}</h1>
         <p>Công ty TNHH Thiết kế và Xây dựng Sao Khuê thi công nhà phố và biệt thự tại TP.HCM, Bình Dương, Đồng Nai. Khảo sát miễn phí, bảo hành kết cấu 10 năm. Hotline 0909 075 668. Xem <a href="/dich-vu/xay-nha-tron-goi-tphcm">dịch vụ xây nhà trọn gói</a>.</p>
         <h2>Về Sao Khuê</h2>
-        <p>Văn phòng: <strong>36 Đường 27, KDC Vạn Phúc, Thủ Đức, TP.HCM</strong>. Đội ngũ kiến trúc sư và kỹ sư trực tiếp giám sát hiện trường — không bán thầu phụ trá hình. Vật tư ghi rõ trong hợp đồng; phát sinh chỉ khi chủ nhà đổi thiết kế hoặc chủng loại.</p>
-        <p>Phù hợp chủ đất nhà phố hẻm, nhà mặt tiền kinh doanh, cải tạo nhà đang ở và xây mới chìa khóa trao tay. Xem vị trí &amp; đánh giá trên <a href="https://maps.app.goo.gl/XcU4ACAs2tM159TGA" rel="noopener noreferrer" target="_blank">Google Maps</a>.</p>
+        <p>Văn phòng: <strong>21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</strong>. Đội ngũ kiến trúc sư và kỹ sư trực tiếp giám sát hiện trường — không bán thầu phụ trá hình. Vật tư ghi rõ trong hợp đồng; phát sinh chỉ khi chủ nhà đổi thiết kế hoặc chủng loại.</p>
+        <p>Phù hợp chủ đất nhà phố hẻm, nhà mặt tiền kinh doanh, cải tạo nhà đang ở và xây mới chìa khóa trao tay. Xem vị trí trên <a href="https://maps.google.com/?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM" rel="noopener noreferrer" target="_blank">Google Maps</a>.</p>
         <h2>Dịch vụ chính</h2>
         <ul>
           <li><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói TP.HCM</a> — thô + hoàn thiện, đơn giá tham khảo 4,85–6,7 triệu/m².</li>
@@ -327,7 +327,7 @@ function buildStaticPages(): PrerenderPage[] {
         ${navHome()}
         <h1>${escapeHtml(defaultPageBanners.contact.title)}</h1>
         <p>${escapeHtml(defaultPageBanners.contact.subtitle)}</p>
-        <p>Hotline: <a href="tel:0909075668">0909 075 668</a> · Email: kientrucsaokhue@gmail.com</p>
+        <p>Hotline: <a href="tel:0909075668">0909 075 668</a> · Email: ctyxaydungsaokhue@gmail.com</p>
       `),
     },
     {
@@ -596,15 +596,15 @@ function buildPostPages(posts: PrerenderPost[]): PrerenderPage[] {
               address: isVillaService
                 ? {
                     "@type": "PostalAddress",
-                    streetAddress: "36 Đường 27, KDC Vạn Phúc",
-                    addressLocality: "Thủ Đức",
+                    streetAddress: "21 Đường 9B, KDC Gia Hoà, P. Phước Long",
+                    addressLocality: "TP.HCM",
                     addressRegion: "Hồ Chí Minh",
                     addressCountry: "VN",
                   }
                 : {
                     "@type": "PostalAddress",
-                    streetAddress: "245/8 Bình Lợi, Phường 13",
-                    addressLocality: "Bình Thạnh",
+                    streetAddress: "21 Đường 9B, KDC Gia Hoà, P. Phước Long",
+                    addressLocality: "TP.HCM",
                     addressRegion: "Hồ Chí Minh",
                     addressCountry: "VN",
                   },
@@ -758,18 +758,26 @@ function rowNeedsSeedSeo(row: PrerenderPost): boolean {
   const content = row.content ?? "";
   if (content.includes("Sao Khuê ở TP.HCM")) return true;
   if (/https?:\/\/(?!www\.)kientrucsaokhue\.com/i.test(content)) return true;
+  if (/245\/[58]\s*Bình Lợi|kientrucsaokhue@gmail\.com|36 Đường 27|làm đúng từ khảo sát, không từ giá mạng|Từ khóa tìm kiếm phổ biến/i.test(content)) {
+    return true;
+  }
   return false;
 }
 
 function mergeSeedSeo(row: PrerenderPost): PrerenderPost {
   const seed = seedBySlug.get(row.slug);
   if (!seed) return row;
-  if (row.slug === "sua-nha-tron-goi-tphcm" || row.slug === "xay-nha-tron-goi-tphcm") {
+  if (
+    row.slug === "sua-nha-tron-goi-tphcm" ||
+    row.slug === "xay-nha-tron-goi-tphcm" ||
+    row.slug === "mau-nha-pho-2-tang-binh-duong"
+  ) {
     return {
       ...row,
       title: seed.title,
       excerpt: seed.excerpt,
       content: seed.content,
+      imageUrl: seed.imageUrl,
       imageAlt: seed.imageAlt,
       imageCaption: seed.imageCaption,
       metaTitle: seed.metaTitle,
@@ -780,12 +788,28 @@ function mergeSeedSeo(row: PrerenderPost): PrerenderPost {
     };
   }
   if (!rowNeedsSeedSeo(row)) {
+    const seedImage = seed.imageUrl ?? "";
+    if (seedImage.includes("/images/nha-2-tang/") || seedImage.includes("/images/nha-cap-4/")) {
+      return {
+        ...row,
+        imageUrl: seed.imageUrl,
+        imageAlt: seed.imageAlt || row.imageAlt,
+        imageCaption: seed.imageCaption || row.imageCaption,
+        noindex: seed.noindex ?? row.noindex,
+      };
+    }
     return { ...row, noindex: seed.noindex ?? row.noindex };
   }
+  const seedImage = seed.imageUrl ?? "";
+  const useSeedImage =
+    seedImage.includes("/images/nha-2-tang/") ||
+    seedImage.includes("/images/nha-cap-4/") ||
+    (row.imageUrl ?? "").includes("/images/thuc-te/");
   return {
     ...row,
     excerpt: seed.excerpt || row.excerpt,
     content: seed.content || row.content,
+    imageUrl: useSeedImage ? seed.imageUrl : row.imageUrl || seed.imageUrl,
     imageAlt: seed.imageAlt || row.imageAlt,
     imageCaption: seed.imageCaption || row.imageCaption,
     metaTitle: seed.metaTitle || row.metaTitle,

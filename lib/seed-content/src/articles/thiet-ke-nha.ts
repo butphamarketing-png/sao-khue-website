@@ -50,7 +50,7 @@ export const thietKeNha = {
 <p>Có thể tư vấn bố trí theo yêu cầu — xem thêm <a href="/tin-tuc/phong-thuy-nha-o">phong thủy nhà ở</a>.</p>
 
 <h2>Liên hệ thiết kế</h2>
-<p>Hotline <strong>0909 075 668</strong> · Email kientrucsaokhue@gmail.com · <a href="/lien-he">Đặt lịch tư vấn</a> · Hub <a href="/thiet-ke">/thiet-ke</a></p>
+<p>Hotline <strong>0909 075 668</strong> · Email ctyxaydungsaokhue@gmail.com · <a href="/lien-he">Đặt lịch tư vấn</a> · Hub <a href="/thiet-ke">/thiet-ke</a></p>
 
 <h2>Thiết kế nhà ống 4–5m mặt tiền</h2>
 <p>Ưu tiên giếng trời, cầu thang lấy sáng, không chia phòng vụn. Mặt tiền kinh doanh: tách điện quán / nhà ở ngay từ bản vẽ. Hồ sơ xin phép khớp số tầng–chỉ giới — không vẽ 3D rồi mới hỏi phường.</p>

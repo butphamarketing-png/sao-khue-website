@@ -141,7 +141,7 @@ function introParagraph(b: Brief): string {
   const loc = b.location;
   const variants = [
     `<p><strong>${kw}</strong> là nhu cầu thực tế của nhiều gia đình tại <strong>${loc}</strong> khi muốn kiểm soát ngân sách, tiến độ và chất lượng công trình. Thị trường có nhiều nhà thầu — nhưng không phải đơn vị nào cũng trực tiếp thi công, minh bạch vật tư và bảo hành đủ dài.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Bình Thạnh) triển khai <strong>${kw}</strong> theo hướng: khảo sát miễn phí → dự toán chi tiết → thi công trực tiếp → bàn giao bảo hành kết cấu <strong>10 năm</strong>.</p>`,
+<p><strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) triển khai <strong>${kw}</strong> theo hướng: khảo sát miễn phí → dự toán chi tiết → thi công trực tiếp → bàn giao bảo hành kết cấu <strong>10 năm</strong>.</p>`,
     `<p>Khi tìm <strong>${kw}</strong>, chủ nhà thường quan tâm 3 việc: chi phí thật, lịch thi công và rủi ro phát sinh. Tại <strong>${loc}</strong>, mặt bằng hẹp, hẻm sâu và quy định giấy phép khiến công trình dễ đội giá nếu thiếu khảo sát kỹ.</p>
 <p><strong>Sao Khuê</strong> hỗ trợ <strong>${kw}</strong> từ tư vấn đến thi công — không bán thầu, báo giá theo hạng mục, hotline <strong>0909 075 668</strong>.</p>`,
     `<p><strong>${kw}</strong> không chỉ là “làm cho xong”. Đúng quy trình giúp nhà bền, ít thấm dột và dễ bảo trì. Bài viết này tóm tắt cách chọn gói, ước lượng chi phí và checklist làm việc với nhà thầu tại <strong>${loc}</strong>.</p>
@@ -471,7 +471,7 @@ function localTipsSection(b: Brief): string {
 <p>Yêu cầu nhật ký đổ bê tông và biên bản nghiệm thu thép — đây là bằng chứng bảo hành kết cấu sau này.</p>`,
     `<p>Khi triển khai <strong>${kw}</strong>, hãy hỏi rõ đơn vị có tự thi công hay khoán lại. Sao Khuê cam kết không bán thầu để kiểm soát chất lượng đồng nhất.</p>
 <p>Ngân sách nên tách: bắt buộc (an toàn, chống thấm, kết cấu) và tùy chọn (trang trí). Cắt sai thứ tự sẽ tốn gấp đôi khi sửa lại.</p>
-<p>Địa chỉ liên hệ nhanh: 245/8 Bình Lợi, Bình Thạnh — hotline 0909 075 668.</p>`,
+<p>Địa chỉ liên hệ nhanh: 21 Đường 9B, KDC Gia Hoà, P. Phước Long — hotline 0909 075 668.</p>`,
   ];
   return `<h2>Kinh nghiệm thực tế khi làm ${kw} tại ${loc}</h2>
 ${tips[slugVariant(b.slug, tips.length)]!}`;

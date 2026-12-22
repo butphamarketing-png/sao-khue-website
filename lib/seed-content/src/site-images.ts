@@ -212,6 +212,7 @@ const MAIN_PAGE_SLUGS = new Set<string>([
   "cong-ty-xay-dung-tphcm",
   "cong-ty-xay-dung-nha-pho-uy-tin-tphcm",
   "cam-nang-xay-nha-2026",
+  "mau-nha-pho-2-tang-binh-duong",
 ]);
 
 export function isMainPageSlug(slug: string): boolean {
@@ -228,6 +229,8 @@ export function spreadThucTeThumbnails<
         (p.category === "tin-tuc" || p.category === "kinh-nghiem") &&
         !isNhomKinhSlug(p.slug) &&
         !isMainPageSlug(p.slug) &&
+        !isNha2TangSlug(p.slug) &&
+        !isNhaCap4Slug(p.slug) &&
         !p.noindex,
     )
     .sort((a, b) => a.slug.localeCompare(b.slug));
@@ -295,6 +298,7 @@ const CUSTOM_FEATURED_IMAGES: Record<string, string> = {
   "bao-gia-xay-nha-moi": "/images/articles/xay-nha-moi.jpg",
   "bao-gia-cai-tao-nha-cu": "/images/articles/cai-tao-nha-cu.jpg",
   "bao-gia-xay-dung-nha-2-tang": "/images/articles/xay-dung-nha-2-tang.jpg",
+  "mau-nha-pho-2-tang-binh-duong": "/images/nha-2-tang/nha-2-tang-02.jpg",
   "bao-gia-xay-dung-nha-3-tang": "/images/articles/xay-dung-nha-3-tang.jpg",
   "bao-gia-xay-dung-biet-thu": "/images/articles/thiet-ke-biet-thu-1.jpg",
   "bao-gia-nang-tang-nha-pho": "/images/articles/nang-tang-nha-pho.jpg",
@@ -315,19 +319,25 @@ const CUSTOM_FEATURED_IMAGES: Record<string, string> = {
 /** Ảnh đại diện — pool lớn, hash slug ổn định, ít trùng hơn. */
 export function featuredImageForSlug(slug: string): string {
   if (isNhomKinhSlug(slug)) return nhomKinhArticleImage(slug);
-  if (!isMainPageSlug(slug)) return pickThucTeImage(slug, 0);
   const custom = CUSTOM_FEATURED_IMAGES[slug];
   if (custom) return custom;
-  if (isCaiTaoSlug(slug)) return pickFromUrlPool(THUMB_POOL_CAI_TAO, slug);
+  if (isNha2TangSlug(slug)) return nha2TangImage((hashSlug(slug) % NHA_2_TANG_IMAGE_COUNT) + 1);
   if (isNhaCap4Slug(slug)) return pickFromUrlPool(THUMB_POOL_NHA_CAP_4, slug);
+  if (!isMainPageSlug(slug)) return pickThucTeImage(slug, 0);
+  if (isCaiTaoSlug(slug)) return pickFromUrlPool(THUMB_POOL_CAI_TAO, slug);
   if (isXayNhaSlug(slug)) return pickFromUrlPool(THUMB_POOL_XAY_NHA, slug);
-  if (isNha2TangSlug(slug)) return pickFromUrlPool(THUMB_POOL_NHA_2_TANG, slug);
   return pickFromUrlPool(THUMB_POOL_GENERAL, slug);
 }
 
 /** Ảnh trong nội dung bài (slot 1, 2, …). */
 export function slugImage(slug: string, slot = 0): string {
   if (isNhomKinhSlug(slug)) return nhomKinhArticleImage(slug);
+  if (isNha2TangSlug(slug)) {
+    return nha2TangImage((hashSlug(slug, slot) % NHA_2_TANG_IMAGE_COUNT) + 1);
+  }
+  if (isNhaCap4Slug(slug)) {
+    return nhaCap4Image((hashSlug(slug, slot) % NHA_CAP_4_IMAGE_COUNT) + 1);
+  }
   if (!isMainPageSlug(slug)) return pickThucTeImage(slug, slot + 1);
   if (isCaiTaoSlug(slug)) {
     return caiTaoImage((hashSlug(slug, slot) % CAI_TAO_IMAGE_COUNT) + 1);

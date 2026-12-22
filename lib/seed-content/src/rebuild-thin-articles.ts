@@ -28,7 +28,7 @@ function shouldSkipThinRebuild(slug: string, category?: string): boolean {
   }
   // Pillar Đắk Lắk / bài tay đã có H2 riêng
   if (
-    /^(sua-chua-nha-dak-lak|cai-tao-nha-dak-lak|thiet-ke-nha-dep-dak-lak|xay-nha-dep-dak-lak|bao-gia-xay-nha-tron-goi-phu-yen|xay-nha-tron-goi-tphcm-2026)$/.test(
+    /^(sua-chua-nha-dak-lak|cai-tao-nha-dak-lak|thiet-ke-nha-dep-dak-lak|xay-nha-dep-dak-lak|bao-gia-xay-nha-tron-goi-phu-yen|xay-nha-tron-goi-tphcm-2026|mau-nha-pho-2-tang-binh-duong)$/.test(
       slug,
     )
   ) {
@@ -63,11 +63,35 @@ function decode(text: string): string {
 }
 
 function keywordFromPost(title: string, excerpt: string, slug: string): string {
-  const raw = decode(title).split(/[—|–]/)[0]?.trim() || "";
-  if (raw.length >= 8 && raw.length <= 70) return raw.replace(/\s+2026$/i, "").trim();
+  const raw = (decode(title).split(/[—|–]/)[0]?.trim() || "")
+    .replace(/\s*\(?20\d{2}\)?\s*$/i, "")
+    .replace(/[?？]+$/g, "")
+    .trim();
+  if (raw.length >= 8 && raw.length <= 56) return raw;
   const ex = decode(excerpt).split(/[.:]/)[0]?.trim() || "";
-  if (ex.length >= 8) return ex.slice(0, 70);
+  if (ex.length >= 8 && ex.length <= 56) return ex;
   return slug.replace(/-/g, " ");
+}
+
+function caseSize(slug: string): string {
+  const lot = slug.match(/(\d+)x(\d+)/i);
+  if (lot) return `${lot[1]}×${lot[2]} m`;
+  if (slug.includes("2-tang")) return pick(slug, ["5×15 m", "5×16 m", "4×16 m", "5×18 m"]);
+  return pick(slug, ["4×16 m", "5×18 m", "4×12 m", "5×20 m", "6×16 m"]);
+}
+
+function caseFloors(slug: string, title: string): string {
+  const s = `${slug} ${title}`.toLowerCase();
+  const wants2 = /2-tang|2 tầng|2 tang/.test(s);
+  const wants3 = /3-tang|3 tầng|3 tang|1-tret-2-lau/.test(s);
+  const wants4 = /4-tang|4 tầng|4 tang|1-tret-3-lau/.test(s);
+  if (wants2 && wants3) return pick(slug, ["1 trệt 1 lầu", "1 trệt 2 lầu"], 1);
+  if (wants4) return "1 trệt 3 lầu";
+  if (wants3) return "1 trệt 2 lầu";
+  if (wants2 || /1-tret-1-lau/.test(s)) return "1 trệt 1 lầu";
+  if (/cap-4|cấp 4|cap 4|1-tang|1 tầng/.test(s)) return "cấp 4 mái Thái";
+  if (/\bham\b|có hầm|co ham/.test(s)) return "nhà có hầm";
+  return pick(slug, ["1 trệt 2 lầu", "1 trệt 1 lầu", "1 trệt 3 lầu", "cấp 4 mái Thái"], 1);
 }
 
 function detectLocation(slug: string, title: string): string {
@@ -143,7 +167,7 @@ function lotHint(slug: string): string {
 
 function intro(kw: string, loc: string, slug: string, topic: Topic): string {
   if (topic === "company") {
-    return `<p><strong>Kiến Trúc Sao Khuê</strong> vận hành tại 245/8 Bình Lợi, Bình Thạnh — một đầu mối thiết kế và thi công nhà ở. Trang này làm rõ <strong>${kw}</strong> để chủ nhà biết mình đang làm việc với ai, quy trình ra sao và ai chịu trách nhiệm từng giai đoạn.</p>
+    return `<p><strong>Kiến Trúc Sao Khuê</strong> vận hành tại 21 Đường 9B, KDC Gia Hoà, P. Phước Long — một đầu mối thiết kế và thi công nhà ở. Trang này làm rõ <strong>${kw}</strong> để chủ nhà biết mình đang làm việc với ai, quy trình ra sao và ai chịu trách nhiệm từng giai đoạn.</p>
 <p>Không bán thầu. Giám sát hiện trường. Bảo hành kết cấu 10 năm với hạng mục xây mới do công ty thi công. Hotline <strong>0909 075 668</strong>.</p>`;
   }
   if (topic === "legal") {
@@ -157,8 +181,8 @@ function intro(kw: string, loc: string, slug: string, topic: Topic): string {
   const openers = [
     `<p><strong>${kw}</strong> tại <strong>${loc}</strong> chỉ ra số đúng sau khi đo đất, đọc hiện trạng và chốt phạm vi gói. Bài viết này tách hạng mục bắt buộc (kết cấu, chống thấm, điện chống giật) khỏi hạng mục có thể làm sau, để bạn không cắt nhầm chỗ.</p>
 <p>Sao Khuê trực tiếp thi công, báo giá theo hạng mục, bảo hành kết cấu 10 năm. Gửi ảnh hiện trạng (che số nhà) khi gọi <strong>0909 075 668</strong>.</p>`,
-    `<p>Khi tìm <strong>${kw}</strong>, chủ nhà ở <strong>${loc}</strong> thường gặp ba rủi ro: giá mạng không đo đất, bán thầu, và phát sinh khi đã đổ sàn. <strong>${kw}</strong> làm đúng bắt đầu từ khảo sát — không từ một con số m² trên Facebook.</p>
-<p>Kiến Trúc Sao Khuê khảo sát miễn phí, lập dự toán, thi công và nghiệm thu từng mốc. Văn phòng 245/8 Bình Lợi, Bình Thạnh.</p>`,
+    `<p>Chủ nhà ở <strong>${loc}</strong> thường gặp ba rủi ro: giá mạng không đo đất, bán thầu, và phát sinh khi đã đổ sàn. Làm đúng bắt đầu từ khảo sát, không từ một con số m² trên Facebook.</p>
+<p>Kiến Trúc Sao Khuê khảo sát miễn phí, lập dự toán, thi công và nghiệm thu từng mốc. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long.</p>`,
     `<p><strong>${kw}</strong> không phải dịch vụ “sao chép mẫu”. Lô đất, hẻm, hàng xóm và GPXD tại <strong>${loc}</strong> khác nhau. Sao Khuê thiết kế lại cho đúng khuôn đất rồi mới thi công — ${lotHint(slug)}.</p>
 <p>Hợp đồng ghi vật tư, tiến độ, điều khoản phát sinh. Landing nhanh: <a href="/xay-nha">xây nhà</a> · <a href="/cai-tao-nha">cải tạo nhà</a>.</p>`,
   ];
@@ -201,7 +225,7 @@ function scopeSection(kw: string, loc: string, slug: string, topic: Topic): stri
   if (topic === "pricing") {
     return `<h2>Cách đọc báo giá cho đúng</h2>
 <p>Một con số m² trên mạng không gồm cọc, thang máy, facade kính, hẻm hẹp. Tại <strong>${loc}</strong>, ${lot}. Hãy yêu cầu bảng tách: thô / hoàn thiện / phụ lục.</p>
-<p>Sao Khuê báo sau khảo sát. Máy tính tại <a href="/bao-gia">/bao-gia</a> chỉ để ước lượng — HĐ chính thức sau đo đất. Từ khóa tìm kiếm phổ biến: <strong>${kw}</strong>.</p>
+<p>Sao Khuê báo sau khảo sát. Máy tính tại <a href="/bao-gia">/bao-gia</a> chỉ để ước lượng — hợp đồng chính thức sau khi đo đất.</p>
 <ul>
   <li>Thô tham khảo 3,55–3,8 triệu/m² sàn (chưa cọc đặc biệt).</li>
   <li>Trọn gói 4,85–6,7 triệu/m² tùy vật tư.</li>
@@ -219,7 +243,7 @@ function scopeSection(kw: string, loc: string, slug: string, topic: Topic): stri
 </ul>`;
 }
 
-function processSection(kw: string, loc: string, slug: string): string {
+function processSection(loc: string, slug: string): string {
   const extra = pick(slug, [
     "Ca đổ bê tông hẻm hẹp thường xếp sáng sớm để xe bơm đỗ được mặt tiền.",
     "Biên bản tường chung với hàng xóm ký trước khi đào móng — tránh tranh chấp giữa chừng.",
@@ -234,10 +258,10 @@ function processSection(kw: string, loc: string, slug: string): string {
   <li><strong>Thi công:</strong> giám sát cốt thép, nhật ký, nghiệm thu mốc. ${extra}</li>
   <li><strong>Bàn giao:</strong> vệ sinh, hồ sơ bảo hành, hướng dẫn bảo trì.</li>
 </ol>
-<p>Chi tiết A–Z: <a href="/tin-tuc/quy-trinh-xay-nha-tron-goi-a-z">quy trình xây nhà trọn gói</a>. Gói liên quan: <strong>${kw}</strong>.</p>`;
+<p>Chi tiết A–Z: <a href="/tin-tuc/quy-trinh-xay-nha-tron-goi-a-z">quy trình xây nhà trọn gói</a>.</p>`;
 }
 
-function localSection(kw: string, loc: string, slug: string): string {
+function localSection(loc: string, slug: string): string {
   const notes: Record<string, string> = {
     "Bình Thạnh, TP.HCM": "Nhiều hẻm xe máy, liền kề tường chung. Logistics khiêng và bơm bê tông phải ghi phụ phí — không nuốt vào m².",
     "Gò Vấp, TP.HCM": "Hẻm sâu phổ biến: xe phế thải nhỏ, ca đổ sớm. GPXD theo phường; facade nhà phố hay ốp lam + kính.",
@@ -266,29 +290,29 @@ function localSection(kw: string, loc: string, slug: string): string {
   ])}</p>`;
 }
 
-function mistakesSection(kw: string, slug: string): string {
+function mistakesSection(slug: string): string {
   return `<h2>Sai lầm thường gặp</h2>
 <ul>
   <li>${pick(slug, ["Chọn thầu theo giá m² Facebook, không đo hẻm.", "Tin 'bao giấy phép' khi chưa đọc quy hoạch phường.", "Cắt chống thấm tum để tiết kiệm — sửa mùa mưa đắt gấp đôi."], 0)}</li>
   <li>${pick(slug, ["Đổi thiết kế sau khi đã đổ sàn mà không lập phụ lục.", "Thuê nhiều đội lẻ không ai chịu chống thấm.", "Làm facade trước khi xử lý thấm tường ngoài."], 1)}</li>
   <li>${pick(slug, ["Không chụp cốt thép — mất bằng chứng bảo hành.", "Trả 100% trước nghiệm thu cuối.", "Tự ý nâng tầng khi móng cũ không đủ."], 2)}</li>
 </ul>
-<p>Sao Khuê từ chối nhận việc nếu khảo sát cho thấy không an toàn hoặc không xin phép được — nói thẳng trước khi thu tiền. Áp dụng khi tìm <strong>${kw}</strong>.</p>`;
+<p>Sao Khuê từ chối nhận việc nếu khảo sát cho thấy không an toàn hoặc không xin phép được — nói thẳng trước khi thu tiền.</p>`;
 }
 
-function caseSection(kw: string, loc: string, slug: string): string {
-  const size = pick(slug, ["4×16 m", "5×18 m", "4×12 m", "5×20 m", "6×16 m"]);
-  const floors = pick(slug, ["1 trệt 2 lầu", "1 trệt 1 lầu", "1 trệt 3 lầu", "cấp 4 mái Thái"], 1);
+function caseSection(loc: string, slug: string, title: string): string {
+  const size = caseSize(slug);
+  const floors = caseFloors(slug, title);
   return `<h2>Tình huống thực tế gần đây</h2>
 <p>Một gia đình tại <strong>${loc}</strong> có lô ${size}, muốn ${floors}. Yêu cầu ban đầu là “giá rẻ nhất”. Sau khảo sát, Sao Khuê tách: phần bắt buộc (móng/gia cố, chống thấm, điện chống giật) và phần có thể làm sau (phào, đèn trang trí, tủ bếp cao cấp).</p>
-<p>Kết quả: chốt gói đúng ngân sách, tiến độ ghi mốc móng–sàn–mái–hoàn thiện. Chủ nhà giữ 10% đến nghiệm thu — tránh đội giá giữa chừng khi làm <strong>${kw}</strong>.</p>
+<p>Kết quả: chốt gói đúng ngân sách, tiến độ ghi mốc móng–sàn–mái–hoàn thiện. Chủ nhà giữ 10% đến nghiệm thu — tránh đội giá giữa chừng.</p>
 <p>Muốn xem mẫu ảnh: <a href="/mau-nha">catalog mẫu nhà hiện đại</a> · công trình: <a href="/cong-trinh">/cong-trinh</a>.</p>`;
 }
 
 function extraTopicDepth(kw: string, loc: string, topic: Topic): string {
   if (topic === "company") {
     return `<h2>Cách liên hệ và làm việc hàng ngày</h2>
-<p>Chủ nhà gọi <strong>0909 075 668</strong>, Zalo hoặc form <a href="/lien-he">/lien-he</a>. CSKH ghi nhu cầu, hẹn khảo sát, chuyển thiết kế/thi công. Mọi thay đổi phát sinh đi qua phụ lục — không “nói miệng với thợ”. Văn phòng 245/8 Bình Lợi, Bình Thạnh nhận khách trong giờ hành chính.</p>
+<p>Chủ nhà gọi <strong>0909 075 668</strong>, Zalo hoặc form <a href="/lien-he">/lien-he</a>. CSKH ghi nhu cầu, hẹn khảo sát, chuyển thiết kế/thi công. Mọi thay đổi phát sinh đi qua phụ lục — không “nói miệng với thợ”. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long nhận khách trong giờ hành chính.</p>
 <p>Sau bàn giao, phiếu bảo hành nêu hạng mục kết cấu 10 năm và hoàn thiện theo HĐ. Sự cố trong thời hạn: kỹ thuật khảo sát, xử lý theo cam kết — không đẩy cho thầu phụ đã biến.</p>`;
   }
   if (topic === "legal") {
@@ -321,29 +345,29 @@ function relatedLinks(topic: Topic, slug: string): string {
   return build;
 }
 
-function faq(kw: string, loc: string, topic: Topic): string {
+function faq(loc: string, topic: Topic): string {
   const items = [
     {
-      q: `${kw} giá khoảng bao nhiêu?`,
-      a: `Tham khảo thô 3,55–3,8 triệu/m² và trọn gói 4,85–6,7 triệu/m² tại ${loc} — chưa gồm cọc đặc biệt, thang máy, facade phức tạp. ${kw} chính xác sau khảo sát. Gọi 0909 075 668.`,
+      q: "Chi phí khoảng bao nhiêu?",
+      a: `Tham khảo thô 3,55–3,8 triệu/m² và trọn gói 4,85–6,7 triệu/m² tại ${loc} — chưa gồm cọc đặc biệt, thang máy, facade phức tạp. Số chính xác có sau khảo sát. Gọi 0909 075 668.`,
     },
     {
-      q: `Làm ${kw} mất bao lâu?`,
+      q: "Thi công mất bao lâu?",
       a:
         topic === "repair" || topic === "renovation"
           ? "Cải tạo/sửa một căn phố thường 4–12 tuần tùy phạm vi; nâng tầng và gia cố lâu hơn. Lịch ghi trong HĐ."
           : "Nhà phố 1 trệt 2–3 lầu thường 4–7 tháng; biệt thự 6–9 tháng. Phụ thuộc giấy phép, mùa mưa và hẻm.",
     },
     {
-      q: `Có khảo sát miễn phí cho ${kw} không?`,
+      q: "Có khảo sát miễn phí không?",
       a: `Có. Sao Khuê khảo sát tại ${loc} và khu lân cận, tư vấn gói thô/trọn/cải tạo trước khi lập dự toán.`,
     },
     {
-      q: `Bảo hành ${kw} thế nào?`,
+      q: "Bảo hành thế nào?",
       a: "Xây mới: kết cấu tối thiểu 10 năm. Hoàn thiện 12–36 tháng. Chống thấm theo gói (thường 3–5 năm hạng mục xử lý sâu). Ghi trong hợp đồng.",
     },
     {
-      q: `${kw} có phát sinh không?`,
+      q: "Có phát sinh chi phí không?",
       a: "Phát sinh chỉ khi đổi thiết kế, vật tư hoặc phát hiện địa chất/kết cấu khác khảo sát. Mọi phát sinh báo giá trước, có xác nhận văn bản.",
     },
   ];
@@ -369,10 +393,14 @@ export function buildRebuiltArticleHtml(input: {
         ? "Hồ sơ, chỉ giới và thi công đúng phép"
         : topic === "fengshui"
           ? "Công năng trước, hướng nhà sau"
-          : `${h2}: làm đúng từ khảo sát, không từ giá mạng`;
+          : topic === "pricing"
+          ? "Cách tính chi phí sau khi đo đất"
+          : topic === "design"
+            ? "Mặt bằng phải khớp lô đất trước khi chọn mẫu"
+            : "Khảo sát trước, báo giá sau";
 
   const pricing =
-    articlePricingTableBlock(intent, loc, input.slug, kw) ||
+    articlePricingTableBlock(intent, loc, input.slug, "nhà ở") ||
     `<h2>Chi phí tham khảo tại ${loc}</h2>
 <p>Thiết kế / tư vấn: báo theo hồ sơ. Thi công: xem <a href="/bao-gia">bảng báo giá</a> — thô 3,55–3,8 triệu/m², trọn gói 4,85–6,7 triệu/m² (tham khảo).</p>`;
 
@@ -387,17 +415,17 @@ ${scopeSection(kw, loc, input.slug, topic)}
 
 ${imageFigure(slugImage(input.slug, 1), `Hiện trường thi công ${loc}`, 2)}
 
-${processSection(kw, loc, input.slug)}
+${processSection(loc, input.slug)}
 
 ${pricing}
 
-${localSection(kw, loc, input.slug)}
+${localSection(loc, input.slug)}
 
 ${imageFigure(slugImage(input.slug, 2), `Nghiệm thu công trình ${loc}`, 3)}
 
-${mistakesSection(kw, input.slug)}
+${mistakesSection(input.slug)}
 
-${caseSection(kw, loc, input.slug)}
+${caseSection(loc, input.slug, input.title)}
 
 ${extraTopicDepth(kw, loc, topic)}
 
@@ -411,7 +439,7 @@ ${extraTopicDepth(kw, loc, topic)}
 
 <h2>Chuẩn bị hồ sơ trước khi khởi công</h2>
 <p>Bản sao giấy tờ nhà đất, ảnh hiện trạng, nhu cầu từng tầng (số phòng, xe, kinh doanh), ngân sách dự kiến. Nếu nhà đang ở, chỉ định khu ưu tiên để hạn chế xáo trộn.</p>
-<p>Sao Khuê đối chiếu hồ sơ với khảo sát, chỉ ra việc bắt buộc và việc có thể dãn theo quý — giúp chốt HĐ nhanh, ít phát sinh cho gói <strong>${kw}</strong>.</p>
+<p>Sao Khuê đối chiếu hồ sơ với khảo sát, chỉ ra việc bắt buộc và việc có thể dãn theo quý — giúp chốt hợp đồng nhanh và ít phát sinh.</p>
 
 <h2>Thanh toán theo mốc</h2>
 <p>Tạm ứng theo nghiệm thu: móng → sàn các tầng → mái chờ → hoàn thiện. Giữ khoảng 10% đến bàn giao. Không trả hết khi tum/WC chưa ngâm nước. Mọi đổi phát sinh lập phụ lục trước khi làm.</p>
@@ -431,13 +459,13 @@ ${extraTopicDepth(kw, loc, topic)}
   <li>GPXD hoặc tư vấn phép xong trước khi đục chịu lực / nâng tầng.</li>
 </ul>
 <p>In checklist này khi làm việc với bất kỳ nhà thầu nào — không chỉ Sao Khuê. Quy trình rõ quan trọng hơn giá thấp nhất.</p>
-<p>Văn phòng: 245/8 Bình Lợi, P.13, Bình Thạnh, TP.HCM. Zalo/hotline <strong>0909 075 668</strong>.</p>
+<p>Văn phòng: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM. Zalo/hotline <strong>0909 075 668</strong>.</p>
 
-${faq(kw, loc, topic)}
+${faq(loc, topic)}
 
 ${relatedLinks(topic, input.slug)}
 
-${seoCtaBlock(kw)}
+${seoCtaBlock("tư vấn xây dựng")}
 `.trim();
 
   return html;

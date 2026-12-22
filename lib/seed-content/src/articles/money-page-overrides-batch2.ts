@@ -40,7 +40,7 @@ export const moneyPageOverridesBatch2: Record<string, MoneyPageOverride> = {
       "cải tạo nhà tphcm, cải tạo nhà trọn gói, sửa nhà tphcm, nâng tầng nhà phố, sao khuê",
     imageAlt: "Cải tạo nhà TP.HCM — thi công bởi Kiến Trúc Sao Khuê",
     content: `<h2>Cải tạo nhà TP.HCM — bắt đầu từ khảo sát, không từ “giá một cục”</h2>
-<p><strong>Cải tạo nhà TP.HCM</strong> không chỉ sơn lại. Gia đình thường cần mở công năng, chống thấm mùa mưa, nâng điện nước, làm mới mặt tiền hoặc <strong>nâng tầng</strong> trên khung cũ. <strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Bình Thạnh) khảo sát miễn phí, tách hạng mục bắt buộc / hoãn được, rồi mới lập dự toán.</p>
+<p><strong>Cải tạo nhà TP.HCM</strong> không chỉ sơn lại. Gia đình thường cần mở công năng, chống thấm mùa mưa, nâng điện nước, làm mới mặt tiền hoặc <strong>nâng tầng</strong> trên khung cũ. <strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) khảo sát miễn phí, tách hạng mục bắt buộc / hoãn được, rồi mới lập dự toán.</p>
 <p>Đi sâu: <a href="/tin-tuc/cai-tao-nha-cu-tphcm">cải tạo nhà cũ</a> · <a href="/tin-tuc/cai-tao-nha-tron-goi-tphcm">trọn gói</a> · <a href="/tin-tuc/chi-phi-cai-tao-nha-tphcm">chi phí</a> · <a href="/cong-trinh/sua-nha-quan-3">case Q.3</a> · landing Ads <a href="/cai-tao-nha">/cai-tao-nha</a>.</p>
 <h2>Ba nhóm cải tạo phổ biến tại Sài Gòn</h2>
 <ol>
@@ -144,15 +144,15 @@ ${faqSection([
   "xay-nha-tron-goi-binh-thanh": {
     title: "Xây Nhà Trọn Gói Bình Thạnh — Hẻm, Giấy Phép & Báo Giá 2026",
     excerpt:
-      "Xây nhà trọn gói Bình Thạnh: đơn giá 4,85–5,5 triệu/m², hẻm Nơ Trang Long, GPXD. Văn phòng 245/8 Bình Lợi — 0909 075 668.",
+      "Xây nhà trọn gói Bình Thạnh: đơn giá 4,85–5,5 triệu/m², hẻm Nơ Trang Long, GPXD. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long — 0909 075 668.",
     metaTitle: "Xây Nhà Trọn Gói Bình Thạnh 2026 | Sao Khuê",
     metaDescription:
-      "Xây nhà trọn gói Bình Thạnh: đơn giá 4,85–5,5 triệu/m², hẻm hẹp, GPXD. Văn phòng Bình Lợi — khảo sát miễn phí 0909 075 668.",
+      "Xây nhà trọn gói Bình Thạnh: đơn giá 4,85–5,5 triệu/m², hẻm hẹp, GPXD. Văn phòng Phước Long — khảo sát miễn phí 0909 075 668.",
     metaKeywords:
       "xây nhà trọn gói bình thạnh, xây nhà trọn gói giá rẻ bình thạnh, xây nhà bình thạnh, nhà thầu bình thạnh, sao khuê",
     imageAlt: "Xây nhà trọn gói Bình Thạnh — Kiến Trúc Sao Khuê",
     content: `<h2>Xây nhà trọn gói Bình Thạnh — đặc thù quận nội thành</h2>
-<p><strong>Xây nhà trọn gói Bình Thạnh</strong> là gói một nhà thầu đảm nhận khảo sát, thiết kế, thi công phần thô, hoàn thiện và bàn giao nhà phố tại quận. Bình Thạnh mật độ dân cư cao: lô 4–5m mặt tiền, hẻm 2,5–4m, nhiều nhà cũ phá dỡ hoặc xây trên nền. <strong>Kiến Trúc Sao Khuê</strong> đặt văn phòng tại <strong>245/8 Bình Lợi, Phường 13</strong> — giám sát hiện trường nhanh hơn quận xa, khảo sát thường trong ngày làm việc.</p>
+<p><strong>Xây nhà trọn gói Bình Thạnh</strong> là gói một nhà thầu đảm nhận khảo sát, thiết kế, thi công phần thô, hoàn thiện và bàn giao nhà phố tại quận. Bình Thạnh mật độ dân cư cao: lô 4–5m mặt tiền, hẻm 2,5–4m, nhiều nhà cũ phá dỡ hoặc xây trên nền. <strong>Kiến Trúc Sao Khuê</strong> đặt văn phòng tại <strong>21 Đường 9B, KDC Gia Hoà, P. Phước Long, Phường 13</strong> — giám sát hiện trường nhanh hơn quận xa, khảo sát thường trong ngày làm việc.</p>
 <p>Hub: <a href="/tin-tuc/xay-nha-binh-thanh">xây nhà Bình Thạnh</a> · Pillar: <a href="/dich-vu/xay-nha-tron-goi-tphcm">xây nhà trọn gói TP.HCM</a> · Cải tạo: <a href="/tin-tuc/cai-tao-nha-binh-thanh">cải tạo nhà Bình Thạnh</a> · <a href="/bao-gia">máy tính báo giá</a>.</p>
 
 <h2>Đơn giá và gói giá rẻ tại Bình Thạnh (2026)</h2>
@@ -201,18 +201,18 @@ ${faqSection([
 <p>Gửi ảnh hiện trạng + chiều ngang hẻm khi gọi hotline — báo đúng gói thô/trọn trước khi hẹn đo đất.</p>
 
 <h2>Vật tư, nghiệm thu và giám sát gần văn phòng</h2>
-<p>Trụ sở ngay Bình Lợi giúp kỹ sư xuống hiện trường nhanh khi nghiệm thu móng, sàn, chống thấm. Hợp đồng ghi rõ mác bê tông, đường kính thép, hãng sơn–keo chống thấm. Không nhận “giá mạng” khi chưa đo hẻm và nền.</p>
+<p>Trụ sở tại Phước Long, kỹ sư xuống hiện trường khi nghiệm thu móng, sàn, chống thấm. Hợp đồng ghi rõ mác bê tông, đường kính thép, hãng sơn–keo chống thấm. Không nhận “giá mạng” khi chưa đo hẻm và nền.</p>
 <p>Thanh toán theo mốc: móng → sàn các tầng → mái chờ → hoàn thiện; giữ lại 5–10% đến bàn giao. Landing Ads (không tranh organic): <a href="/xay-nha">/xay-nha</a>.</p>
 
 ${faqSection([
   { q: "Hẻm Bình Lợi – Nơ Trang Long xây 4 tầng được không?", a: "Theo GPXD và lộ giới từng thửa, không theo ý chủ nhà. Sao Khuê tra quy hoạch phường trước khi vẽ 3D — không hứa tầng khi chưa có xác nhận." },
-  { q: "Khảo sát Bình Thạnh có trong ngày không?", a: "Thường được vì văn phòng 245/8 Bình Lợi. Gọi 0909 075 668 gửi ảnh hẻm + sổ (che số) để xếp lịch." },
+  { q: "Khảo sát Bình Thạnh có trong ngày không?", a: "Thường được vì văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long. Gọi 0909 075 668 gửi ảnh hẻm + sổ (che số) để xếp lịch." },
   { q: "Xây nhà trọn gói giá rẻ Bình Thạnh bao nhiêu?", a: "Gói tiêu chuẩn 4,85–5,5 triệu/m² sàn + phụ phí hẻm/cọc tách dòng. Xem mốc giá rẻ city-wide tại trang giá rẻ TP.HCM — không chốt một cục qua Zalo." },
   { q: "Hẻm dưới 3m có xây trọn gói được không?", a: "Được với phương án bơm bê tông từ mặt tiền, xe phế thải nhỏ, ca sớm. Phụ phí logistics ghi rõ trong dự toán trước khi ký." },
   { q: "Sao Khuê có bảo hành kết cấu không?", a: "Có — 10 năm kết cấu theo hạng mục trong HĐ khi thi công trọn gói. Biên bản ảnh cốt thép lưu trong hồ sơ bảo hành." },
   { q: "Nên chọn thô hay trọn gói tại Bình Thạnh?", a: "Trọn gói khi muốn một đầu mối facade + chống thấm. Tách thô nếu nội thất cao cấp chọn sau — xem /dich-vu/xay-dung-phan-tho." },
 ])}
-<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/bao-gia">/bao-gia</a> · 245/8 Bình Lợi, P.13, Bình Thạnh · kientrucsaokhue.com</p>`,
+<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/bao-gia">/bao-gia</a> · 21 Đường 9B, KDC Gia Hoà, P. Phước Long · kientrucsaokhue.com</p>`,
   },
 
   "xay-nha-tron-goi-thu-duc": {
@@ -270,7 +270,7 @@ ${faqSection([
 
 <h2>Thời gian, thanh toán và một đầu mối</h2>
 <p>Đường lớn Thủ Đức dễ xe — ít phụ phí hẻm hơn Gò Vấp / Phú Nhuận. Vẫn cần biên bản hàng xóm khi đào móng liền kề. Thanh toán chia mốc; giữ % đến bàn giao. Không đặt cọc lớn trước HĐ.</p>
-<p>Văn phòng Sao Khuê: 245/8 Bình Lợi, Bình Thạnh — đội thi công xuống Thủ Đức theo lịch hẹn. Landing: <a href="/xay-nha">/xay-nha</a>.</p>
+<p>Văn phòng Sao Khuê: 21 Đường 9B, KDC Gia Hoà, P. Phước Long — đội thi công xuống Thủ Đức theo lịch hẹn. Landing: <a href="/xay-nha">/xay-nha</a>.</p>
 
 ${faqSection([
   { q: "Xây ở Long Thạnh Mỹ / Lê Văn Việt xin phép thế nào?", a: "Hồ sơ theo phường thuộc TP. Thủ Đức (khu cũ Q.9) — không nhầm quy hoạch Q.2. Tra phường trước khi nộp." },
@@ -342,7 +342,7 @@ ${faqSection([
 <ul>
   <li>List thép–xi măng–sơn trong HĐ; ảnh cốt thép trước đổ.</li>
   <li>Phụ phí hẻm ghi rõ — không phụ thu miệng cuối gói.</li>
-  <li>Giám sát từ văn phòng 245/8 Bình Lợi, Bình Thạnh.</li>
+  <li>Giám sát từ văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long.</li>
   <li>Máy tính mốc: <a href="/bao-gia">/bao-gia</a>; HĐ chính thức sau khảo sát hiện trường.</li>
 </ul>
 
@@ -352,7 +352,7 @@ ${faqSection([
   { q: "Xây nhà trọn gói giá rẻ Gò Vấp bao nhiêu?", a: "Ống 4×16, 1 trệt 2 lầu, 192 m² sàn ở × 4,85 triệu khoảng 931 triệu phần sàn ở, chưa hẻm và chưa cọc. Không phải giá ký. Số chính sau đo đất." },
   { q: "Hẻm Gò Vấp dưới 3m xây được không?", a: "Được: bơm từ mặt tiền, xe phế thải nhỏ, ca sớm. Phụ phí ghi rõ trong dự toán." },
   { q: "Thời gian thi công Gò Vấp?", a: "Nhà phố 3–4 tầng: 4–7 tháng tùy hẻm và mùa mưa. Hẻm hẹp có thể kéo dài ca đổ." },
-  { q: "Khảo sát Gò Vấp mất phí không?", a: "Miễn phí nội thành theo lịch. Gọi 0909 075 668 · văn phòng Bình Lợi." },
+  { q: "Khảo sát Gò Vấp mất phí không?", a: "Miễn phí nội thành theo lịch. Gọi 0909 075 668 · văn phòng Phước Long." },
 ])}
 <p>Gọi <strong>0909 075 668</strong> · <a href="/lien-he">/lien-he</a> · Landing Ads: <a href="/xay-nha">/xay-nha</a></p>`,
   },
@@ -500,7 +500,7 @@ ${faqSection([
     metaKeywords: "xây nhà uy tín tphcm, nhà thầu uy tín, công ty xây dựng uy tín tphcm",
     imageAlt: "Xây nhà uy tín TP.HCM — Sao Khuê",
     content: `<h2>Xây nhà uy tín TP.HCM — đừng chỉ nhìn báo giá rẻ</h2>
-<p><strong>Xây nhà uy tín TP.HCM</strong> là nhà thầu làm đúng cam kết: vật tư đúng chủng loại, tiến độ rõ, bảo hành có thực, không bán thầu trá hình. Sao Khuê trực tiếp thi công, trụ sở 245/8 Bình Lợi, BH kết cấu 10 năm.</p>
+<p><strong>Xây nhà uy tín TP.HCM</strong> là nhà thầu làm đúng cam kết: vật tư đúng chủng loại, tiến độ rõ, bảo hành có thực, không bán thầu trá hình. Sao Khuê trực tiếp thi công, trụ sở 21 Đường 9B, KDC Gia Hoà, P. Phước Long, BH kết cấu 10 năm.</p>
 <p><a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty uy tín</a> · <a href="/bai-viet/ve-chung-toi">về Sao Khuê</a> · <a href="/cong-trinh">công trình</a>.</p>
 <h2>7 tiêu chí kiểm tra nhà thầu</h2>
 <ol>
@@ -776,7 +776,7 @@ const BATCH2_DEPTH_MORE: Record<string, string> = {
   "xay-nha-tron-goi-binh-duong": `<h2>Khác đơn giá TP.HCM chỗ nào?</h2><p>Nhân công và vận chuyển khác; hoàn thiện có thể rẻ hơn nội thành nếu chọn vật tư địa phương. Không áp bảng m² Sài Gòn lên lô Dĩ An / Thuận An.</p>`,
   "cai-tao-nha-ong-tphcm": `<h2>Lấy sáng nhà ống hẹp</h2><p>Giếng 1,2–2,0m, màu sáng, cửa kính lầu. Không đục dầm chui. Xem <a href="/tin-tuc/cai-tao-gieng-troi-nha-pho-tphcm">cải tạo giếng trời</a> · <a href="/tin-tuc/cai-tao-gac-lung-nha-pho-tphcm">gác lửng</a>.</p>`,
   "nang-tang-nha-tphcm": `<h2>Nâng 1 tầng nhà phố 3 tầng cũ</h2><p>Kiểm tra cột–móng, gia cố nếu thiếu, xin phép. Thời gian 2–4 tháng tùy gia cố. Không đổ tum vượt phép. Gọi <strong>0909 075 668</strong>.</p>`,
-  "xay-nha-uy-tin-tphcm": `<h2>Dấu hiệu nhà thầu rủi ro</h2><p>Báo giá miệng không list vật tư, đòi 50% trước khi đào móng, không có địa chỉ văn phòng, không cho xem công trình đang làm. Sao Khuê: 245/8 Bình Lợi, khảo sát miễn phí, hợp đồng chi tiết.</p>`,
+  "xay-nha-uy-tin-tphcm": `<h2>Dấu hiệu nhà thầu rủi ro</h2><p>Báo giá miệng không list vật tư, đòi 50% trước khi đào móng, không có địa chỉ văn phòng, không cho xem công trình đang làm. Sao Khuê: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, khảo sát miễn phí, hợp đồng chi tiết.</p>`,
   "thiet-ke-thi-cong-nha-pho-tphcm": `<h2>Quy trình thiết kế kèm thi công</h2><p>Khảo sát đất → phương án → bản vẽ xin phép → móng–thô–hoàn thiện. Chủ nhà duyệt vật tư trước khi mua. Landing: <a href="/xay-nha">/xay-nha</a> · <a href="/thiet-ke">/thiet-ke</a>.</p>`,
   "xay-nha-quan-2": `<h2>Hẻm vs đường lớn tại Q.2</h2><p>Đường xe hơi giảm logistics. Hẻm 3m: máy cọc nhỏ hoặc khoan nhồi. Gửi ảnh hẻm + sổ khi gọi <strong>0909 075 668</strong>.</p>`,
   "chi-phi-cai-tao-nha-tphcm": `<h2>Chi phí ẩn hay bị bỏ sót</h2><p>Giàn giáo mặt tiền, xe phế thải giờ hạn chế, che chắn nhà đang ở, thay ống đứng khi đục WC. Sao Khuê liệt kê phụ lục, không phát sinh miệng cuối gói.</p>`,
@@ -812,7 +812,7 @@ const BATCH2_META_DESC: Record<string, string> = {
   "nang-tang-nha-tphcm":
     "Nâng tầng nhà TP.HCM: khảo sát móng–cột, xin phép, gia cố. Từ chối nếu khung yếu. Sao Khuê — 0909 075 668.",
   "xay-nha-uy-tin-tphcm":
-    "Xây nhà uy tín TP.HCM: hợp đồng list vật tư, nghiệm thu từng mốc, BH kết cấu 10 năm. Văn phòng Bình Lợi — 0909 075 668.",
+    "Xây nhà uy tín TP.HCM: hợp đồng list vật tư, nghiệm thu từng mốc, BH kết cấu 10 năm. Văn phòng Phước Long — 0909 075 668.",
   "thiet-ke-thi-cong-nha-pho-tphcm":
     "Thiết kế thi công nhà phố TP.HCM một đầu mối: 3D khớp kết cấu, phụ lục khi đổi, BH 10 năm — 0909 075 668.",
   "xay-nha-quan-2":
@@ -833,12 +833,12 @@ const BATCH2_DEPTH_3: Record<string, string> = {
   "xay-nha-5-tang-tphcm": `<h2>Chi phí 5 tầng so 4 tầng</h2><p>Thêm một sàn + tải móng + PCCC. Đừng lấy đơn giá 3 tầng nhân 5/3. Cho thuê: WC từng tầng, điện tách. Tra phép trước. So <a href="/tin-tuc/xay-nha-4-tang-tphcm">4 tầng</a> · <a href="/tin-tuc/xay-nha-lech-tang-tphcm">lệch tầng</a>.</p>`,
   "xay-nha-tan-phu": `<h2>Hẻm Tân Phú và giờ đổ bê tông</h2><p>Nhiều hẻm xe máy: bơm từ mặt tiền, ca sớm. Tuyến ngập: cao độ trệt + van một chiều thoát. Cấp 4 lên 3 tầng: khảo sát móng bắt buộc, không “đổ thêm” lên tường gạch.</p>`,
   "xay-nha-quan-2": `<h2>Thô hay trọn gói tại Q.2?</h2><p>Trọn gói khi muốn một đầu mối facade + chống thấm. Tách thô nếu nội thất cao cấp chọn sau. Đất yếu: chốt cọc trước khi so m². Xem <a href="/tin-tuc/xay-nha-tron-goi-quan-2">trọn gói Q.2</a>.</p>`,
-  "nang-tang-nha-tphcm": `<h2>Hồ sơ nâng tầng nên có</h2><p>GPXD cũ, ảnh nứt, đo lún (nếu có), bản vẽ gia cố. Phường có thể yêu cầu thẩm tra kết cấu. Sao Khuê không đổ sàn thêm khi chưa có phương án kỹ sư. Liên hệ 245/8 Bình Lợi.</p>`,
+  "nang-tang-nha-tphcm": `<h2>Hồ sơ nâng tầng nên có</h2><p>GPXD cũ, ảnh nứt, đo lún (nếu có), bản vẽ gia cố. Phường có thể yêu cầu thẩm tra kết cấu. Sao Khuê không đổ sàn thêm khi chưa có phương án kỹ sư. Liên hệ 21 Đường 9B, KDC Gia Hoà, P. Phước Long.</p>`,
   "xay-biet-thu-tphcm": `<h2>Chọn nhà thầu biệt thự</h2><p>Cần đội am hiểu địa chất ven kênh và KDC. HĐ tách sân–hồ–nhà. BH kết cấu 10 năm. Không nhận “giá nhà phố” cho biệt thự. Case: <a href="/cong-trinh/thiet-ke-nha-biet-thu-thu-duc">Thủ Đức</a> · <a href="/tin-tuc/xay-nha-nha-be">Nhà Bè</a>.</p>`,
   "xay-nha-tron-goi-binh-duong": `<h2>Tiến độ đội thi công Bình Dương</h2><p>Khảo sát hẹn trước (không drop-in như nội thành). Gói 3–4 tầng: lịch đổ bê tông theo xa lộ. GPXD tỉnh khác TP.HCM — chốt hồ sơ trước đào móng.</p>`,
   "xay-nha-mat-tien-tphcm": `<h2>Nhà mặt tiền cho thuê vs ở</h2><p>Cho thuê trệt: PCCC, WC khách, điện 3 pha. Ở thuần: facade vẫn cần chỉ giới nhưng tải điện thấp hơn. Đừng dùng một bản vẽ cho cả hai. Cải tạo sẵn: <a href="/tin-tuc/cai-tao-mat-tien-nha-tphcm">cải tạo mặt tiền</a>.</p>`,
   "thiet-ke-thi-cong-nha-pho-tphcm": `<h2>Một HĐ thiết kế–thi công lợi gì?</h2><p>Tránh KTS vẽ 3D không thi công được, thầu cắt chi tiết. Đổi cửa/giếng giữa chừng: phụ lục giá. BH kết cấu 10 năm khi Sao Khuê thi công đúng bản vẽ duyệt.</p>`,
-  "xay-nha-uy-tin-tphcm": `<h2>Xem công trình đang làm</h2><p>Nhà thầu uy tín cho xem hiện trường (hẹn trước). Kiểm tra cốt thép, nhật ký, biên bản nghiệm thu. Văn phòng 245/8 Bình Lợi. Không chuyển khoản lớn trước khi có HĐ và địa chỉ rõ.</p>`,
+  "xay-nha-uy-tin-tphcm": `<h2>Xem công trình đang làm</h2><p>Nhà thầu uy tín cho xem hiện trường (hẹn trước). Kiểm tra cốt thép, nhật ký, biên bản nghiệm thu. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long. Không chuyển khoản lớn trước khi có HĐ và địa chỉ rõ.</p>`,
   "bao-gia-xay-nha-phan-tho-tphcm": `<h2>Bảng thô 2026 — đọc đúng</h2><p>3,5–5,5 triệu/m² nhà phố thường chưa cọc, chưa hoàn thiện. Hẻm hẹp + nền yếu làm m² “rẻ” trên mạng thành đắt thật. Máy tính <a href="/bao-gia">/bao-gia</a> chỉ mốc; HĐ sau khảo sát.</p>`,
   "chi-phi-cai-tao-nha-tphcm": `<h2>Cách chốt ngân sách cải tạo</h2><p>Gửi ảnh hiện trạng + việc muốn làm (WC, giếng, mặt tiền). Sao Khuê tách bắt buộc / hoãn được. Đừng chốt “một cục” khi chưa đo nhà. Landing <a href="/cai-tao-nha">/cai-tao-nha</a>.</p>`,
 };
@@ -919,7 +919,7 @@ for (const [slug, extra] of Object.entries(BATCH2_DEPTH_4)) {
 const BATCH2_DEPTH_5: Record<string, string> = {
   "xay-nha-5-tang-tphcm": `<h2>Checklist trước khi chốt 5 tầng</h2><p>Tra quy hoạch chiều cao phường, hỏi PCCC nếu cho thuê, chốt cọc/móng với kỹ sư, chừa hố thang máy từ đầu. Đừng duyệt 3D 5 tầng khi chưa có xác nhận phép — tránh đập bỏ tầng tum. So sánh ngân sách với <a href="/tin-tuc/xay-nha-4-tang-tphcm">nhà 4 tầng</a> trước khi vay thêm một sàn.</p>`,
   "cai-tao-nha-ong-tphcm": `<h2>Thứ tự hạng mục nhà ống đang ở</h2><p>Chống thấm WC giữa nhà → điện nước âm → lát/sơn → mặt tiền cuối. Giữ một lối thoát hiểm và một WC dùng được. Hẻm &lt; 3m: phụ phí xe phế thải ghi phụ lục. Landing Ads: <a href="/cai-tao-nha">/cai-tao-nha</a>.</p>`,
-  "xay-nha-quan-2": `<h2>Gửi hồ sơ khảo sát Q.2 / Thủ Đức</h2><p>Ảnh mặt tiền + hẻm, sổ đỏ (che số nếu cần), số tầng mong muốn, thô hay trọn gói. Sao Khuê ước lượng trong ngày làm việc rồi hẹn đo đất. Hotline <strong>0909 075 668</strong> · văn phòng Bình Lợi.</p>`,
+  "xay-nha-quan-2": `<h2>Gửi hồ sơ khảo sát Q.2 / Thủ Đức</h2><p>Ảnh mặt tiền + hẻm, sổ đỏ (che số nếu cần), số tầng mong muốn, thô hay trọn gói. Sao Khuê ước lượng trong ngày làm việc rồi hẹn đo đất. Hotline <strong>0909 075 668</strong> · văn phòng Phước Long.</p>`,
   "xay-nha-tan-phu": `<h2>Cấp 4 lên phố tại Tân Phú</h2><p>Khảo sát móng bắt buộc trước khi “đổ thêm tầng”. Nhiều nhà cấp 4 tường gạch không đủ cho 3–4 tầng. Phương án: gia cố hoặc tháo dựng lại trọn gói — Sao Khuê tư vấn sau đo nhà, không bán gói nâng khi khung yếu.</p>`,
   "xay-nha-4-tang-tphcm": `<h2>Cho thuê từng tầng nhà 4 tầng</h2><p>Nên tách điện từng tầng, WC riêng, lối đi chung rõ. Hỏi PCCC sớm. Nội thất phòng trọ khác nhà ở gia đình — báo phụ lục hoàn thiện. Case tham chiếu: <a href="/cong-trinh/xay-nha-pho-binh-thanh">nhà phố Bình Thạnh</a>.</p>`,
   "xay-biet-thu-tphcm": `<h2>Tiến độ biệt thự thực tế</h2><p>Nhà 200–400m² sàn thường 9–14 tháng gồm phép, móng, thô, hoàn thiện và sân. Hồ bơi / hàng rào đá tự nhiên kéo dài thêm. HĐ nên ghi mốc nghiệm thu từng khối (nhà / sân / hồ) để chủ nhà kiểm soát dòng tiền.</p>`,
@@ -930,7 +930,7 @@ const BATCH2_DEPTH_5: Record<string, string> = {
   "sua-dien-nuoc-nha-tphcm": `<h2>Nghiệm thu điện nước</h2><p>Đo chống giật, thử áp lực nước, chụp ống trước khi trát lại tường. Giữ sơ đồ tủ điện trong hồ sơ bảo hành. Gói lớn nên ghép <a href="/tin-tuc/cai-tao-nha-cu-tphcm">cải tạo nhà cũ</a> nếu đục nhiều.</p>`,
   "xay-nha-mat-tien-tphcm": `<h2>Bảng hiệu và chỉ giới</h2><p>Biển hộp đèn, lam chắn mưa, bậc cấp không lấn lộ giới. Vỉa hè / cổng: hỏi phường. Cải tạo mặt đứng sẵn: <a href="/tin-tuc/cai-tao-mat-tien-nha-tphcm">cải tạo mặt tiền</a>.</p>`,
   "thiet-ke-thi-cong-nha-pho-tphcm": `<h2>Bàn giao hồ sơ khi một HĐ</h2><p>Chủ nhà nhận bản vẽ as-built, danh mục vật tư đã dùng, biên bản nghiệm thu và cam kết BH kết cấu 10 năm. Đổi cửa/giếng giữa chừng: phụ lục trước khi thợ làm.</p>`,
-  "xay-nha-uy-tin-tphcm": `<h2>Cam kết Sao Khuê trên HĐ</h2><p>List thép–xi măng–sơn–keo chống thấm; nghiệm thu móng–thô–hoàn thiện; giữ lại % đến bàn giao; địa chỉ 245/8 Bình Lợi. Không nhận đặt cọc lớn trước khi có HĐ và lịch khảo sát.</p>`,
+  "xay-nha-uy-tin-tphcm": `<h2>Cam kết Sao Khuê trên HĐ</h2><p>List thép–xi măng–sơn–keo chống thấm; nghiệm thu móng–thô–hoàn thiện; giữ lại % đến bàn giao; địa chỉ 21 Đường 9B, KDC Gia Hoà, P. Phước Long. Không nhận đặt cọc lớn trước khi có HĐ và lịch khảo sát.</p>`,
 };
 
 for (const [slug, extra] of Object.entries(BATCH2_DEPTH_5)) {

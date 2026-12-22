@@ -16,7 +16,7 @@ export const xayNhaTronGoiTphcm = {
 <p><strong>Xây nhà trọn gói TPHCM</strong> là giao một nhà thầu lo khảo sát, thiết kế, thi công thô, hoàn thiện cơ bản và bàn giao trong <strong>một hợp đồng</strong>. Năm 2026, gói tiêu chuẩn của Sao Khuê từ <strong>4,85 triệu/m²</strong> sàn ở. Gia chủ không tự mua sắt thép và không điều phối nhiều đội thợ.</p>
 
 <h2 id="dich-vu-xay-nha-tron-goi-tai-tphcm">Dịch vụ xây nhà trọn gói tại TPHCM</h2>
-<p><strong>Công ty TNHH Thiết kế và Xây dựng Sao Khuê</strong> ghi list vật tư, tiến độ và bảo hành kết cấu 10 năm vào hợp đồng. Đổi thiết kế hoặc chủng loại thì lập phụ lục — không phát sinh miệng. Văn phòng: 245/8 Bình Lợi, Phường 13, Bình Thạnh. Hotline <strong>0909 075 668</strong>. Giờ làm việc thứ 2–thứ 7, 8:00–17:30.</p>
+<p><strong>Công ty TNHH Thiết kế và Xây dựng Sao Khuê</strong> ghi list vật tư, tiến độ và bảo hành kết cấu 10 năm vào hợp đồng. Đổi thiết kế hoặc chủng loại thì lập phụ lục — không phát sinh miệng. Văn phòng: 21 Đường 9B, KDC Gia Hoà, P. Phước Long. Hotline <strong>0909 075 668</strong>. Giờ làm việc thứ 2–thứ 7, 8:00–17:30.</p>
 <p>Hơn 10 năm, hơn 500 công trình tại Bình Thạnh, Thủ Đức, Quận 7, Gò Vấp, Tân Bình và tỉnh giáp ranh. Muốn ước lượng trước khi gọi: <a href="/bao-gia">máy tính chi phí</a>.</p>
 
 <h2 id="bao-gia-xay-nha-tron-goi-tphcm-2026">Báo giá xây nhà trọn gói TPHCM 2026</h2>
@@ -193,7 +193,7 @@ export const xayNhaTronGoiTphcm = {
 </figure>
 ${tphcmProjectsBlock()}
 <p>Ảnh trên trang là ảnh công trình của Sao Khuê. Muốn tham quan trước khi ký: gọi 0909 075 668, sắp theo lịch chủ nhà.</p>
-<p>Văn phòng: 36 Đường 27, KDC Vạn Phúc, Thủ Đức. Chi nhánh: 245/8 Bình Lợi, Phường 13, Bình Thạnh. Đắk Lắk: Xuân Thạnh 2, Tây Hòa. <a href="https://maps.app.goo.gl/XcU4ACAs2tM159TGA" rel="noopener noreferrer" target="_blank">Xem vị trí và đánh giá trên Google Maps</a>.</p>
+<p>Chi nhánh TP.HCM: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM. Chi nhánh Đắk Lắk: Xuân Thạnh 2, Tây Hòa, Đắk Lắk. <a href="https://maps.google.com/?q=21%20%C4%90%C6%B0%E1%BB%9Dng%209B%2C%20KDC%20Gia%20Ho%C3%A0%2C%20P.%20Ph%C6%B0%E1%BB%9Bc%20Long%2C%20TP.HCM" rel="noopener noreferrer" target="_blank">Xem vị trí trên Google Maps</a>.</p>
 
 <h2 id="cau-hoi-thuong-gap-xay-nha-tron-goi-tphcm">Câu hỏi thường gặp</h2>
 <h3>Xây nhà trọn gói TPHCM 2026 hết bao nhiêu?</h3>
@@ -218,8 +218,8 @@ ${tphcmProjectsBlock()}
 <ul>
   <li><strong>Hotline / Zalo:</strong> 0909 075 668</li>
   <li><strong>Giờ làm việc:</strong> thứ 2–thứ 7, 8:00–17:30</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, Phường 13, Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Địa chỉ:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Fanpage:</strong> <a href="https://www.facebook.com/dichvusuachuanha.caitaonhatrongoi" rel="noopener noreferrer" target="_blank">Kiến Trúc Sao Khuê</a></li>
   <li><strong>Hồ sơ công ty:</strong> <a href="/bai-viet/ve-chung-toi">giới thiệu Sao Khuê</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">công ty xây dựng TP.HCM</a> · <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">công ty xây nhà phố</a></li>
   <li><strong>Báo giá:</strong> <a href="/bao-gia">/bao-gia</a> · <a href="/lien-he">đặt lịch</a></li>

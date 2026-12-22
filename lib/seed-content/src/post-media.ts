@@ -4,7 +4,7 @@ const LEGACY_IMAGE_RE =
   /unsplash\.com|images\.unsplash|\/images\/project_[0-9]|\/images\/news_[0-9]|\/images\/service-[0-9]|\/images\/interior_/i;
 
 const LEGACY_CONTENT_RE =
-  /unsplash\.com|images\.unsplash|\/images\/project_[23]\.jpg/i;
+  /unsplash\.com|images\.unsplash|\/images\/project_[23]\.jpg|245\/[58]\s*Bình Lợi|kientrucsaokhue@gmail\.com|36 Đường 27|KDC Vạn Phúc|làm đúng từ khảo sát, không từ giá mạng|Từ khóa tìm kiếm phổ biến/i;
 
 /** URL ảnh placeholder / stock — cần thay bằng ảnh công trình Sao Khuê. */
 export function isLegacyPostImageUrl(url: string | null | undefined): boolean {
@@ -35,7 +35,8 @@ type PostRow = {
 
 /** Banner thumbnail tùy chỉnh trong /images/articles/ — luôn ưu tiên seed. */
 function hasCustomArticleThumbnail(seed: SeedPost): boolean {
-  return (seed.imageUrl ?? "").includes("/images/articles/");
+  const url = seed.imageUrl ?? "";
+  return url.includes("/images/articles/") || url.includes("/images/nha-2-tang/");
 }
 
 /** Ảnh hiện trường mới trên tin tức phụ — ưu tiên seed, không đụng trang chính. */

@@ -48,7 +48,7 @@ export function MoneyPageTrustBlock({ slug }: Props) {
   const s = useSiteSettings();
   const reviews = useTestimonials().slice(0, 3);
   const mapsUrl = (s.googleMapsUrl || DEFAULT_GOOGLE_MAPS_LINK).trim();
-  const address = s.address1 || "36 Đường 27, KDC Vạn Phúc, Thủ Đức, TP.HCM";
+  const address = s.address1 || "21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM";
   const phone = s.hotline1 || PRIMARY_PHONE;
 
   return (
@@ -109,7 +109,7 @@ export function MoneyPageTrustBlock({ slug }: Props) {
               <strong>Hotline / Zalo:</strong> {phone}
             </li>
             <li>
-              <strong>Email:</strong> {s.email || "kientrucsaokhue@gmail.com"}
+              <strong>Email:</strong> {s.email || "ctyxaydungsaokhue@gmail.com"}
             </li>
           </ul>
           <a

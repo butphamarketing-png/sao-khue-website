@@ -49,7 +49,7 @@ ${faqSection([
 
 <h2>Hoạt động gắn với dự án thực tế</h2>
 <p>Mỗi công trình nhà phố là “lớp học” hiện trường: giám sát ghi nhật ký, thợ được nhắc quy trình chống thấm và nghiệm thu cốt thép trước khi đổ. Khách hàng theo dõi qua ảnh tiến độ / fanpage — không chỉ brochure. Tuyển dụng và sơ đồ tổ chức: <a href="/bai-viet/tuyen-dung">tuyển dụng</a> · <a href="/bai-viet/so-do-to-chuc">sơ đồ tổ chức</a>.</p>
-<p>Địa chỉ văn phòng: 245/8 Bình Lợi, P.13, Q. Bình Thạnh — tiện hẹn khảo sát nội thành trước khi xem công trình vùng ven.</p>
+<p>Địa chỉ văn phòng: 21 Đường 9B, KDC Gia Hoà, P. Phước Long — tiện hẹn khảo sát nội thành trước khi xem công trình vùng ven.</p>
 
 <h2>Minh bạch với khách hàng</h2>
 <p>Ảnh tiến độ, biên bản nghiệm thu và list vật tư trong HĐ là “hoạt động” thường ngày của Sao Khuê — không chỉ sự kiện truyền thông. Khách theo dõi qua Zalo/PM dự án trong suốt thi công.</p>

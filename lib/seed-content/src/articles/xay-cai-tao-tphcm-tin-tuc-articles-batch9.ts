@@ -224,7 +224,7 @@ function buildArticle(b: Brief): SeoArticleShape {
     content: `
 <h2>${h2Lead} — Uy tín tại ${loc}</h2>
 <p><strong>${kw}</strong> là nhu cầu phổ biến của gia đình tại <strong>${loc}</strong> khi muốn xây mới, nâng cấp hoặc làm mới không gian sống. TP.HCM có mật độ xây dựng cao, nhà hẻm nhiều — cần đơn vị am hiểu quy hoạch, giấy phép và kỹ thuật thi công đô thị.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Q. Bình Thạnh) triển khai <strong>${kw}</strong> — khảo sát miễn phí, báo giá minh bạch, <strong>bảo hành 10 năm</strong> hạng mục kết cấu.</p>
+<p><strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) triển khai <strong>${kw}</strong> — khảo sát miễn phí, báo giá minh bạch, <strong>bảo hành 10 năm</strong> hạng mục kết cấu.</p>
 
 ${imageFigure(slugImage(b.slug, 0), kw, 1)}
 

@@ -70,7 +70,7 @@ export const ADS_TOPIC_DEPTH: Record<string, string> = {
   <li>Nộp đúng nơi phân cấp (phường / quận).</li>
 </ol>
 <h2>Cải tạo khác xây mới thế nào?</h2>
-<p>Xây mới trên đất trống đi giấy phép xây dựng. Cải tạo nhà đang ở thường phức tạp hơn vì hiện trạng lệch bản vẽ cũ. Không thi công vượt phép. Hotline <strong>0909 075 668</strong> — 245/8 Bình Lợi, Bình Thạnh.</p>
+<p>Xây mới trên đất trống đi giấy phép xây dựng. Cải tạo nhà đang ở thường phức tạp hơn vì hiện trạng lệch bản vẽ cũ. Không thi công vượt phép. Hotline <strong>0909 075 668</strong> — 21 Đường 9B, KDC Gia Hoà, P. Phước Long.</p>
 <h2>Gửi hồ sơ để tư vấn nhanh</h2>
 <p>Ảnh mặt đứng + GPXD cũ (nếu có) + mô tả hạng mục muốn làm. Sao Khuê trả lời việc nào làm ngay, việc nào cần điều chỉnh phép — trước khi đục tường. Landing <a href="/cai-tao-nha">/cai-tao-nha</a>.</p>
 `.trim(),

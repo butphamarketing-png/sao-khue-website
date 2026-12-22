@@ -116,7 +116,7 @@ export function MobileContactBarEditor({ settings, onChange, onOpenGoogleMaps }:
           <Input
             value={settings.address1}
             onChange={(e) => onChange("address1", e.target.value)}
-            placeholder="245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM"
+            placeholder="21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM"
           />
         </Field>
         {onOpenGoogleMaps && (

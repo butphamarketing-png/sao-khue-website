@@ -15,7 +15,7 @@ export const soDoToChuc = {
 <p><strong>Sao Khuê</strong> tổ chức theo mô hình <strong>tinh gọn, rõ trách nhiệm</strong> để mỗi dự án có người phụ trách xuyên suốt từ tư vấn đến bàn giao. Cơ cấu này giúp khách hàng không bị “đá quả cầu” giữa nhiều bộ phận khi theo dõi tiến độ.</p>
 
 <h2>Ban điều hành</h2>
-<p>Ban Giám đốc định hướng chiến lược, phê duyệt phương án lớn, giám sát chất lượng thương hiệu và cam kết với khách hàng. Trụ sở: 245/8 Bình Lợi, Phường 13, Quận Bình Thạnh.</p>
+<p>Ban Giám đốc định hướng chiến lược, phê duyệt phương án lớn, giám sát chất lượng thương hiệu và cam kết với khách hàng. Trụ sở: 21 Đường 9B, KDC Gia Hoà, P. Phước Long.</p>
 
 <h2>Các khối chức năng chính</h2>
 <h3>Phòng Thiết kế</h3>

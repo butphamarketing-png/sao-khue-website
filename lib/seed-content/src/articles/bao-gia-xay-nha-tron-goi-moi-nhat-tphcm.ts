@@ -216,8 +216,8 @@ export const baoGiaXayNhaTronGoiMoiNhatTphcm = {
 <p>Bạn cần <strong>báo giá xây nhà TP.HCM</strong> chính xác, minh bạch cho dự án sắp tới?</p>
 <ul>
   <li><strong>Hotline / Zalo:</strong> 0909 075 668</li>
-  <li><strong>Email:</strong> kientrucsaokhue@gmail.com</li>
-  <li><strong>Địa chỉ:</strong> 245/8 Bình Lợi, P.13, Q. Bình Thạnh, TP.HCM</li>
+  <li><strong>Email:</strong> ctyxaydungsaokhue@gmail.com</li>
+  <li><strong>Địa chỉ:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
   <li><strong>Tính chi phí online:</strong> <a href="/bao-gia">/bao-gia</a></li>
   <li><strong>Đặt lịch khảo sát:</strong> <a href="/lien-he">/lien-he</a></li>
 </ul>

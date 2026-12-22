@@ -88,7 +88,7 @@ ${imageFigure(IMG_2, FOCUS, 2)}
 
 <h2>Thông tin pháp lý &amp; tin cậy</h2>
 <ul>
-  <li><strong>Trụ sở:</strong> 245/8 Bình Lợi, Phường 13, Quận Bình Thạnh, TP.HCM (xem <a href="/bai-viet/ve-chung-toi">chi tiết</a>).</li>
+  <li><strong>Trụ sở:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM (xem <a href="/bai-viet/ve-chung-toi">chi tiết</a>).</li>
   <li><strong>Kinh nghiệm:</strong> 10+ năm · 500+ công trình · trực tiếp quản lý thi công.</li>
   <li><strong>Cam kết:</strong> Vật tư đúng HĐ; cập nhật ảnh tiến độ; BH kết cấu 10 năm.</li>
 </ul>

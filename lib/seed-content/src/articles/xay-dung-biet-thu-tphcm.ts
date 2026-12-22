@@ -18,7 +18,7 @@ export const xayDungBietThuTphcm = {
   content: `
 <h2>Xây dựng biệt thự ở TP.HCM phụ thuộc lô đất</h2>
 <p><strong>Xây dựng biệt thự TP.HCM</strong> không dùng một bản vẽ và một đơn giá cho mọi quận. Khu dân cư có quy hoạch mặt tiền khác đất ven rạch. Mật độ, khoảng lùi và số tầng lấy theo giấy tờ của đúng lô trước khi vẽ mái cao.</p>
-<p>Sao Khuê khảo sát tại thành phố và các tỉnh giáp ranh. Hợp đồng xây: <a href="/dich-vu/xay-dung-biet-thu">xây dựng biệt thự</a>. Hồ sơ kiến trúc: <a href="/dich-vu/thiet-ke-biet-thu">thiết kế biệt thự</a>. Việc chủ nhà chuẩn bị trước khi ký: <a href="/tin-tuc/xay-biet-thu">xây biệt thự</a>. Hotline <strong>0909 075 668</strong>, văn phòng 36 Đường 27, KDC Vạn Phúc, Thủ Đức.</p>
+<p>Sao Khuê khảo sát tại thành phố và các tỉnh giáp ranh. Hợp đồng xây: <a href="/dich-vu/xay-dung-biet-thu">xây dựng biệt thự</a>. Hồ sơ kiến trúc: <a href="/dich-vu/thiet-ke-biet-thu">thiết kế biệt thự</a>. Việc chủ nhà chuẩn bị trước khi ký: <a href="/tin-tuc/xay-biet-thu">xây biệt thự</a>. Hotline <strong>0909 075 668</strong>, văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM.</p>
 
 <h2>Thủ Đức và đất ven rạch không cùng một móng</h2>
 <p>Thủ Đức có nhiều khu dân cư đã san nền, mặt tiền bị khống chế bởi quy hoạch dãy nhà. Đất gần rạch, nhà cũ thấp, cần xem cốt đường và mùa nước. Sao Khuê đã làm một biệt thự sân vườn mái Thái tại Thủ Đức: <a href="/cong-trinh/thiet-ke-nha-biet-thu-thu-duc">biệt thự sân vườn Thủ Đức</a>. Đó là phong cách Á Đông, không phải mẫu cho mọi lô trong thành phố.</p>

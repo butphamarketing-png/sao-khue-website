@@ -372,7 +372,7 @@ const DISTRICTS: DistrictCaiTaoBrief[] = [
       "<strong>Gia cố cầu thang</strong> nhà hẹp, lan can rỉ.",
     ],
     permitNote:
-      "Bình Thạnh siết lộ giới đường lớn; đục tường chịu lực / nâng tầng cần kiểm tra GPXD. Văn phòng Sao Khuê ngay Bình Lợi — khảo sát trong ngày.",
+      "Bình Thạnh siết lộ giới đường lớn; đục tường chịu lực / nâng tầng cần kiểm tra GPXD. Văn phòng Sao Khuê tại Phước Long — khảo sát trong ngày.",
     priceNote:
       "Hẻm nhỏ quanh Bình Lợi–Nơ Trang Long thường +5–10% vận chuyển phế thải so với nhà mặt tiền.",
     faqA:

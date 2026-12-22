@@ -47,7 +47,7 @@ const xayNhaChiaKhoaTraoTay = (() => {
     content: `
 <h2>Xây nhà chìa khóa trao tay là gì?</h2>
 <p><strong>Xây nhà chìa khóa trao tay</strong> là gói một nhà thầu chịu từ khảo sát, thiết kế, giấy phép (hỗ trợ), <strong>thi công nhà phố TP.HCM</strong> phần thô + hoàn thiện cơ bản đến bàn giao chìa khóa. Chủ nhà không tự điều phối nhiều đội. Đây là mô hình <strong>công ty xây nhà TP.HCM</strong> làm đúng nghĩa — khác đội thô xong “bỏ của chạy lấy người”.</p>
-<p><strong>Nhà thầu xây nhà phố TP.HCM</strong> cần am hiểu hẻm, địa chất và quy hoạch quận. Sao Khuê (245/8 Bình Lợi, Bình Thạnh) nhận Bình Thạnh, Thủ Đức, Gò Vấp, Quận 7 và nội thành.</p>
+<p><strong>Nhà thầu xây nhà phố TP.HCM</strong> cần am hiểu hẻm, địa chất và quy hoạch quận. Sao Khuê (21 Đường 9B, KDC Gia Hoà, P. Phước Long) nhận Bình Thạnh, Thủ Đức, Gò Vấp, Quận 7 và nội thành.</p>
 ${homeLinkParagraph()}
 ${a}
 

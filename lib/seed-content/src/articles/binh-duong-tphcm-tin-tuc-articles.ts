@@ -119,7 +119,7 @@ function introParagraph(b: Brief): string {
       ? "tỉnh giáp ranh TP.HCM, hạ tầng khu công nghiệp mạnh — Thủ Dầu Một, Dĩ An, Thuận An, Tân Uyên"
       : "trung tâm đô thị lớn nhất miền Nam — nhà phố mật độ cao, nhu cầu xây mới và cải tạo nhà cũ";
   return `<p><strong>${b.focusKeyword}</strong> là dịch vụ được nhiều chủ nhà tìm kiếm tại <strong>${loc}</strong>. ${regionLabel(b.region)} là ${note}.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Q. Bình Thạnh) triển khai <strong>${b.focusKeyword}</strong> — khảo sát miễn phí, báo giá minh bạch, <strong>bảo hành kết cấu 10 năm</strong>.</p>`;
+<p><strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) triển khai <strong>${b.focusKeyword}</strong> — khảo sát miễn phí, báo giá minh bạch, <strong>bảo hành kết cấu 10 năm</strong>.</p>`;
 }
 
 function topicSection(b: Brief): string {

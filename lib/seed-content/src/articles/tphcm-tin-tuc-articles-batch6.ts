@@ -256,7 +256,7 @@ function buildArticle(b: Brief): SeoArticleShape {
     content: `
 <h2>${h2Lead} — Chuyên nghiệp tại ${loc}</h2>
 <p><strong>${kw}</strong> là dịch vụ được nhiều chủ nhà tìm kiếm tại <strong>${loc}</strong>. TP.HCM là trung tâm đô thị lớn nhất miền Nam — nhà phố mật độ cao, nhu cầu xây mới và cải tạo nhà cũ liên tục.</p>
-<p><strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Q. Bình Thạnh) triển khai <strong>${kw}</strong> — khảo sát miễn phí, báo giá minh bạch, <strong>bảo hành kết cấu 10 năm</strong>.</p>
+<p><strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) triển khai <strong>${kw}</strong> — khảo sát miễn phí, báo giá minh bạch, <strong>bảo hành kết cấu 10 năm</strong>.</p>
 
 ${imageFigure(slugImage(b.slug, 0), kw, 1)}
 

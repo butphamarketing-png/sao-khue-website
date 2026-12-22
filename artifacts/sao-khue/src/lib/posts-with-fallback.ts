@@ -45,6 +45,7 @@ export function resolvePosts(
 const SEED_AUTHORITATIVE_SLUGS = new Set([
   "sua-nha-tron-goi-tphcm",
   "xay-nha-tron-goi-tphcm",
+  "mau-nha-pho-2-tang-binh-duong",
 ]);
 
 /** Prefer API; fill missing body fields from bundled seed when DB row is incomplete. */
@@ -63,6 +64,7 @@ export function resolvePost(slug: string | undefined, apiPost: Post | undefined 
     metaTitle: fallback.metaTitle,
     metaDescription: fallback.metaDescription,
     metaKeywords: fallback.metaKeywords,
+    imageUrl: fallback.imageUrl,
     imageAlt: fallback.imageAlt,
     imageCaption: fallback.imageCaption,
     updatedAt: fallback.updatedAt,

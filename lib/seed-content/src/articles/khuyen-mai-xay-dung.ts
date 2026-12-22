@@ -47,7 +47,7 @@ export const khuyenMaiXayDung = {
 <p>Thường gồm mặt bằng, phối cảnh 3D cơ bản phục vụ thi công; hồ sơ xin phép phức tạp có thể báo giá riêng.</p>
 
 <h2>Liên hệ</h2>
-<p>Hotline <strong>0909 075 668</strong> · Email kientrucsaokhue@gmail.com · 245/8 Bình Lợi, Quận Bình Thạnh, TP.HCM</p>
+<p>Hotline <strong>0909 075 668</strong> · Email ctyxaydungsaokhue@gmail.com · 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</p>
 
 <h2>Ưu đãi không thay cam kết chất lượng</h2>
 <p>Khuyến mại chỉ giảm chi phí đầu vào (thiết kế, lịch thi công) — không cắt thép, chống thấm hay giám sát. HĐ vẫn list vật tư, nghiệm thu từng mốc và BH kết cấu 10 năm. Xác nhận đợt đang hiệu lực trước khi đặt cọc.</p>

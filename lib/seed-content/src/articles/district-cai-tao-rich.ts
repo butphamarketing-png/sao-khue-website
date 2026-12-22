@@ -100,10 +100,10 @@ const DEPTH: Record<string, DistrictDepth> = {
   "cai-tao-nha-binh-thanh": {
     example:
       "Nhà phố 4×16m 3 tầng hẻm Nơ Trang Long: chống thấm sân, thay tủ điện, sơn–lát 2 tầng đang ở — thường 6–9 tuần, gia đình giữ 1 WC tầng trệt.",
-    stay: "Bình Thạnh sát văn phòng Sao Khuê (Bình Lợi): khảo sát trong ngày. Che bạt tầng đang ngủ; đục tường chịu lực xếp cuối tuần hoặc khi có chỗ ở tạm 5–10 ngày.",
+    stay: "Bình Thạnh nhận khảo sát trong ngày từ văn phòng Phước Long. Che bạt tầng đang ngủ; đục tường chịu lực xếp cuối tuần hoặc khi có chỗ ở tạm 5–10 ngày.",
     rain: "Mùa mưa (tháng 5–11) ưu tiên chống thấm sân trước sơn mặt tiền. Hẻm Bình Lợi–Xô Viết Nghệ Tĩnh dễ ngập cục bộ — kê vật tư trên pallet, không để xi măng sát nền.",
     process: [
-      "Gửi ảnh mặt tiền + sân thượng + WC qua Zalo — ước lượng trong ngày vì đội gần Bình Lợi.",
+      "Gửi ảnh mặt tiền + sân thượng + WC qua Zalo — ước lượng trong ngày sau khi nhận ảnh hiện trạng.",
       "Kỹ sư đo dốc mái, tủ điện, bề rộng hẻm (xe tải hay ba gác).",
       "Dự toán tách: chống thấm / điện / hoàn thiện / vận chuyển phế thải hẻm.",
       "Thi công: sân thượng → ống đứng → sơn–lát từng tầng khi đang ở.",
@@ -672,7 +672,7 @@ export function buildDistrictCaiTaoRich(b: DistrictCaiTaoBrief): SeoArticle {
     imageCaption: `${b.keyword} do Kiến Trúc Sao Khuê khảo sát và thi công tại ${b.district}`,
     content: `
 <h2>${h1kw} ở ${b.streets} khác gì quận khác?</h2>
-<p>Nhà tại <strong>${b.district}</strong> quanh ${b.streets} thường là ${b.housing}. <strong>${b.keyword}</strong> vì vậy không dùng chung một đơn giá m² với quận hẻm khác. <strong>Kiến Trúc Sao Khuê</strong> (245/8 Bình Lợi, Bình Thạnh) khảo sát tận nơi, tách hạng mục bắt buộc / hoãn được, rồi mới lập dự toán.</p>
+<p>Nhà tại <strong>${b.district}</strong> quanh ${b.streets} thường là ${b.housing}. <strong>${b.keyword}</strong> vì vậy không dùng chung một đơn giá m² với quận hẻm khác. <strong>Kiến Trúc Sao Khuê</strong> (21 Đường 9B, KDC Gia Hoà, P. Phước Long) khảo sát tận nơi, tách hạng mục bắt buộc / hoãn được, rồi mới lập dự toán.</p>
 <p>Gói <strong>${b.repairKeyword}</strong> khi chỉ xử lý thấm, WC, điện nước; gói cải tạo khi đổi công năng hoặc mặt tiền. Có thể gộp một hợp đồng sau khảo sát.</p>
 ${homeLinkParagraph()}
 ${a}
