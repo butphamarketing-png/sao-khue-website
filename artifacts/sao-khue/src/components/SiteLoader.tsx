@@ -1,18 +1,18 @@
-import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
 import { LoaderSketch } from "@/components/LoaderSketch";
 import { markSiteLoaderDone } from "@/lib/site-loader-state";
 
 const MIN_VISIBLE_MS = 4000;
 const MAX_VISIBLE_MS = 7200;
 const BAR_START_MS = 2500;
-const LOADER_LOGO = "/images/loader/loader-logo.png";
+const LOADER_LOGO = "/images/loader/loader-logo.webp";
+const LOADER_LOGO_FALLBACK = "/images/loader/loader-logo.png";
 
 function waitForPageReady(): Promise<void> {
   if (typeof document === "undefined") return Promise.resolve();
-  if (document.readyState === "complete") return Promise.resolve();
+  if (document.readyState !== "loading") return Promise.resolve();
   return new Promise((resolve) => {
-    window.addEventListener("load", () => resolve(), { once: true });
+    document.addEventListener("DOMContentLoaded", () => resolve(), { once: true });
   });
 }
 
@@ -34,8 +34,10 @@ function dismissBootSplash() {
 
 export function SiteLoader() {
   const [visible, setVisible] = useState(() => !isAdminPath());
-  const [progress, setProgress] = useState(0);
+  const [leaving, setLeaving] = useState(false);
   const reducedMotion = prefersReducedMotion();
+  const barRef = useRef<HTMLDivElement>(null);
+  const hintRef = useRef<HTMLParagraphElement>(null);
 
   useEffect(() => {
     dismissBootSplash();
@@ -49,17 +51,24 @@ export function SiteLoader() {
     const minVisible = reducedMotion ? 1400 : MIN_VISIBLE_MS;
     let disposed = false;
     let frame = 0;
+    let lastPaint = 0;
 
-    const tick = () => {
+    const paintProgress = (value: number) => {
+      if (barRef.current) barRef.current.style.width = `${value}%`;
+    };
+
+    const tick = (now: number) => {
       if (disposed) return;
-      const elapsed = Date.now() - startedAt;
-      if (elapsed < BAR_START_MS && !reducedMotion) {
-        setProgress(0);
-      } else {
-        const barElapsed = reducedMotion ? elapsed : elapsed - BAR_START_MS;
-        const barWindow = reducedMotion ? minVisible : MIN_VISIBLE_MS - BAR_START_MS;
-        const target = Math.min(92, (barElapsed / barWindow) * 92);
-        setProgress((prev) => Math.max(prev, target));
+      if (now - lastPaint >= 32) {
+        lastPaint = now;
+        const elapsed = Date.now() - startedAt;
+        if (elapsed < BAR_START_MS && !reducedMotion) {
+          paintProgress(0);
+        } else {
+          const barElapsed = reducedMotion ? elapsed : elapsed - BAR_START_MS;
+          const barWindow = reducedMotion ? minVisible : MIN_VISIBLE_MS - BAR_START_MS;
+          paintProgress(Math.min(92, (barElapsed / barWindow) * 92));
+        }
       }
       frame = window.requestAnimationFrame(tick);
     };
@@ -69,8 +78,10 @@ export function SiteLoader() {
       if (disposed) return;
       disposed = true;
       window.cancelAnimationFrame(frame);
-      setProgress(100);
-      window.setTimeout(() => setVisible(false), reducedMotion ? 120 : 420);
+      paintProgress(100);
+      if (hintRef.current) hintRef.current.textContent = "Sẵn sàng";
+      setLeaving(true);
+      window.setTimeout(() => setVisible(false), reducedMotion ? 160 : 550);
     };
 
     const minDelay = new Promise<void>((r) => window.setTimeout(r, minVisible));
@@ -94,54 +105,63 @@ export function SiteLoader() {
     }
   }, [visible]);
 
+  if (!visible) return null;
+
   return (
-    <AnimatePresence>
-      {visible && (
-        <motion.div
-          role="status"
-          aria-live="polite"
-          aria-label="Đang tải website"
-          initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: reducedMotion ? 0.16 : 0.55, ease: "easeInOut" } }}
-          className={`site-loader${reducedMotion ? " site-loader--reduced" : ""}`}
-        >
-          <picture className="site-loader__bg">
-            <source srcSet="/images/loader/loader-bg.webp" type="image/webp" />
-            <img src="/images/loader/loader-bg.jpg" alt="" />
-          </picture>
+    <div
+      role="status"
+      aria-live="polite"
+      aria-label="Đang tải website"
+      className={`site-loader${reducedMotion ? " site-loader--reduced" : ""}${leaving ? " site-loader--leaving" : ""}`}
+    >
+      <picture className="site-loader__bg">
+        <source srcSet="/images/loader/loader-bg.webp" type="image/webp" />
+        <img src="/images/loader/loader-bg.jpg" alt="" decoding="async" />
+      </picture>
 
-          <div className="site-loader__blueprint" aria-hidden>
-            <LoaderSketch />
-            <img
-              className="site-loader__blueprint-art"
-              src="/images/loader/loader-blueprint.png"
-              alt=""
-            />
-          </div>
+      <div className="site-loader__blueprint" aria-hidden>
+        <LoaderSketch />
+        <picture>
+          <source srcSet="/images/loader/loader-blueprint.webp" type="image/webp" />
+          <img
+            className="site-loader__blueprint-art"
+            src="/images/loader/loader-blueprint.png"
+            alt=""
+            decoding="async"
+          />
+        </picture>
+      </div>
 
-          <div className="site-loader__house" aria-hidden>
-            <picture>
-              <source srcSet="/images/loader/loader-house.webp" type="image/webp" />
-              <img src="/images/loader/loader-house.jpg" alt="" />
-            </picture>
-            <span className="site-loader__sweep" />
-          </div>
+      <div className="site-loader__house" aria-hidden>
+        <picture>
+          <source srcSet="/images/loader/loader-house.webp" type="image/webp" />
+          <img src="/images/loader/loader-house.jpg" alt="" decoding="async" />
+        </picture>
+        <span className="site-loader__sweep" />
+      </div>
 
-          <div className="site-loader__veil" aria-hidden />
+      <div className="site-loader__veil" aria-hidden />
 
-          <div className="site-loader__brand">
-            <img
-              className="site-loader__logo"
-              src={LOADER_LOGO}
-              alt="Kiến Trúc Sao Khuê"
-            />
-            <div className="site-loader__progress-track" aria-hidden>
-              <div className="site-loader__progress-bar" style={{ width: `${progress}%` }} />
-            </div>
-            <p className="site-loader__hint">{progress >= 100 ? "Sẵn sàng" : "Đang tải..."}</p>
-          </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+      <div className="site-loader__brand">
+        <picture>
+          <source srcSet={LOADER_LOGO} type="image/webp" />
+          <img
+            className="site-loader__logo"
+            src={LOADER_LOGO_FALLBACK}
+            alt="Kiến Trúc Sao Khuê"
+            width={680}
+            height={305}
+            decoding="sync"
+            fetchPriority="high"
+          />
+        </picture>
+        <div className="site-loader__progress-track" aria-hidden>
+          <div ref={barRef} className="site-loader__progress-bar" />
+        </div>
+        <p ref={hintRef} className="site-loader__hint">
+          Đang tải...
+        </p>
+      </div>
+    </div>
   );
 }

@@ -7,7 +7,7 @@ import { useSiteSettings, telHref, usePrimaryPhone } from "@/lib/site-settings";
 import { useQuoteRequest } from "@/lib/quote-request-context";
 import { useEffect, useState } from "react";
 
-const HEADER_LOGO = "/images/loader/loader-logo.png";
+const HEADER_LOGO = "/images/loader/loader-logo.webp";
 const WEBSITE_LABEL = "www.kientrucsaokhue.com";
 const WEBSITE_HREF = "https://www.kientrucsaokhue.com";
 

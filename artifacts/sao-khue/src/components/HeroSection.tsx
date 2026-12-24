@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Volume2, VolumeX } from "lucide-react";
 import { HOME_SEO_H1 } from "@/lib/seo";
+import { isSiteLoaderDone } from "@/lib/site-loader-state";
 
 const HERO_VIDEOS = [
   {
@@ -15,10 +16,18 @@ export function HeroSection() {
   const [index, setIndex] = useState(0);
   const slide = HERO_VIDEOS[index] ?? HERO_VIDEOS[0];
   const hasMany = HERO_VIDEOS.length > 1;
+  const [videoReady, setVideoReady] = useState(() => isSiteLoaderDone());
+
+  useEffect(() => {
+    if (videoReady) return;
+    const enableVideo = () => setVideoReady(true);
+    window.addEventListener("saokhue:loader-done", enableVideo, { once: true });
+    return () => window.removeEventListener("saokhue:loader-done", enableVideo);
+  }, [videoReady]);
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!video) return;
+    if (!video || !videoReady) return;
 
     video.muted = true;
     video.volume = 0;
@@ -29,7 +38,7 @@ export function HeroSection() {
     return () => {
       video.removeEventListener("volumechange", syncMuted);
     };
-  }, [slide.src]);
+  }, [slide.src, videoReady]);
 
   const toggleMuted = () => {
     const video = videoRef.current;
@@ -51,12 +60,12 @@ export function HeroSection() {
         key={slide.src}
         ref={videoRef}
         className="hero-home__img absolute inset-0 h-full w-full object-cover object-center"
-        src={slide.src}
-        autoPlay
+        src={videoReady ? slide.src : undefined}
+        autoPlay={videoReady}
         muted
         loop
         playsInline
-        preload="auto"
+        preload={videoReady ? "auto" : "none"}
         aria-label={HOME_SEO_H1}
       />
 
