@@ -11,6 +11,7 @@ export const thietKeNavChildren: MenuItem[] = [
   { title: "Tổng quan thiết kế", href: "/thiet-ke" },
   { title: "Thiết kế nhà phố", href: "/dich-vu/thiet-ke-nha-pho" },
   { title: "Thiết kế biệt thự", href: "/dich-vu/thiet-ke-biet-thu" },
+  { title: "Thiết kế nhà tân cổ điển", href: "/dich-vu/thiet-ke-nha-tan-co-dien" },
   { title: "Mẫu nhà đẹp", href: "/mau-nha" },
   { title: "Quy trình thiết kế", href: "/tin-tuc/thue-thiet-ke-nha-truoc-khi-xay" },
 ];

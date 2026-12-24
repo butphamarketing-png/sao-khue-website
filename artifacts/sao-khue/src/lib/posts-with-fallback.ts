@@ -45,6 +45,8 @@ export function resolvePosts(
 const SEED_AUTHORITATIVE_SLUGS = new Set([
   "sua-nha-tron-goi-tphcm",
   "xay-nha-tron-goi-tphcm",
+  "thiet-ke-biet-thu",
+  "thiet-ke-nha-tan-co-dien",
   "mau-nha-pho-2-tang-binh-duong",
   "ve-chung-toi",
   "tam-nhin-su-menh-gia-tri-cot-loi",

@@ -52,6 +52,7 @@ const REPAIR_CLUSTER: HubLink[] = [
 const DESIGN_CLUSTER: HubLink[] = [
   { href: "/dich-vu/thiet-ke-nha", label: "Dịch vụ thiết kế nhà" },
   { href: "/dich-vu/thiet-ke-biet-thu", label: "Thiết kế biệt thự" },
+  { href: "/dich-vu/thiet-ke-nha-tan-co-dien", label: "Thiết kế nhà tân cổ điển" },
   { href: "/thiet-ke", label: "Trang thiết kế kiến trúc" },
   { href: "/cong-trinh/thiet-ke-nha-phong-cach-hien-dai", label: "Nhà phố hiện đại" },
   { href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", label: "Biệt thự Thủ Đức" },
