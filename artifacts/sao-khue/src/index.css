@@ -1815,19 +1815,45 @@ html {
 
 @media (max-width: 767px) {
   .sk-popup-notify {
-    left: 12px;
-    right: 12px;
+    left: 10px;
+    right: auto;
     bottom: calc(108px + env(safe-area-inset-bottom, 0px));
-    width: calc(100vw - 24px);
-    max-width: calc(100vw - 24px);
+    width: min(236px, calc(100vw - 88px));
+    max-width: min(236px, calc(100vw - 88px));
   }
 
   .sk-popup-notify__card {
     width: 100%;
+    gap: 8px;
+    padding: 8px 6px 8px 8px;
+    border-radius: 10px;
+  }
+
+  .sk-popup-notify__icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+  }
+
+  .sk-popup-notify__icon svg {
+    width: 15px;
+    height: 15px;
   }
 
   .sk-popup-notify__text {
-    font-size: 13px;
+    font-size: 11.5px;
+    line-height: 1.35;
+    padding-top: 1px;
+  }
+
+  .sk-popup-notify__close {
+    width: 22px;
+    height: 22px;
+  }
+
+  .sk-popup-notify__close svg {
+    width: 13px;
+    height: 13px;
   }
 }
 

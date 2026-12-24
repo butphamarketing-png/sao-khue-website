@@ -16,13 +16,71 @@ type NotifyItem = {
   icon: NotifyIcon;
 };
 
-const NOTIFICATIONS: NotifyItem[] = [
-  { text: "Nguyễn Văn B. vừa đăng ký tư vấn xây nhà trọn gói.", icon: "user" },
-  { text: "Trần Minh H. vừa yêu cầu báo giá sửa chữa nhà.", icon: "user" },
-  { text: "Lê Quốc A. vừa quan tâm thiết kế biệt thự.", icon: "home" },
-  { text: "Phạm Thị M. vừa đăng ký tư vấn cải tạo nhà.", icon: "user" },
-  { text: "Hoàng Văn T. vừa quan tâm thi công nhà xưởng.", icon: "home" },
+const NOTIFY_NAMES = [
+  "Nguyễn Thành Long",
+  "Trần Minh Hoàng",
+  "Lê Quốc Anh",
+  "Phạm Thị Mai",
+  "Hoàng Văn Tuấn",
+  "Võ Thị Hồng",
+  "Đặng Quốc Bảo",
+  "Bùi Thanh Tâm",
+  "Đỗ Minh Khang",
+  "Hồ Thị Lan",
+  "Ngô Văn Phúc",
+  "Dương Thị Hạnh",
+  "Lý Minh Đức",
+  "Phan Thị Ngọc",
+  "Vũ Hoàng Nam",
+  "Đinh Thị Thu",
+  "Trịnh Văn Hải",
+  "Mai Thị Linh",
+  "Tô Quốc Việt",
+  "Lâm Thị Yến",
+  "Châu Minh Quân",
+  "Huỳnh Thị Nga",
+  "Tăng Văn Sơn",
+  "Cao Thị Diễm",
+  "Lương Minh Trí",
+  "Hà Thị Kim",
+  "Thái Văn Hùng",
+  "Kiều Thị Phương",
+  "Ông Minh Nhật",
+  "Quách Thị Hoa",
+  "Tạ Văn Khoa",
+  "La Thị Xuân",
+  "Chung Minh Phát",
+  "Tiêu Thị Vân",
+  "Hứa Văn Cường",
+  "Thạch Thị Mỹ",
+  "Giang Minh Khôi",
+  "Lưu Thị Trang",
+  "Phó Văn Tài",
+  "Kha Thị Nhung",
+  "Từ Minh Thắng",
+  "Âu Thị Bích",
+  "Nghiêm Văn Đạt",
+  "Mạc Thị Quyên",
+  "Sầm Minh Hiếu",
+  "Vi Thị Loan",
+  "Lục Văn Thịnh",
+  "Triệu Thị Ánh",
+  "Tôn Minh Quý",
+  "Đào Thị Hương",
+] as const;
+
+const NOTIFY_ACTIONS: { suffix: string; icon: NotifyIcon }[] = [
+  { suffix: "vừa đăng ký tư vấn xây nhà trọn gói.", icon: "user" },
+  { suffix: "vừa yêu cầu báo giá sửa chữa nhà.", icon: "user" },
+  { suffix: "vừa quan tâm thiết kế biệt thự.", icon: "home" },
+  { suffix: "vừa đăng ký tư vấn cải tạo nhà.", icon: "user" },
+  { suffix: "vừa quan tâm thi công nhà xưởng.", icon: "home" },
 ];
+
+const NOTIFICATIONS: NotifyItem[] = NOTIFY_NAMES.map((name, index) => {
+  const action = NOTIFY_ACTIONS[index % NOTIFY_ACTIONS.length];
+  return { text: `${name} ${action.suffix}`, icon: action.icon };
+});
 
 type Phase = "hidden" | "in" | "out";
 
