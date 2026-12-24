@@ -466,6 +466,7 @@ const KNOWN_PATHS = {
   "/dich-vu/sua-nha-tron-goi-tphcm": 1,
   "/dich-vu/thiet-ke-biet-thu": 1,
   "/dich-vu/thiet-ke-nha": 1,
+  "/dich-vu/thiet-ke-nha-pho": 1,
   "/dich-vu/xay-dung-biet-thu": 1,
   "/dich-vu/xay-dung-nha-2-tang": 1,
   "/dich-vu/xay-dung-nha-3-tang": 1,

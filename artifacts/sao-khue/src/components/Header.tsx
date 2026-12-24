@@ -109,7 +109,10 @@ export function Header() {
       {isMobileMenuOpen && (
         <div className="qh-mobile-nav absolute left-0 top-full max-h-[80vh] w-full overflow-y-auto border-t border-slate-200 bg-white shadow-2xl lg:hidden">
           {headerNavMenu.map((item) => {
-            const childActive = item.children?.some((child) => location === child.href) ?? false;
+            const childActive =
+              item.children?.some(
+                (child) => location === child.href || (child.href !== "/" && location.startsWith(`${child.href}/`)),
+              ) ?? false;
             const active =
               item.href === "/"
                 ? location === "/"

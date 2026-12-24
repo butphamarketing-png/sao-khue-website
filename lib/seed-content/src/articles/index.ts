@@ -15,6 +15,7 @@ export { xayDungNhaTanCoDienTphcm } from "./xay-dung-nha-tan-co-dien-tphcm";
 export { xayNhaTronGoiBinhDuong } from "./xay-nha-tron-goi-binh-duong";
 export { xayDungPhanTho } from "./xay-dung-phan-tho";
 export { thietKeNha } from "./thiet-ke-nha";
+export { thietKeNhaPho } from "./thiet-ke-nha-pho";
 export { suaChuaNhaTphcm } from "./sua-chua-nha-tphcm";
 export { nangTangNhaPho } from "./nang-tang-nha-pho";
 export { hoanThienNha } from "./hoan-thien-nha";

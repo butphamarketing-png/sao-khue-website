@@ -41,7 +41,7 @@ export const defaultNavMenu: MenuItem[] = [
     href: "/thiet-ke",
     category: "dich-vu",
     children: [
-      { title: "THIẾT KẾ NHÀ PHỐ", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },
+      { title: "THIẾT KẾ NHÀ PHỐ", href: "/dich-vu/thiet-ke-nha-pho", category: "dich-vu" },
       { title: "DỊCH VỤ THIẾT KẾ", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },
       { title: "THIẾT KẾ NHÀ ĐẸP TP.HCM", href: "/thiet-ke", category: "dich-vu" },
       { title: "THIẾT KẾ NHÀ ĐẸP ĐẮK LẮK", href: "/tin-tuc/thiet-ke-nha-dep-dak-lak", category: "tin-tuc" },

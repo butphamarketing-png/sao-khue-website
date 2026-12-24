@@ -1236,8 +1236,20 @@ html {
   background: #0a2f68;
 }
 
+.qh-main-nav__dropdown.is-right {
+  left: auto;
+  right: 0;
+}
+
+.qh-main-nav__item:hover .qh-main-nav__dropdown,
+.qh-main-nav__item:focus-within .qh-main-nav__dropdown,
 .qh-main-nav__dropdown.is-visible {
   @apply pointer-events-auto opacity-100;
+}
+
+.qh-main-nav__item:hover .qh-main-nav__chevron,
+.qh-main-nav__item:focus-within .qh-main-nav__chevron {
+  transform: rotate(180deg);
 }
 
 .qh-main-nav__dropdown-link {

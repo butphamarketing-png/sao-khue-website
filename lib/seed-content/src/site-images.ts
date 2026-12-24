@@ -291,6 +291,7 @@ const CUSTOM_FEATURED_IMAGES: Record<string, string> = {
   "xay-dung-nha-2-tang": "/images/articles/xay-dung-nha-2-tang.jpg",
   "xay-dung-biet-thu": "/images/articles/thiet-ke-biet-thu-1.jpg",
   "thiet-ke-biet-thu": "/images/articles/thiet-ke-biet-thu-1.jpg",
+  "thiet-ke-nha-pho": "/images/nha-2-tang/nha-2-tang-09.jpg",
   "biet-thu-tan-co-dien": "/images/articles/thiet-ke-biet-thu-2.jpg",
   "xay-biet-thu": "/images/articles/thiet-ke-biet-thu-1.jpg",
   "thi-cong-biet-thu": "/images/sao-khue/sk-03.jpg",
