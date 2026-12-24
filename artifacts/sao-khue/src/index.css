@@ -1817,7 +1817,7 @@ html {
   .sk-popup-notify {
     left: 10px;
     right: auto;
-    bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(92px + env(safe-area-inset-bottom, 0px));
     width: min(236px, calc(100vw - 88px));
     max-width: min(236px, calc(100vw - 88px));
   }

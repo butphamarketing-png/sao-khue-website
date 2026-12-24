@@ -49,7 +49,7 @@ export function FloatingButtons() {
 
   return (
     <>
-      <div className="fixed bottom-24 right-4 z-50 hidden flex-col gap-4 md:flex">
+      <div className="fixed bottom-24 right-4 z-50 hidden flex-col gap-3 md:flex">
         <QuickFab
           href="#"
           label="Báo giá nhanh"
@@ -59,7 +59,7 @@ export function FloatingButtons() {
             openQuoteRequest();
           }}
         >
-          <ClipboardList size={24} />
+          <ClipboardList size={20} />
         </QuickFab>
 
         {s.zaloPhone && zaloHref && (
@@ -69,7 +69,7 @@ export function FloatingButtons() {
             className="bg-blue-500"
             onClick={() => trackAdsConversion("zalo", { source: "floating" })}
           >
-            <SiZalo size={24} />
+            <SiZalo size={20} />
           </QuickFab>
         )}
 
@@ -87,7 +87,7 @@ export function FloatingButtons() {
               );
             }}
           >
-            <SiMessenger size={24} />
+            <SiMessenger size={20} />
           </QuickFab>
         )}
 
@@ -105,7 +105,7 @@ export function FloatingButtons() {
               );
             }}
           >
-            <Facebook size={24} />
+            <Facebook size={20} />
           </QuickFab>
         )}
 
@@ -117,19 +117,19 @@ export function FloatingButtons() {
             onClick={() => trackAdsConversion("call", { source: "floating" })}
           >
             <div className="absolute inset-0 rounded-full bg-accent opacity-20 animate-ping" />
-            <PhoneCall size={28} className="relative" />
+            <PhoneCall size={22} className="relative" />
           </QuickFab>
         )}
       </div>
 
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-3 backdrop-blur md:hidden">
-        <div className="grid grid-cols-5 gap-2">
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-2 backdrop-blur md:hidden">
+        <div className="grid grid-cols-5 gap-1.5">
           <MobileBarButton
             label="Báo giá"
             className="bg-primary text-white"
             onClick={openQuoteRequest}
           >
-            <ClipboardList size={18} />
+            <ClipboardList size={16} />
           </MobileBarButton>
 
           {mapsHref ? (
@@ -138,7 +138,7 @@ export function FloatingButtons() {
               className="bg-emerald-600 text-white"
               onClick={() => openExternalUrl(mapsHref)}
             >
-              <MapPin size={18} />
+              <MapPin size={16} />
             </MobileBarButton>
           ) : (
             <MobileBarButton
@@ -146,7 +146,7 @@ export function FloatingButtons() {
               className="bg-slate-300 text-white"
               disabled
             >
-              <MapPin size={18} />
+              <MapPin size={16} />
             </MobileBarButton>
           )}
 
@@ -162,7 +162,7 @@ export function FloatingButtons() {
               )
             }
           >
-            <Facebook size={18} />
+            <Facebook size={16} />
           </MobileBarButton>
 
           <MobileBarButton
@@ -177,7 +177,7 @@ export function FloatingButtons() {
               )
             }
           >
-            <SiMessenger size={18} />
+            <SiMessenger size={16} />
           </MobileBarButton>
 
           {zaloHref ? (
@@ -189,11 +189,11 @@ export function FloatingButtons() {
                 openExternalUrl(zaloHref);
               }}
             >
-              <SiZalo size={18} />
+              <SiZalo size={16} />
             </MobileBarButton>
           ) : (
             <MobileBarButton label="Zalo" className="bg-slate-300 text-white" disabled>
-              <SiZalo size={18} />
+              <SiZalo size={16} />
             </MobileBarButton>
           )}
         </div>
@@ -231,7 +231,7 @@ function QuickFab({
       onClick={onClick}
       target={href.startsWith("http") ? "_blank" : undefined}
       rel={href.startsWith("http") ? "noreferrer" : undefined}
-      className={`group relative flex h-14 w-14 items-center justify-center rounded-full text-white shadow-xl transition-all duration-300 hover:scale-110 ${className}`}
+      className={`group relative flex h-12 w-12 items-center justify-center rounded-full text-white shadow-xl transition-all duration-300 hover:scale-110 ${className}`}
       aria-label={label}
     >
       {children}
@@ -260,7 +260,7 @@ function MobileBarButton({
       type="button"
       disabled={disabled}
       onClick={onClick}
-      className={`inline-flex flex-col items-center justify-center gap-1 rounded-2xl px-1 py-3 text-[11px] font-semibold shadow-sm disabled:opacity-45 sm:text-xs ${className}`}
+      className={`inline-flex flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-2 text-[10px] font-semibold shadow-sm disabled:opacity-45 sm:text-[11px] ${className}`}
     >
       {children}
       <span>{label}</span>

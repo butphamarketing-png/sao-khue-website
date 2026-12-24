@@ -463,7 +463,7 @@ export function Footer() {
         href="https://butphamarketing.com"
         target="_blank"
         rel="noreferrer"
-        className="group block w-full bg-gradient-to-r from-primary via-[#0c4a8a] to-primary pb-24 pt-3.5 text-center transition-colors hover:from-[#0c4a8a] hover:via-primary hover:to-[#0c4a8a] md:py-3.5"
+        className="group block w-full bg-gradient-to-r from-primary via-[#0c4a8a] to-primary pb-20 pt-3.5 text-center transition-colors hover:from-[#0c4a8a] hover:via-primary hover:to-[#0c4a8a] md:py-3.5"
       >
         <span className="text-sm font-medium text-white/90 group-hover:text-white">
           Website được thiết kế và vận hành bởi{" "}
