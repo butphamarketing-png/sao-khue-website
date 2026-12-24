@@ -3521,7 +3521,6 @@ function GeneralPreviewCard({
   settings: ExtendedSiteSettingsInput;
 }) {
   const mainLogo = resolveLogoUrl(settings.logoUrl);
-  const loadingLogo = resolveLogoUrl(settings.loadingLogoUrl || settings.logoUrl);
 
   return (
     <div className="space-y-5">
@@ -3543,11 +3542,14 @@ function GeneralPreviewCard({
             <div className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-500">
               Loading logo
             </div>
-            <div className="mt-4 flex h-24 items-center justify-center rounded-2xl bg-gradient-to-br from-slate-950 to-[#17579d] shadow-sm">
+            <div
+              className="mt-4 flex h-24 items-center justify-center rounded-2xl bg-cover bg-center shadow-sm"
+              style={{ backgroundImage: "url(/images/loader/loader-bg.jpg)" }}
+            >
               <img
-                src={loadingLogo}
+                src="/images/loader/loader-logo.png"
                 alt={`${settings.companyName} loading`}
-                className="max-h-16 max-w-[160px] object-contain"
+                className="max-h-16 max-w-[180px] object-contain"
               />
             </div>
           </div>

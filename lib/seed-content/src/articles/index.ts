@@ -21,6 +21,8 @@ export { hoanThienNha } from "./hoan-thien-nha";
 export { khuyenMaiXayDung } from "./khuyen-mai-xay-dung";
 export { soDoToChuc } from "./so-do-to-chuc";
 export { veChungToi } from "./ve-chung-toi";
+export { tamNhinSuMenhGiaTriCotLoi } from "./tam-nhin-su-menh-gia-tri-cot-loi";
+export { nangLucVaDoiNguNhanSu } from "./nang-luc-va-doi-ngu-nhan-su";
 export { hoatDongSaoKhue } from "./hoat-dong-sao-khue";
 export { tuyenDung } from "./tuyen-dung";
 export { xayNhaPhoBinhThanh } from "./xay-nha-pho-binh-thanh";

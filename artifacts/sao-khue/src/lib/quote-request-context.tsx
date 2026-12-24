@@ -13,7 +13,7 @@ import { isSiteLoaderDone } from "@/lib/site-loader-state";
 
 const AUTO_OPEN_KEY = "saokhue-quote-popup-auto";
 const AUTO_OPEN_AFTER_LOADER_MS = 500;
-const AUTO_OPEN_FALLBACK_MS = 3600;
+const AUTO_OPEN_FALLBACK_MS = 8200;
 
 type QuoteRequestContextValue = {
   open: boolean;

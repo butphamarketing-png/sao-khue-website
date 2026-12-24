@@ -2,95 +2,63 @@
 import { faqSection } from "../article-seo-blocks";
 
 export const veChungToi = {
-  title: "Về Sao Khuê — Hơn 10 Năm Thiết Kế & Xây Dựng TP.HCM",
+  title: "Giới thiệu công ty Kiến Trúc Sao Khuê",
   excerpt:
-    "Giới thiệu Công ty TNHH Kiến Trúc Sao Khuê: 500+ công trình, đội ngũ chuyên môn, quy trình minh bạch, bảo hành 10 năm kết cấu.",
-  metaTitle: "Về Chúng Tôi — Kiến Trúc Sao Khuê | 10+ Năm Kinh Nghiệm",
+    "Công ty TNHH Thiết kế và Xây dựng Sao Khuê thiết kế và thi công nhà ở, cải tạo công trình và nhà xưởng. Khách hàng làm việc với một đầu mối, từ khảo sát hiện trạng đến bàn giao và bảo hành.",
+  metaTitle: "Giới thiệu công ty Sao Khuê | Thiết kế xây dựng",
   metaDescription:
-    "Sao Khuê — xây nhà trọn gói, thiết kế nhà phố, cải tạo nhà cũ TP.HCM từ 2014. Trụ sở Bình Thạnh, BH kết cấu 10 năm. Hotline 0909 075 668.",
+    "Giới thiệu Công ty TNHH Thiết kế và Xây dựng Sao Khuê: pháp lý, dịch vụ, quy trình và ảnh công trình thật. MST 0317734955. Hotline 0909 075 668.",
   metaKeywords:
-    "công ty xây dựng tphcm, xây nhà trọn gói, báo giá xây nhà, thiết kế nhà phố, cải tạo nhà cũ, kiến trúc sao khuê, nhà thầu uy tín",
+    "giới thiệu công ty sao khuê, kiến trúc sao khuê, công ty xây dựng tphcm, xây nhà trọn gói, thiết kế kiến trúc",
   content: `
-<h2>Về Công ty TNHH Kiến Trúc Sao Khuê</h2>
-<p><strong>Sao Khuê</strong> (Công ty TNHH Kiến Trúc Sao Khuê) là đơn vị <strong>thiết kế và thi công xây dựng</strong> nhà ở dân dụng tại TP.HCM với hơn <strong>10 năm kinh nghiệm</strong> và hơn <strong>500 công trình</strong> đã bàn giao. Chúng tôi chuyên <strong>nhà phố, biệt thự, cải tạo, nâng tầng</strong> — cam kết minh bạch báo giá, trực tiếp thi công và bảo hành dài hạn.</p>
-
-<h2>Thông tin pháp lý &amp; tin cậy</h2>
-<ul>
-  <li><strong>Tên pháp nhân:</strong> Công ty TNHH Kiến Trúc Sao Khuê</li>
-  <li><strong>Trụ sở:</strong> 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li>
-  <li><strong>Hotline:</strong> 0909 075 668 (thứ 2–thứ 7, 8:00–17:30)</li>
-  <li><strong>Website:</strong> <a href="https://www.kientrucsaokhue.com/">www.kientrucsaokhue.com</a></li>
-  <li><strong>Thành lập:</strong> 2014 · Bảo hành kết cấu <strong>10 năm</strong></li>
-  <li><strong>Cam kết:</strong> Hợp đồng rõ hạng mục — không bán thầu trá hình</li>
-</ul>
-<p>Quý khách có thể yêu cầu xem <strong>hồ sơ năng lực, mã số thuế và giấy phép kinh doanh</strong> khi làm việc trực tiếp với bộ phận kinh doanh.</p>
-
-<h2>Sứ mệnh và giá trị</h2>
-<ul>
-  <li><strong>Uy tín:</strong> Làm đúng cam kết hợp đồng, không bán thầu trá hình.</li>
-  <li><strong>Chất lượng:</strong> Vật tư chính hãng, giám sát kỹ thuật tại hiện trường.</li>
-  <li><strong>Tận tâm:</strong> Lắng nghe nhu cầu, tư vấn giải pháp phù hợp ngân sách.</li>
-</ul>
-
-<h2>Năng lực cốt lõi</h2>
-<ul>
-  <li><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói</a> chìa khóa trao tay tại TP.HCM.</li>
-  <li><a href="/tin-tuc/cong-ty-xay-dung-tphcm">Công ty xây dựng TP.HCM</a> — hồ sơ năng lực thiết kế &amp; thi công.</li>
-  <li><a href="/bao-gia">Báo giá xây dựng</a>.</li>
-  <li><a href="/dich-vu/thiet-ke-nha">Thiết kế nhà phố</a> 2D/3D, tối ưu công năng.</li>
-  <li><a href="/cai-tao-nha">Cải tạo nhà cũ</a> · <a href="/dich-vu/sua-nha-tron-goi-tphcm">sửa nhà trọn gói</a>.</li>
-  <li><a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói</a> tối ưu ngân sách an toàn.</li>
-</ul>
-
-<h2>Con số nổi bật</h2>
-<ul>
-  <li>10+ năm kinh nghiệm xây dựng dân dụng.</li>
-  <li>500+ công trình bàn giao.</li>
-  <li>50+ kỹ sư, kiến trúc sư và cộng tác viên.</li>
-  <li>Bảo hành kết cấu lên đến <strong>10 năm</strong>.</li>
-</ul>
-
-<h2>Khu vực hoạt động</h2>
-<p>Trụ sở: <strong>21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</strong>. Nhận thi công toàn TP.HCM (Bình Thạnh, Thủ Đức, Gò Vấp, Tân Bình, Tân Phú, Q.7…) và tỉnh lân cận: Bình Dương, Đồng Nai, Long An. Có chi nhánh hỗ trợ khu vực Đắk Lắk — khảo sát hẹn trước.</p>
-
-<h2>Cách làm việc với Sao Khuê</h2>
-<ol>
-  <li>Gọi <strong>0909 075 668</strong> hoặc gửi form <a href="/lien-he">liên hệ</a> — ảnh nhà/đất + vị trí.</li>
-  <li>Khảo sát hiện trạng (miễn phí nội thành khi đi kèm báo giá thi công).</li>
-  <li>Dự toán theo hạng mục, list vật tư, mốc nghiệm thu.</li>
-  <li>Ký hợp đồng — thi công — bàn giao — bảo hành.</li>
-</ol>
-<p>Xem công trình: <a href="/cong-trinh">/cong-trinh</a> · sơ đồ bộ phận: <a href="/bai-viet/so-do-to-chuc">sơ đồ tổ chức</a>.</p>
-<h2>Ảnh hiện trường sau ký hợp đồng</h2>
-<p>Sau khi chốt dự toán, đội ngũ Sao Khuê vào công trình với banner nhận diện và giám sát kỹ thuật theo mốc đã ghi trong hợp đồng.</p>
-<figure>
-  <img src="/images/sao-khue/sk-61.jpg" alt="Đội ngũ Kiến Trúc Sao Khuê tại công trình sau ký hợp đồng trọn gói — banner và biển hiệu thi công" width="1276" height="956" loading="lazy" decoding="async" />
-  <figcaption>Đội ngũ tại hiện trường ngay sau ký HĐ — nhân sự và PPE theo công trình. Ảnh thực tế Sao Khuê.</figcaption>
-</figure>
-<figure>
-  <img src="/images/sao-khue/sk-62.jpg" alt="Đội ngũ Sao Khuê và gia chủ tại hiện trường sau ký hợp đồng thi công — banner Kiến Trúc Sao Khuê" width="1276" height="956" loading="lazy" decoding="async" />
-  <figcaption>Lễ khởi công / bàn giao mặt bằng sau ký HĐ — ảnh thực tế Sao Khuê.</figcaption>
-</figure>
-<figure>
-  <img src="/images/sao-khue/sk-63.jpg" alt="Bơm bê tông tại công trình nhà phố với banner Sao Khuê sau ký hợp đồng trọn gói" width="1276" height="956" loading="lazy" decoding="async" />
-  <figcaption>Bơm bê tông theo tiến độ hợp đồng. Ảnh thi công Sao Khuê.</figcaption>
-</figure>
-<figure>
-  <img src="/images/sao-khue/sk-64.jpg" alt="Đổ bê tông móng hoặc sàn trong hẻm nhà phố TP.HCM — Kiến Trúc Sao Khuê" width="1276" height="956" loading="lazy" decoding="async" />
-  <figcaption>Thi công móng/sàn trong hẻm hẹp — vật tư và nhân sự theo HĐ. Ảnh thực tế.</figcaption>
-</figure>
-<figure>
-  <img src="/images/sao-khue/sk-69.jpg" alt="Đổ bê tông sàn cùng đầm rung sau ký hợp đồng — thi công trọn gói Kiến Trúc Sao Khuê" width="1276" height="956" loading="lazy" decoding="async" />
-  <figcaption>Đổ và đầm sàn theo mốc hợp đồng. Ảnh thi công Sao Khuê.</figcaption>
-</figure>
+<h2>Giới thiệu công ty Kiến Trúc Sao Khuê</h2>
+<p>Công ty TNHH Thiết kế và Xây dựng Sao Khuê thiết kế và thi công nhà ở, cải tạo công trình và nhà xưởng. Khách hàng làm việc với một đầu mối, từ khảo sát hiện trạng đến bàn giao và bảo hành.</p>
+<figure><img src="/images/thuc-te/about-van-phong-doi-ngu.jpg" alt="Đội ngũ Kiến Trúc Sao Khuê tại văn phòng, phía sau là bảng tầm nhìn, sứ mệnh và giá trị cốt lõi" width="1200" height="900" loading="eager" /><figcaption>Đội ngũ Kiến Trúc Sao Khuê tại văn phòng, phía sau là bảng tầm nhìn, sứ mệnh và giá trị cốt lõi</figcaption></figure>
+<h2>Sao Khuê là đơn vị thiết kế và xây dựng</h2>
+<p>Kiến Trúc Sao Khuê là tên giao dịch của Công ty TNHH Thiết kế và Xây dựng Sao Khuê. Công ty nhận thiết kế kiến trúc, xây nhà trọn gói, sửa chữa cải tạo và thi công nhà xưởng. Trụ sở làm việc đặt tại 21 Đường 9B, KDC Gia Hoà, phường Phước Long, TP.HCM. Chi nhánh hỗ trợ khách hàng tại Xuân Thạnh 2, Tây Hòa, Đắk Lắk.</p>
+<p>Sao Khuê hoạt động từ năm 2014. Đến nay công ty công bố đã bàn giao hơn 500 công trình. Đội ngũ gồm kiến trúc sư, kỹ sư, giám sát và thợ thi công, khoảng 50 người tùy theo số dự án đang chạy. Con số này thay đổi theo từng giai đoạn, nên khi cần hồ sơ nhân sự chi tiết, khách hàng có thể yêu cầu bộ phận kinh doanh cung cấp trong buổi làm việc.</p>
+<p>Cách làm việc của Sao Khuê là giữ một đầu mối cho cả phần tư vấn và phần thi công. Người phụ trách dự án nhận thông tin từ lúc khảo sát, chuyển yêu cầu sang bản vẽ và dự toán, rồi theo dõi hiện trường đến khi bàn giao. Ảnh trên trang này chụp thật tại văn phòng và tại công trình, để khách hàng đối chiếu khi xem tiến độ.</p>
+<figure><img src="/images/thuc-te/about-nha-pho-hoan-thien.jpg" alt="Nhà phố hoàn thiện do Kiến Trúc Sao Khuê thi công, mặt tiền trắng và cổng sắt" width="1200" height="900" loading="lazy" /><figcaption>Nhà phố đã hoàn thiện. Ảnh chụp công trình thật, không dùng phối cảnh thay cho ảnh bàn giao.</figcaption></figure>
+<h2>Thông tin pháp lý và cách kiểm tra</h2>
+<p>Trước khi ký hợp đồng, chủ nhà nên đối chiếu tên công ty, mã số thuế và địa chỉ trên báo giá với thông tin trên trang này. Hợp đồng xây dựng cần ghi đúng pháp nhân, hạng mục, vật tư chính, tiến độ và mốc thanh toán. Sao Khuê khuyến khích khách hàng đọc kỹ các mục này trước khi đặt cọc.</p>
+<p>Quý khách có thể yêu cầu xem giấy phép kinh doanh và hồ sơ năng lực khi làm việc trực tiếp với bộ phận kinh doanh. Hồ sơ giấy giúp đối chiếu những gì website đang công bố. Nếu một hạng mục chưa có trong hồ sơ hoặc chưa khảo sát được, công ty sẽ nói rõ phần đó chưa đủ điều kiện để chốt giá.</p>
+<p>Văn phòng Phước Long dùng để tiếp khách, xem bản vẽ và đối chiếu báo giá. Khảo sát vẫn diễn ra tại đất hoặc tại nhà đang ở.</p>
+<ul><li>Tên pháp lý: Công ty TNHH Thiết kế và Xây dựng Sao Khuê</li><li>Mã số thuế: 0317734955</li><li>Trụ sở: 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM</li><li>Chi nhánh: Xuân Thạnh 2, Tây Hòa, Đắk Lắk</li><li>Hotline: 0909 075 668</li><li>Email: ctyxaydungsaokhue@gmail.com</li><li>Website: www.kientrucsaokhue.com</li><li>Năm bắt đầu hoạt động: 2014</li></ul>
+<h2>Sao Khuê nhận những việc gì</h2>
+<p>Phạm vi việc của công ty xoay quanh nhà ở và công trình phục vụ sản xuất nhỏ. Mỗi nhóm việc có cách khảo sát khác nhau, nên báo giá chỉ lập sau khi đã xem mặt bằng hoặc hiện trạng nhà cũ.</p>
+<ul><li><strong>Thiết kế kiến trúc:</strong> Lập mặt bằng, phối cảnh và hồ sơ kỹ thuật cho nhà phố, biệt thự và công trình ở. Bản vẽ phải dùng được cho thi công và cho thủ tục xin phép khi chủ nhà cần.</li><li><strong>Xây nhà trọn gói:</strong> Một hợp đồng từ phần thô đến hoàn thiện. Dự toán tách hạng mục để chủ nhà đối chiếu trước khi ký. Tiến độ có mốc nghiệm thu.</li><li><strong>Sửa chữa và cải tạo:</strong> Cải tạo nhà đang ở, chống thấm, sửa công năng, nâng tầng khi kết cấu cho phép. Khảo sát hiện trạng trước, vì nhà cũ thường phát sinh khi mở tường hoặc mở sàn.</li><li><strong>Nhà xưởng:</strong> Thiết kế và thi công nhà xưởng, nhà kho theo mặt bằng, lối xe và nhu cầu sản xuất. Hạng mục thường gồm nền, khung, mái và điện nước cơ bản.</li></ul>
+<p>Xem thêm: <a href="/thiet-ke">Thiết kế kiến trúc</a> · <a href="/dich-vu/xay-nha-tron-goi-tphcm">Xây nhà trọn gói TP.HCM</a> · <a href="/cai-tao-nha">Cải tạo nhà</a> · <a href="/nha-xuong">Thi công nhà xưởng</a></p>
+<h2>Quy trình làm việc từ khảo sát đến bảo hành</h2>
+<p>Bước đầu là tiếp nhận nhu cầu qua hotline 0909 075 668, email hoặc form liên hệ. Khách hàng nên gửi vị trí công trình, loại việc cần làm và ảnh hiện trạng nếu có. Thông tin này giúp xếp lịch khảo sát, chưa phải báo giá cuối.</p>
+<p>Khi khảo sát, kỹ thuật đo mặt bằng, chụp ảnh, ghi nhận lối vào, nhà liền kề và các điểm cần lưu ý như nền yếu, tường nứt hoặc mái dột. Với nhà xây mới, cần xem hướng đất, chỉ giới và điều kiện tập kết vật tư. Với nhà cải tạo, cần xem phần nào giữ lại và phần nào phải làm lại.</p>
+<p>Sau khảo sát, Sao Khuê gửi phương án và dự toán theo hạng mục. Chủ nhà đối chiếu khối lượng, chủng loại vật tư và phần chưa bao gồm. Nếu còn điểm chưa rõ, hai bên chỉnh trước khi ký. Công ty không chốt giá trọn gói khi chưa xem hiện trạng, vì cùng một diện tích nhưng điều kiện thi công có thể khác nhau.</p>
+<p>Khi ký hợp đồng, hồ sơ ghi hạng mục, vật tư chính, tiến độ, mốc nghiệm thu và cách xử lý phát sinh. Phát sinh chỉ làm khi chủ nhà xác nhận. Trong lúc thi công, giám sát theo dõi hiện trường và cập nhật theo mốc. Chủ nhà hỏi tiến độ qua người phụ trách dự án.</p>
+<p>Nghiệm thu theo từng mốc quan trọng như móng, cốt thép, bê tông, chống thấm và hoàn thiện. Bàn giao kèm hướng dẫn sử dụng các hạng mục đã làm và thông tin bảo hành. Bảo hành kết cấu 10 năm theo nội dung ghi trong hợp đồng. Phần hoàn thiện bảo hành theo thời hạn đã thỏa thuận, thường từ 12 đến 36 tháng tùy hạng mục.</p>
+<ul><li>Tiếp nhận nhu cầu và hẹn khảo sát.</li><li>Đo đạc, chụp ảnh và ghi hiện trạng.</li><li>Gửi phương án cùng dự toán tách hạng mục.</li><li>Ký hợp đồng, thi công và nghiệm thu từng mốc.</li><li>Bàn giao hồ sơ bảo hành và nhận yêu cầu sau bàn giao.</li></ul>
+<figure><img src="/images/thuc-te/about-le-khoi-cong.jpg" alt="Lễ khởi công công trình nhà ở của Kiến Trúc Sao Khuê với mâm lễ và bảng thông tin công trình" width="1200" height="900" loading="lazy" /><figcaption>Lễ khởi công tại nhà phố. Bảng công trình ghi các mốc thiết kế, thi công và hoàn thiện.</figcaption></figure>
+<figure><img src="/images/thuc-te/about-ky-ket-tai-nha.jpg" alt="Nhân sự Kiến Trúc Sao Khuê cùng khách hàng xem và ký hồ sơ tại nhà" width="1200" height="900" loading="lazy" /><figcaption>Đối chiếu hồ sơ trước khi ký. Hợp đồng được xem cùng chủ nhà, không chốt miệng.</figcaption></figure>
+<h2>Báo giá, hợp đồng và những gì chủ nhà nên hỏi</h2>
+<p>Một báo giá dùng được phải tách được phần móng, khung, tường, mái, điện nước, hoàn thiện và các phần chưa bao gồm. Chủ nhà nên hỏi rõ đơn giá theo mét vuông đang tính trên diện tích nào, vì diện tích xây dựng và diện tích sàn không phải lúc nào cũng trùng nhau.</p>
+<p>Vật tư cần ghi chủng loại hoặc tiêu chuẩn tương đương. Nếu hợp đồng chỉ ghi chung chung, lúc thi công rất khó đối chiếu. Sao Khuê đưa vật tư chính vào hồ sơ để bộ phận vật tư kiểm tra trước khi đưa vào công trình.</p>
+<p>Tiến độ nên có mốc nghiệm thu cốt thép, đổ bê tông và bàn giao. Thanh toán đi theo các mốc đã ký, để hai bên cùng đối chiếu việc đã làm.</p>
+<figure><img src="/images/thuc-te/about-doi-chieu-ban-ve.jpg" alt="Kỹ sư Kiến Trúc Sao Khuê đối chiếu bản vẽ và bảng báo giá xây nhà trọn gói với khách hàng" width="1200" height="900" loading="lazy" /><figcaption>Buổi đối chiếu bản vẽ và bảng báo giá xây nhà trọn gói. Hồ sơ được mở ra để khách hàng xem từng trang.</figcaption></figure>
+<p>Xem thêm: <a href="/bao-gia">Bảng báo giá</a> · <a href="/lien-he">Đặt lịch khảo sát</a></p>
+<h2>Khu vực nhận việc và loại công trình thường gặp</h2>
+<p>Sao Khuê nhận thiết kế và thi công tại TP.HCM, các tỉnh lân cận như Bình Dương, Đồng Nai, Long An, và hỗ trợ khách hàng tại Đắk Lắk theo lịch hẹn khảo sát. Công trình ở xa cần tính thêm điều kiện đi lại của giám sát và cách tập kết vật tư. Những điểm này được nói trước khi ký, không để phát sinh sau.</p>
+<p>Tại TP.HCM, việc thường gặp là nhà phố mặt tiền hẹp, nhà trong hẻm, nhà cần cải tạo khi gia đình vẫn đang ở, và nhà xây mới trên đất đã có hạ tầng. Mỗi loại có ràng buộc riêng. Nhà hẻm khó đưa xe vật tư. Nhà đang ở cần chia đợt để sinh hoạt. Nhà mặt tiền cần khớp chỉ giới và mặt đứng với khu phố.</p>
+<p>Với khách ở Đắk Lắk, công ty hẹn khảo sát theo lịch, không nhận đo từ xa rồi chốt giá. Chi nhánh tại Xuân Thạnh 2, Tây Hòa là đầu mối để khách địa phương liên hệ. Hồ sơ hợp đồng vẫn ghi rõ pháp nhân và người phụ trách.</p>
+<p>Danh sách công trình đã làm nằm tại mục Công trình. Khách hàng muốn xem thêm hiện trường có thể hỏi lịch đi xem, tùy điều kiện an toàn của từng nơi.</p>
+<figure><img src="/images/thuc-te/about-nha-dang-thi-cong.jpg" alt="Nhà phố đang thi công phần hoàn thiện mặt tiền, có giàn giáo và thợ Kiến Trúc Sao Khuê" width="1200" height="900" loading="lazy" /><figcaption>Nhà phố đang hoàn thiện mặt tiền. Giàn giáo và thợ thi công là hiện trường thật.</figcaption></figure>
+<p>Xem thêm: <a href="/cong-trinh">Công trình đã làm</a> · <a href="/bai-viet/tam-nhin-su-menh-gia-tri-cot-loi">Tầm nhìn, sứ mệnh, giá trị cốt lõi</a> · <a href="/bai-viet/nang-luc-va-doi-ngu-nhan-su">Năng lực và đội ngũ nhân sự</a></p>
+<h2>Liên hệ Sao Khuê</h2>
+<p>Để được tư vấn, gọi hotline 0909 075 668 hoặc gửi email ctyxaydungsaokhue@gmail.com. Khi liên hệ, nên chuẩn bị vị trí đất hoặc nhà, loại việc cần làm, diện tích sơ bộ và thời điểm muốn khởi công. Nếu đã có bản vẽ, gửi kèm để kỹ thuật đọc trước buổi khảo sát.</p>
+<p>Giá mét vuông chỉ để tham khảo cho đến khi khảo sát xong. Sau khảo sát, nếu dự toán chưa khớp ngân sách, hai bên có thể giảm hạng mục hoàn thiện hoặc chia giai đoạn, và phần thay đổi phải được ghi lại.</p>
 
 ${faqSection([
-  { q: "Sao Khuê có bán thầu không?", a: "Không. Trực tiếp thi công và giám sát. Hợp đồng ghi rõ vật tư, mốc nghiệm thu, BH kết cấu 10 năm." },
-  { q: "Có cần đến văn phòng Phước Long không?", a: "Không bắt buộc. Có thể khảo sát tại công trình. Văn phòng 21 Đường 9B, KDC Gia Hoà, P. Phước Long dùng khi ký HĐ / xem mẫu." },
-  { q: "Nhận thi công tỉnh không?", a: "Có: Bình Dương, Đồng Nai, Long An, Đắk Lắk (hẹn lịch). Gói nhỏ xa nội thành có thể phụ phí di chuyển." },
+  { q: "Sao Khuê có trực tiếp thi công không?", a: "Có. Công ty trực tiếp tổ chức thi công và giám sát hiện trường. Hợp đồng ghi hạng mục, vật tư và mốc nghiệm thu. Sao Khuê không bán thầu phụ trá hình." },
+  { q: "Có cần đến văn phòng Phước Long không?", a: "Không bắt buộc. Khảo sát diễn ra tại công trình. Văn phòng dùng khi ký hợp đồng, xem bản vẽ hoặc đối chiếu mẫu vật tư." },
+  { q: "Làm sao để nhận báo giá?", a: "Gọi 0909 075 668 hoặc gửi ảnh hiện trạng và vị trí công trình. Dự toán chính thức được lập sau khảo sát, tách theo hạng mục." },
+  { q: "Thông tin pháp lý của công ty là gì?", a: "Công ty TNHH Thiết kế và Xây dựng Sao Khuê, mã số thuế 0317734955, trụ sở 21 Đường 9B, KDC Gia Hoà, P. Phước Long, TP.HCM." },
 ])}
-
-<h2>Liên hệ</h2>
-<p>Hotline <strong>0909 075 668</strong> · <a href="/lien-he">Đặt lịch khảo sát</a> · <a href="/tin-tuc/cong-ty-xay-dung-tphcm">Công ty xây dựng TP.HCM</a> · <a href="/tin-tuc/cong-ty-xay-dung-nha-pho-uy-tin-tphcm">Công ty xây dựng nhà phố uy tín</a></p>
 `.trim(),
 };

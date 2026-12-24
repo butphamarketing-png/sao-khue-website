@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { BrandLogo } from "@/components/BrandLogo";
+import { AnimatePresence, motion } from "framer-motion";
+import { LoaderSketch } from "@/components/LoaderSketch";
 import { markSiteLoaderDone } from "@/lib/site-loader-state";
-import { useSiteSettings, useTopBarSlogan } from "@/lib/site-settings";
 
-const MIN_VISIBLE_MS = 900;
-const MAX_VISIBLE_MS = 2800;
+const MIN_VISIBLE_MS = 4000;
+const MAX_VISIBLE_MS = 7200;
+const BAR_START_MS = 2500;
+const LOADER_LOGO = "/images/loader/loader-logo.png";
 
 function waitForPageReady(): Promise<void> {
   if (typeof document === "undefined") return Promise.resolve();
@@ -21,36 +22,58 @@ function isAdminPath(): boolean {
   return path === "/admin" || path.startsWith("/admin/");
 }
 
+function prefersReducedMotion(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function dismissBootSplash() {
+  document.getElementById("sk-boot")?.remove();
+  document.documentElement.classList.remove("sk-booting");
+}
+
 export function SiteLoader() {
-  const s = useSiteSettings();
-  const slogan = useTopBarSlogan();
   const [visible, setVisible] = useState(() => !isAdminPath());
   const [progress, setProgress] = useState(0);
+  const reducedMotion = prefersReducedMotion();
 
   useEffect(() => {
+    dismissBootSplash();
     if (isAdminPath()) {
       markSiteLoaderDone();
       return;
     }
-    const startedAt = Date.now();
-    let disposed = false;
 
-    const tick = window.setInterval(() => {
+    document.documentElement.classList.add("is-site-loading");
+    const startedAt = Date.now();
+    const minVisible = reducedMotion ? 1400 : MIN_VISIBLE_MS;
+    let disposed = false;
+    let frame = 0;
+
+    const tick = () => {
       if (disposed) return;
       const elapsed = Date.now() - startedAt;
-      const target = Math.min(88, 12 + elapsed / 14);
-      setProgress((prev) => Math.max(prev, target));
-    }, 48);
+      if (elapsed < BAR_START_MS && !reducedMotion) {
+        setProgress(0);
+      } else {
+        const barElapsed = reducedMotion ? elapsed : elapsed - BAR_START_MS;
+        const barWindow = reducedMotion ? minVisible : MIN_VISIBLE_MS - BAR_START_MS;
+        const target = Math.min(92, (barElapsed / barWindow) * 92);
+        setProgress((prev) => Math.max(prev, target));
+      }
+      frame = window.requestAnimationFrame(tick);
+    };
+    frame = window.requestAnimationFrame(tick);
 
     const hide = () => {
       if (disposed) return;
       disposed = true;
-      window.clearInterval(tick);
+      window.cancelAnimationFrame(frame);
       setProgress(100);
-      window.setTimeout(() => setVisible(false), 380);
+      window.setTimeout(() => setVisible(false), reducedMotion ? 120 : 420);
     };
 
-    const minDelay = new Promise<void>((r) => window.setTimeout(r, MIN_VISIBLE_MS));
+    const minDelay = new Promise<void>((r) => window.setTimeout(r, minVisible));
     const maxDelay = new Promise<void>((r) => window.setTimeout(r, MAX_VISIBLE_MS));
     const ready = Promise.race([Promise.all([waitForPageReady(), minDelay]), maxDelay]);
 
@@ -58,21 +81,18 @@ export function SiteLoader() {
 
     return () => {
       disposed = true;
-      window.clearInterval(tick);
+      window.cancelAnimationFrame(frame);
+      document.documentElement.classList.remove("is-site-loading");
     };
-  }, []);
+  }, [reducedMotion]);
 
   useEffect(() => {
     if (!visible) {
+      document.documentElement.classList.remove("is-site-loading");
       markSiteLoaderDone();
       window.dispatchEvent(new CustomEvent("saokhue:loader-done"));
     }
   }, [visible]);
-
-  const brandShort =
-    s.companyName?.includes("SAO KHUÊ") || s.companyName?.includes("Sao Khuê")
-      ? "KIẾN TRÚC SAO KHUÊ"
-      : s.companyName;
 
   return (
     <AnimatePresence>
@@ -82,49 +102,44 @@ export function SiteLoader() {
           aria-live="polite"
           aria-label="Đang tải website"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 0.45, ease: "easeInOut" } }}
-          className="site-loader"
+          exit={{ opacity: 0, transition: { duration: reducedMotion ? 0.16 : 0.55, ease: "easeInOut" } }}
+          className={`site-loader${reducedMotion ? " site-loader--reduced" : ""}`}
         >
-          <div className="site-loader__backdrop" aria-hidden>
-            <span className="site-loader__orb site-loader__orb--1" />
-            <span className="site-loader__orb site-loader__orb--2" />
-            <span className="site-loader__orb site-loader__orb--3" />
-            <span className="site-loader__grid" />
+          <picture className="site-loader__bg">
+            <source srcSet="/images/loader/loader-bg.webp" type="image/webp" />
+            <img src="/images/loader/loader-bg.jpg" alt="" />
+          </picture>
+
+          <div className="site-loader__blueprint" aria-hidden>
+            <LoaderSketch />
+            <img
+              className="site-loader__blueprint-art"
+              src="/images/loader/loader-blueprint.png"
+              alt=""
+            />
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 28, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="site-loader__card"
-          >
-            <div className="site-loader__logo-wrap">
-              <span className="site-loader__logo-ring" aria-hidden />
-              <span className="site-loader__logo-ring site-loader__logo-ring--delay" aria-hidden />
-              <BrandLogo
-                src={s.loadingLogoUrl || s.logoUrl}
-                alt={s.companyName}
-                className="site-loader__logo"
-              />
-            </div>
+          <div className="site-loader__house" aria-hidden>
+            <picture>
+              <source srcSet="/images/loader/loader-house.webp" type="image/webp" />
+              <img src="/images/loader/loader-house.jpg" alt="" />
+            </picture>
+            <span className="site-loader__sweep" />
+          </div>
 
-            <p className="site-loader__eyebrow">Đang tải</p>
-            <h1 className="site-loader__title">{brandShort}</h1>
-            {slogan && <p className="site-loader__slogan">{slogan}</p>}
+          <div className="site-loader__veil" aria-hidden />
 
+          <div className="site-loader__brand">
+            <img
+              className="site-loader__logo"
+              src={LOADER_LOGO}
+              alt="Kiến Trúc Sao Khuê"
+            />
             <div className="site-loader__progress-track" aria-hidden>
-              <motion.div
-                className="site-loader__progress-bar"
-                initial={{ width: "0%" }}
-                animate={{ width: `${progress}%` }}
-                transition={{ duration: 0.25, ease: "easeOut" }}
-              />
+              <div className="site-loader__progress-bar" style={{ width: `${progress}%` }} />
             </div>
-
-            <p className="site-loader__hint">
-              {progress >= 100 ? "Sẵn sàng" : "Đang chuẩn bị nội dung…"}
-            </p>
-          </motion.div>
+            <p className="site-loader__hint">{progress >= 100 ? "Sẵn sàng" : "Đang tải..."}</p>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>

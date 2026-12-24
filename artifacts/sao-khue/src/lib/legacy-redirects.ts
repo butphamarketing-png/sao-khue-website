@@ -51,6 +51,10 @@ export const LEGACY_SLUG_REDIRECTS: Record<string, string> = {
 
   // Giới thiệu
   "ve-chung-toi": "/bai-viet/ve-chung-toi",
+  "gioi-thieu-cong-ty": "/bai-viet/ve-chung-toi",
+  "tam-nhin-su-menh": "/bai-viet/tam-nhin-su-menh-gia-tri-cot-loi",
+  "tam-nhin-su-menh-gia-tri-cot-loi": "/bai-viet/tam-nhin-su-menh-gia-tri-cot-loi",
+  "nang-luc-va-doi-ngu-nhan-su": "/bai-viet/nang-luc-va-doi-ngu-nhan-su",
   "so-do-to-chuc": "/bai-viet/so-do-to-chuc",
   "hoat-dong-sao-khue": "/bai-viet/hoat-dong-sao-khue",
   "tuyen-dung": "/bai-viet/tuyen-dung",
@@ -89,6 +93,8 @@ export const KNOWN_POST_SLUGS = new Set([
   "khuyen-mai-xay-dung",
   "so-do-to-chuc",
   "ve-chung-toi",
+  "tam-nhin-su-menh-gia-tri-cot-loi",
+  "nang-luc-va-doi-ngu-nhan-su",
   "hoat-dong-sao-khue",
   "tuyen-dung",
   "xay-nha-pho-binh-thanh",

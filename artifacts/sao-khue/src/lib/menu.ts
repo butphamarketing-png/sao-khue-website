@@ -16,11 +16,9 @@ export const defaultNavMenu: MenuItem[] = [
     href: `/bai-viet/${ABOUT_POST_SLUG}`,
     category: "gioi-thieu",
     children: [
-      { title: "TỔNG QUAN", href: `/bai-viet/${ABOUT_POST_SLUG}`, category: "gioi-thieu" },
-      { title: "THÔNG ĐIỆP CEO", href: `/bai-viet/${ABOUT_POST_SLUG}`, category: "gioi-thieu" },
-      { title: "TẦM NHÌN - SỨ MỆNH", href: `/bai-viet/${ABOUT_POST_SLUG}`, category: "gioi-thieu" },
-      { title: "HỒ SƠ NĂNG LỰC", href: "/bai-viet/so-do-to-chuc", category: "gioi-thieu" },
-      { title: "CÔNG TY XÂY DỰNG TP.HCM", href: "/tin-tuc/cong-ty-xay-dung-tphcm", category: "tin-tuc" },
+      { title: "Giới thiệu công ty", href: `/bai-viet/${ABOUT_POST_SLUG}`, category: "gioi-thieu" },
+      { title: "Tầm nhìn – Sứ mệnh – Giá trị cốt lõi", href: "/bai-viet/tam-nhin-su-menh-gia-tri-cot-loi", category: "gioi-thieu" },
+      { title: "Năng lực và đội ngũ nhân sự", href: "/bai-viet/nang-luc-va-doi-ngu-nhan-su", category: "gioi-thieu" },
     ],
   },
   {

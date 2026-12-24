@@ -46,6 +46,9 @@ const SEED_AUTHORITATIVE_SLUGS = new Set([
   "sua-nha-tron-goi-tphcm",
   "xay-nha-tron-goi-tphcm",
   "mau-nha-pho-2-tang-binh-duong",
+  "ve-chung-toi",
+  "tam-nhin-su-menh-gia-tri-cot-loi",
+  "nang-luc-va-doi-ngu-nhan-su",
 ]);
 
 /** Prefer API; fill missing body fields from bundled seed when DB row is incomplete. */

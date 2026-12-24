@@ -1,81 +1,79 @@
-import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 import { useAboutContent } from "@/lib/site-settings";
+
+const CARDS = [
+  {
+    image: "/images/sao-khue/sk-61.jpg",
+    title: "Thi công trực tiếp",
+    text: "Đội Sao Khuê vào hiện trường sau khi ký hợp đồng. Không bán thầu phụ trá hình.",
+  },
+  {
+    image: "/images/sao-khue/sk-03.jpg",
+    title: "Một đầu mối",
+    text: "Bản vẽ, phần thô và hoàn thiện trong một hợp đồng. Bảo hành kết cấu 10 năm.",
+  },
+] as const;
 
 export function AboutSection() {
   const content = useAboutContent();
 
   return (
-    <section id="gioi-thieu" className="section-alt relative overflow-hidden">
-      <div className="pointer-events-none absolute -left-32 top-20 h-64 w-64 rounded-full bg-primary/5 blur-3xl" />
-      <div className="pointer-events-none absolute -right-32 bottom-10 h-72 w-72 rounded-full bg-accent/5 blur-3xl" />
+    <section id="gioi-thieu" className="relative overflow-hidden bg-[#e8f1fa]">
+      <img
+        src={content.imageUrl}
+        alt=""
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-30"
+      />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white via-white/92 to-white/70" />
 
-      <div className="site-container relative">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <motion.div
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="relative"
+      <div className="site-container relative grid items-center gap-10 py-16 md:py-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14 lg:py-24">
+        <div>
+          <p className="mb-4 flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.14em] text-primary">
+            <span className="h-0.5 w-10 bg-accent" aria-hidden />
+            {content.eyebrow}
+          </p>
+          <h2 className="mb-6 text-4xl font-bold leading-tight text-primary md:text-5xl">Giới thiệu</h2>
+          <p className="mb-4 text-base leading-relaxed text-slate-700 md:text-lg">{content.intro}</p>
+          <p className="mb-8 leading-relaxed text-slate-600">{content.body}</p>
+          <Link
+            href="/bai-viet/ve-chung-toi"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-primary/90"
           >
-            <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-primary/10 to-accent/10" />
-            <img
-              src={content.imageUrl}
-              alt={content.title}
-              className="relative z-10 aspect-[4/3] w-full rounded-2xl object-cover shadow-2xl ring-1 ring-slate-200"
-            />
-            {/* intentionally hidden: experience badge overlays the image on mobile */}
-          </motion.div>
+            Tìm hiểu thêm
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
 
-          <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="lg:pl-4"
-          >
-            <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-accent">
-              {content.eyebrow}
-            </p>
-            <h2 className="mb-6 text-3xl font-bold leading-tight text-primary md:text-4xl">
-              {content.title}
-            </h2>
-            <p className="mb-5 text-lg leading-relaxed text-slate-600">
-              <Link href="/dich-vu/xay-nha-tron-goi-tphcm" className="font-semibold text-primary hover:text-accent">
-                Xây nhà trọn gói TPHCM
-              </Link>{" "}
-              từ 4,85 triệu/m² — thiết kế, phần thô và hoàn thiện trong một hợp đồng. {content.intro}
-            </p>
-            <p className="mb-8 leading-relaxed text-slate-600">{content.body}</p>
-
-            <ul className="mb-10 space-y-3">
-              {content.points.map((point, index) => (
-                <li
-                  key={index}
-                  className="flex items-start gap-3 rounded-xl border border-slate-100 bg-slate-50/80 px-4 py-3"
-                >
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
-                  <span className="font-medium text-slate-700">{point}</span>
-                </li>
-              ))}
-            </ul>
-
-            <Button
-              asChild
-              size="lg"
-              className="rounded-full bg-primary px-8 shadow-lg shadow-primary/20 hover:bg-primary/90"
+        <div className="flex flex-col gap-4">
+          {CARDS.map((card) => (
+            <article
+              key={card.title}
+              className="flex items-center gap-4 rounded-2xl border border-white/80 bg-white/85 p-4 shadow-lg shadow-slate-200/70 backdrop-blur-sm md:gap-5 md:p-5"
             >
-              <Link href="/bai-viet/ve-chung-toi">
-                Xem chi tiết
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-          </motion.div>
+              <img
+                src={card.image}
+                alt={card.title}
+                className="h-24 w-24 shrink-0 rounded-xl object-cover md:h-28 md:w-28"
+              />
+              <div className="min-w-0">
+                <h3 className="text-lg font-bold text-primary md:text-xl">{card.title}</h3>
+                <span className="mb-2 mt-1 block h-0.5 w-14 bg-accent" aria-hidden />
+                <p className="text-sm leading-relaxed text-slate-600">{card.text}</p>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
+
+      <svg
+        className="relative block h-10 w-full text-white md:h-14"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden
+      >
+        <path fill="currentColor" d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,80 L0,80 Z" />
+      </svg>
     </section>
   );
 }

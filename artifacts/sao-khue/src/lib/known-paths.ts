@@ -12,6 +12,7 @@ export function collectKnownPaths(posts: SeedPost[] = seedPosts): Set<string> {
     "/xay-moi",
     "/xay-nha",
     "/cai-tao-nha",
+    "/nha-xuong",
     ...collectMauNhaPaths(),
     "/admin",
     "/dich-vu",

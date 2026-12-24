@@ -48,7 +48,12 @@ export default function CategoryPage({ category }: Props) {
   const phone = usePrimaryPhone();
   const normalized = normalizeCategory(category);
   const { data: posts, isLoading } = useListPosts({ category: normalized, limit: 1000 });
-  const allItems = resolvePosts(posts, { category: normalized });
+  const query = useMemo(() => (new URLSearchParams(search).get("q") || "").trim().toLowerCase(), [search]);
+  const allItems = resolvePosts(posts, { category: normalized }).filter((post) => {
+    if (!query) return true;
+    const haystack = `${post.title} ${post.excerpt ?? ""} ${post.slug}`.toLowerCase();
+    return haystack.includes(query);
+  });
 
   const page = useMemo(() => {
     const raw = new URLSearchParams(search).get("trang");

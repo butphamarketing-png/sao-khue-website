@@ -1,31 +1,18 @@
-import { Mail, MapPin } from "lucide-react";
-import { useSiteSettings, useTopBarSlogan } from "@/lib/site-settings";
+const TICKER_TEXT =
+  "Kiến Trúc Sao Khuê – Chuyên thiết kế kiến trúc, xây nhà trọn gói, sửa chữa và cải tạo nhà ở, thi công nhà xưởng chuyên nghiệp.";
 
 export function TopBar() {
-  const s = useSiteSettings();
-  const slogan = useTopBarSlogan();
-  const brandShort = "SAO KHUÊ";
-
   return (
-    <div className="qh-topbar hidden text-xs text-white md:grid">
-      <div className="qh-topbar__left">
-        <span className="font-bold uppercase tracking-wide">
-          {brandShort} — {slogan || "Tận tâm — Uy tín — Chất lượng"}
-        </span>
-      </div>
-      <div className="qh-topbar__right">
-        {s.address1 && (
-          <span className="qh-topbar__contact">
-            <MapPin size={13} className="shrink-0" />
-            <span className="truncate">Địa chỉ: {s.address1}</span>
-          </span>
-        )}
-        {s.email && (
-          <a href={`mailto:${s.email}`} className="qh-topbar__contact qh-topbar__contact--link">
-            <Mail size={13} className="shrink-0" />
-            <span className="truncate">Email: {s.email}</span>
-          </a>
-        )}
+    <div className="sk-ticker" role="marquee" aria-label={TICKER_TEXT}>
+      <div className="sk-ticker__track">
+        <div className="sk-ticker__group">
+          <span>{TICKER_TEXT}</span>
+          <span aria-hidden="true">{TICKER_TEXT}</span>
+        </div>
+        <div className="sk-ticker__group" aria-hidden="true">
+          <span>{TICKER_TEXT}</span>
+          <span>{TICKER_TEXT}</span>
+        </div>
       </div>
     </div>
   );

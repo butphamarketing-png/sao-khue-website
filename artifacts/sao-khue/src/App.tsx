@@ -17,11 +17,14 @@ import MauNhaHub from "@/pages/MauNhaHub";
 import MauNhaList from "@/pages/MauNhaList";
 import MauNhaDetail from "@/pages/MauNhaDetail";
 import Contact from "@/pages/Contact";
+import NhaXuong from "@/pages/NhaXuong";
+import AboutArticle from "@/pages/AboutArticle";
 import CategoryPage from "@/pages/CategoryPage";
 import PostPage from "@/pages/PostPage";
 import { SiteHead } from "@/components/SiteHead";
 import { SiteLoader } from "@/components/SiteLoader";
 import { SiteVisitTracker } from "@/components/SiteVisitTracker";
+import { PopupNotification } from "@/components/PopupNotification";
 import { QuoteRequestProvider } from "@/lib/quote-request-context";
 import { LegacySlugRedirect } from "@/components/LegacySlugRedirect";
 import { BaiVietCanonicalRedirect } from "@/components/BaiVietCanonicalRedirect";
@@ -49,6 +52,11 @@ function KinhNghiemSubRedirect() {
   return <Redirect to={sub ? `/tin-tuc/${sub}` : "/tin-tuc"} replace />;
 }
 
+function GioiThieuSubRedirect() {
+  const { sub } = useParams<{ sub: string }>();
+  return <Redirect to={sub ? `/bai-viet/${sub}` : "/bai-viet/ve-chung-toi"} replace />;
+}
+
 function KinhNghiemXayDungSubRedirect() {
   const { sub } = useParams<{ sub: string }>();
   return <Redirect to={sub ? `/tin-tuc/${sub}` : "/tin-tuc"} replace />;
@@ -64,6 +72,7 @@ function Router() {
       <Route path="/xay-moi" component={XayMoi} />
       <Route path="/xay-nha" component={XayNha} />
       <Route path="/cai-tao-nha" component={CaiTaoNha} />
+      <Route path="/nha-xuong" component={NhaXuong} />
       <Route path="/mau-nha/:category/:slug" component={MauNhaDetail} />
       <Route path="/mau-nha/:category" component={MauNhaList} />
       <Route path="/mau-nha" component={MauNhaHub} />
@@ -74,6 +83,9 @@ function Router() {
       <Route path="/bai-viet/thiet-ke-biet-thu-thu-duc">
         <Redirect to="/cong-trinh/thiet-ke-nha-biet-thu-thu-duc" />
       </Route>
+      <Route path="/bai-viet/ve-chung-toi" component={AboutArticle} />
+      <Route path="/bai-viet/tam-nhin-su-menh-gia-tri-cot-loi" component={AboutArticle} />
+      <Route path="/bai-viet/nang-luc-va-doi-ngu-nhan-su" component={AboutArticle} />
       <Route path="/bai-viet/:slug" component={BaiVietCanonicalRedirect} />
 
       <Route path="/dich-vu" component={() => <CategoryPage category="dich-vu" />} />
@@ -97,9 +109,7 @@ function Router() {
       <Route path="/gioi-thieu">
         <Redirect to="/bai-viet/ve-chung-toi" />
       </Route>
-      <Route path="/gioi-thieu/:sub">
-        <Redirect to="/bai-viet/ve-chung-toi" />
-      </Route>
+      <Route path="/gioi-thieu/:sub" component={GioiThieuSubRedirect} />
 
       {/* Legacy URLs (bookmarks, Google, old WordPress) */}
       <Route path="/kinh-nghiem">
@@ -150,6 +160,7 @@ function App() {
             <SiteHead />
             <SiteVisitTracker />
             <SiteLoader />
+            <PopupNotification />
             <Router />
           </QuoteRequestProvider>
         </WouterRouter>
