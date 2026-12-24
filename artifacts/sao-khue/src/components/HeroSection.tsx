@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "wouter";
-import { ArrowRight, ChevronLeft, ChevronRight, Volume2, VolumeX } from "lucide-react";
+import { ChevronLeft, ChevronRight, Volume2, VolumeX } from "lucide-react";
 import { HOME_SEO_H1 } from "@/lib/seo";
 
 const HERO_VIDEOS = [
@@ -47,6 +46,7 @@ export function HeroSection() {
 
   return (
     <section className="hero-home">
+      <h1 className="sr-only">{HOME_SEO_H1}</h1>
       <video
         key={slide.src}
         ref={videoRef}
@@ -59,22 +59,6 @@ export function HeroSection() {
         preload="auto"
         aria-label={HOME_SEO_H1}
       />
-      <div className="hero-home__shade" aria-hidden />
-
-      <div className="hero-home__copy">
-        <p className="hero-home__kicker">Kiến tạo</p>
-        <h1 className="hero-home__title">
-          không gian sống
-          <span>hoàn mỹ</span>
-        </h1>
-        <p className="hero-home__desc">
-          Thiết kế kiến trúc và thi công xây dựng chuyên nghiệp, đồng hành cùng bạn kiến tạo tổ ấm lý tưởng.
-        </p>
-        <Link href="/cong-trinh" className="hero-home__cta">
-          Khám phá dự án
-          <ArrowRight size={16} />
-        </Link>
-      </div>
 
       {hasMany && (
         <>

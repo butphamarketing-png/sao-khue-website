@@ -45,7 +45,7 @@ export function Header() {
 
               <div className="sk-brand-row__block sk-brand-row__block--split">
                 <MapPin size={16} className="sk-brand-row__icon" />
-                <div>
+                <div className="sk-brand-row__text">
                   {s.address1 && <p>{s.address1}</p>}
                   {s.address2 && <p>{s.address2}</p>}
                 </div>
@@ -53,7 +53,7 @@ export function Header() {
 
               <div className="sk-brand-row__block sk-brand-row__block--split">
                 <Mail size={16} className="sk-brand-row__icon" />
-                <div>
+                <div className="sk-brand-row__text">
                   <a href={`mailto:${email}`}>{email}</a>
                   <a href={WEBSITE_HREF} target="_blank" rel="noreferrer">
                     {WEBSITE_LABEL}
