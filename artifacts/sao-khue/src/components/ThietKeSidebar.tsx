@@ -11,6 +11,7 @@ const DESIGN_BUTTONS = [
   { label: "THIẾT KẾ ĐỒNG NAI", href: "/tin-tuc/thiet-ke-nha-dep-dong-nai", tone: "orange" },
   { label: "THIẾT KẾ BIỆT THỰ", href: "/dich-vu/thiet-ke-biet-thu", tone: "green" },
   { label: "THIẾT KẾ NHÀ CẤP 4", href: "/dich-vu/thiet-ke-nha-cap-4", tone: "blue" },
+  { label: "THIẾT KẾ NHÀ 2 TẦNG", href: "/dich-vu/thiet-ke-nha-2-tang", tone: "green" },
   { label: "BÁO GIÁ THIẾT KẾ", href: "/tin-tuc/thiet-ke-nha-dep-gia-re", tone: "teal" },
   { label: "QUY TRÌNH THIẾT KẾ", href: "/tin-tuc/thue-thiet-ke-nha-truoc-khi-xay", tone: "orange" },
   { label: "XU HƯỚNG NHÀ PHỐ", href: "/tin-tuc/xu-huong-thiet-ke-nha-pho-hien-dai", tone: "pink" },

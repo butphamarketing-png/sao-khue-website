@@ -18,6 +18,7 @@ export { thietKeNha } from "./thiet-ke-nha";
 export { thietKeNhaPho } from "./thiet-ke-nha-pho";
 export { thietKeNhaTanCoDien } from "./thiet-ke-nha-tan-co-dien";
 export { thietKeNhaCap4 } from "./thiet-ke-nha-cap-4";
+export { thietKeNha2Tang } from "./thiet-ke-nha-2-tang";
 export { suaChuaNhaTphcm } from "./sua-chua-nha-tphcm";
 export { nangTangNhaPho } from "./nang-tang-nha-pho";
 export { hoanThienNha } from "./hoan-thien-nha";

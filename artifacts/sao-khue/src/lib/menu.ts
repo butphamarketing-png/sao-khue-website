@@ -48,6 +48,7 @@ export const defaultNavMenu: MenuItem[] = [
       { title: "THIẾT KẾ BIỆT THỰ", href: "/dich-vu/thiet-ke-biet-thu", category: "dich-vu" },
       { title: "THIẾT KẾ NHÀ TÂN CỔ ĐIỂN", href: "/dich-vu/thiet-ke-nha-tan-co-dien", category: "dich-vu" },
       { title: "THIẾT KẾ NHÀ CẤP 4", href: "/dich-vu/thiet-ke-nha-cap-4", category: "dich-vu" },
+      { title: "THIẾT KẾ NHÀ 2 TẦNG", href: "/dich-vu/thiet-ke-nha-2-tang", category: "dich-vu" },
       { title: "THIẾT KẾ NỘI THẤT", href: "/cong-trinh/thiet-ke-nha-phong-cach-hien-dai", category: "cong-trinh" },
       { title: "BÁO GIÁ XÂY NHÀ", href: "/bao-gia" },
       { title: "QUY TRÌNH THIẾT KẾ", href: "/dich-vu/thiet-ke-nha", category: "dich-vu" },

@@ -13,6 +13,7 @@ export const thietKeNavChildren: MenuItem[] = [
   { title: "Thiết kế biệt thự", href: "/dich-vu/thiet-ke-biet-thu" },
   { title: "Thiết kế nhà tân cổ điển", href: "/dich-vu/thiet-ke-nha-tan-co-dien" },
   { title: "Thiết kế nhà cấp 4", href: "/dich-vu/thiet-ke-nha-cap-4" },
+  { title: "Thiết kế nhà 2 tầng", href: "/dich-vu/thiet-ke-nha-2-tang" },
   { title: "Mẫu nhà đẹp", href: "/mau-nha" },
   { title: "Quy trình thiết kế", href: "/tin-tuc/thue-thiet-ke-nha-truoc-khi-xay" },
 ];

@@ -54,6 +54,7 @@ const DESIGN_CLUSTER: HubLink[] = [
   { href: "/dich-vu/thiet-ke-biet-thu", label: "Thiết kế biệt thự" },
   { href: "/dich-vu/thiet-ke-nha-tan-co-dien", label: "Thiết kế nhà tân cổ điển" },
   { href: "/dich-vu/thiet-ke-nha-cap-4", label: "Thiết kế nhà cấp 4" },
+  { href: "/dich-vu/thiet-ke-nha-2-tang", label: "Thiết kế nhà 2 tầng" },
   { href: "/thiet-ke", label: "Trang thiết kế kiến trúc" },
   { href: "/cong-trinh/thiet-ke-nha-phong-cach-hien-dai", label: "Nhà phố hiện đại" },
   { href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", label: "Biệt thự Thủ Đức" },
