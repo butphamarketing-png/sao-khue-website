@@ -53,6 +53,7 @@ const DESIGN_CLUSTER: HubLink[] = [
   { href: "/dich-vu/thiet-ke-nha", label: "Dịch vụ thiết kế nhà" },
   { href: "/dich-vu/thiet-ke-biet-thu", label: "Thiết kế biệt thự" },
   { href: "/dich-vu/thiet-ke-nha-tan-co-dien", label: "Thiết kế nhà tân cổ điển" },
+  { href: "/dich-vu/thiet-ke-nha-cap-4", label: "Thiết kế nhà cấp 4" },
   { href: "/thiet-ke", label: "Trang thiết kế kiến trúc" },
   { href: "/cong-trinh/thiet-ke-nha-phong-cach-hien-dai", label: "Nhà phố hiện đại" },
   { href: "/cong-trinh/thiet-ke-nha-biet-thu-thu-duc", label: "Biệt thự Thủ Đức" },
@@ -179,12 +180,17 @@ export function resolvePostHubLinks(slug: string, category = "tin-tuc"): HubLink
   const topic = classifyPostTopic(slug);
   const parent = parentHubForTopic(topic, slug);
   const district = districtHubForSlug(slug);
-  const selfPath = `/tin-tuc/${slug}`;
+  const selfPaths = new Set([
+    `/tin-tuc/${slug}`,
+    `/dich-vu/${slug}`,
+    `/bai-viet/${slug}`,
+    `/cong-trinh/${slug}`,
+  ]);
 
   const links = dedupeLinks([
-    ...(parent && parent.href !== selfPath ? [parent] : []),
-    ...(district && district.href !== selfPath ? [district] : []),
-    ...clusterForTopic(topic).filter((l) => l.href !== selfPath),
+    ...(parent && !selfPaths.has(parent.href) ? [parent] : []),
+    ...(district && !selfPaths.has(district.href) ? [district] : []),
+    ...clusterForTopic(topic).filter((l) => !selfPaths.has(l.href)),
     { href: "/bao-gia", label: "Bảng báo giá xây dựng" },
     { href: "/lien-he", label: "Liên hệ khảo sát miễn phí" },
   ]);

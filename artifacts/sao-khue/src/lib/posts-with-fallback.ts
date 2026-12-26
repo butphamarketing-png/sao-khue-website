@@ -47,6 +47,7 @@ const SEED_AUTHORITATIVE_SLUGS = new Set([
   "xay-nha-tron-goi-tphcm",
   "thiet-ke-biet-thu",
   "thiet-ke-nha-tan-co-dien",
+  "thiet-ke-nha-cap-4",
   "mau-nha-pho-2-tang-binh-duong",
   "ve-chung-toi",
   "tam-nhin-su-menh-gia-tri-cot-loi",
