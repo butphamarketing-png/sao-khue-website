@@ -4,4 +4,5 @@ export const GSC_VERIFICATION_TOKEN = "YwY_bBLvygZlyntSLWYe9bShrCJQJKbq_A5IMOJtU
 export const GSC_VERIFICATION_TOKENS = [
   GSC_VERIFICATION_TOKEN,
   "YkoNtw6U40dCL70CLe62WxZPTyrejxEzOSUT-nd4TRk",
+  "pbnMR1OdjmxJEk0DzzPhAaqCWh5lTgRMhX7huCrTfF4",
 ] as const;
